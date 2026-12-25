@@ -1,0 +1,172 @@
+# Research plan
+
+Version 0.1, 25 December 2026. Draft for review.
+
+Changes made after the search begins will be listed at the end of this file, with the reason for each.
+
+## 1. Question
+
+**Main question:** What makes first-time users in mobile-first, low-bandwidth settings start, return to and finish using a digital system, and what makes them leave?
+
+| No. | Sub-question |
+| --- | --- |
+| Q1 | What makes people trust and try a system on their first visit? |
+| Q2 | What helps a new user reach a first useful result? |
+| Q3 | What brings people back, and which methods stop working or do harm? |
+| Q4 | What helps people finish long tasks, such as courses, applications and plans? |
+| Q5 | How do data cost, connection, device, language and digital experience change the answers to Q1 to Q4? |
+| Q6 | Why have digital systems in Africa been abandoned, by users or by the people running them? |
+
+## 2. Scope
+
+**Included:** websites, web applications and mobile apps for information, learning, work and public or agricultural services.
+
+**Not included:** games, social media feeds, gambling, and systems whose main aim is time spent on screen.
+
+**Key terms**
+
+| Term | Meaning here |
+| --- | --- |
+| Start | Completing a first useful task, not only registering |
+| Return | Coming back by choice after the first session |
+| Finish | Reaching the goal the person came with |
+| Leave | Stopping before the goal is reached |
+
+Someone who stops because they already have what they need has not failed, and neither has the system. Studies that ignore this difference will be marked.
+
+## 3. Type of study
+
+This is a structured evidence review followed by a small study with real users.
+
+It is not a full systematic review. Those normally use several independent reviewers and complete database access. This project has one lead and AI assistance, and it will not claim more than that allows.
+
+## 4. Finding sources
+
+### Where
+
+- **Academic:** Google Scholar, Semantic Scholar, PubMed Central, arXiv, African Journals Online, ACM Digital Library, and open university repositories, including Kenyan ones
+- **Field and policy:** World Bank, FAO, GSMA, ITU, Communications Authority of Kenya, Kenya National Bureau of Statistics
+- **Practice:** Nielsen Norman Group, Baymard Institute, GOV.UK, HTTP Archive
+- **Following references:** the reference lists of the strongest papers, and later papers that cite them
+
+### Search terms
+
+Terms from each column are combined.
+
+| Setting | System | Outcome |
+| --- | --- | --- |
+| Kenya, East Africa, Sub-Saharan Africa | mobile app, web platform | adoption, first use |
+| low bandwidth, data cost | e-learning, online course | retention, continued use |
+| low digital literacy, first-time user | e-government, digital agriculture | completion, dropout |
+| rural, low-income | website, portal | abandonment, non-use, failure |
+
+Each search is logged with its date, place, exact words and number of results looked at.
+
+### Keep or reject
+
+**Keep** a source if it reports original data or is a review of such studies, explains its method, and helps answer Q1 to Q6.
+
+**Reject** a source if:
+
+- it gives figures with no traceable origin
+- it mainly sells a product and shows no method
+- its method cannot be found
+- a fuller version of the same study is available
+
+Studies from 2015 onwards are preferred. Older work is kept when it is the original source of an idea still in use.
+
+Rejected sources that are widely quoted will be listed with the reason, because knowing which popular claims do not hold up is useful in itself.
+
+### Balance
+
+- Aim for 40 to 60 sources read, with at least one in three about Africa.
+- For every main finding, search on purpose for evidence against it.
+- Stop searching a sub-question when new sources no longer add new findings.
+
+These are targets. The final numbers will be reported even if they fall short.
+
+## 5. Reading and grading
+
+Each source gets one record: reference, link, country, people studied, sample size, method, main result, limits, who paid for it, and which sub-question it answers.
+
+**How much was read** is always stated:
+
+| Level | Meaning |
+| --- | --- |
+| Full | The whole paper or report |
+| Part | Named sections only |
+| Abstract | Summary only; cannot support a main finding alone |
+
+**How strong each finding is:**
+
+| Grade | Meaning |
+| --- | --- |
+| A | Several good studies agree, including at least one in a setting like ours |
+| B | Several good studies agree, but none in a setting like ours |
+| C | One good study, or several weaker ones that agree |
+| D | Mixed or disputed results |
+| E | The author's judgement, with no direct evidence |
+
+Findings from other settings are never presented as proven for Kenya. They are marked B until tested.
+
+## 6. Study with real users
+
+This stage starts only after the evidence review, so that it can test the weakest and most important findings.
+
+**Draft design**
+
+- Two rounds of about five people, with changes made between rounds
+- A mix of experienced users and people new to online systems
+- Their own phones and normal connections
+- Realistic tasks, thinking aloud, with a short interview afterwards
+- A follow-up about two weeks later to learn who returned and why
+
+A study this small can show what goes wrong and why. It cannot show how common a problem is, and no percentages will be drawn from it.
+
+**Before anyone takes part**
+
+- [ ] Ask a supervisor whether ethics approval is needed, and get it in writing if so
+- [ ] Get permission from the owner of the system being tested
+- [ ] Prepare a plain-language consent form, including the right to stop at any time
+- [ ] Check duties under Kenya's Data Protection Act, 2019
+- [ ] Decide how notes are stored and when they are deleted
+
+No names, contacts, recordings, account screenshots or raw notes will be placed in this repository.
+
+## 7. What will be published
+
+```
+systems-that-work/
+├── README.md
+├── PLAN.md
+├── sources/
+│   ├── search-log.md      every search made
+│   ├── sources.csv        one row per source
+│   └── rejected.md        rejected claims and why
+├── findings/              one file per sub-question
+├── study/                 design, consent form, anonymous results
+└── GUIDE.md               the final guide for builders
+```
+
+## 8. Stages
+
+| Stage | Finished when |
+| --- | --- |
+| 1. Plan | The question, scope and grading rules are agreed |
+| 2. Find and screen | Every sub-question has been searched and the log is complete |
+| 3. Read and grade | Every kept source has a record |
+| 4. Findings | Each sub-question has an answer, its grade, and the evidence against it |
+| 5. User study | Both rounds are done and the findings are updated |
+| 6. Guide | Every recommendation links to a finding and its grade |
+
+## 9. Known limits
+
+- One person leads the review, so personal bias is possible. The log and grades are public so that others can check them.
+- Some papers are behind paywalls. Those that cannot be reached will be listed.
+- AI tools can misread a source. Figures behind main findings will be checked against the original by a person.
+- Published studies favour successes. Q6 looks for failures to balance this.
+- Searches are mainly in English, so work in Kiswahili and French may be missed.
+
+## Changes to this plan
+
+None yet.
