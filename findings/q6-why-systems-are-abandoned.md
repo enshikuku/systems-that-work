@@ -1,6 +1,6 @@
 # Q6: Why have digital systems in Africa been abandoned?
 
-**Status: round 2, read by AI, not yet checked by a person.** Based on 22 sources, 14 of them read in full. No finding is above B, because A needs a person's check.
+**Status: round 2, read by AI, not yet checked by a person.** Based on 16 sources, 13 of them read in full. No finding is above B, because A needs a person's check.
 
 ## Short answer
 
