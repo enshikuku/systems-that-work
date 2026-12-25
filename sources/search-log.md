@@ -21,10 +21,81 @@ Searches 6 and 8 looked on purpose for evidence against the idea that most syste
 
 S01 was found during preparatory work, before this log began, and appeared again in search 4.
 
+## Round 2: direct database searches
+
+Date: 25 December 2026. "Total" is the number of matches the database gave. Only the first results were looked at: 8 to 12 in OpenAlex, 4 to 10 in Europe PMC (which includes PubMed Central) and 4 to 6 in Crossref.
+
+**Semantic Scholar** refused the search (error 429), so it was not used. **Crossref** often refused too, so its results are partial.
+
+### For Q6, with leads for other questions
+
+| Words used | OpenAlex total | Europe PMC total |
+| --- | --- | --- |
+| digital agriculture platform farmers stopped using discontinuance Africa longitudinal | 269 | 2 |
+| mHealth app discontinued use reasons Kenya | 386 | 61 |
+| mobile money agent digital credit abandonment dormant accounts Africa reasons | 264 | 11 |
+| e-government non-use abandonment Africa citizens portal qualitative | 3,822 | 52 |
+| sustainability of digital health pilots after donor funding ended sub-Saharan Africa qualitative | 5,251 | 44 |
+| uptake decline over time citizen reporting SMS platform Uganda field experiment | 232 | 20 |
+| ICT-based water point reporting failure Africa sustainability | 27,097 | 187 |
+| farmers dis-adoption mobile phone agricultural information Kenya | 1,158 | 95 |
+| senior citizens e-government non-use Kenya | 40,097 | 542 |
+| Plantwise data collection app downloaded and used Kenya | 36 | 0 |
+| MOOC completion dropout learners sub-Saharan Africa mobile data cost | 139 | 4 |
+| digital literacy training randomized trial smartphone first-time users mobile money Africa | 2,084 | 105 |
+| in-app onboarding tutorial randomized experiment mobile app new users completion | 695 | 18 |
+| retention attrition digital health app users Kenya longitudinal engagement data | 283 | 89 |
+| smartphone training low literate users randomized trial East Africa digital skills | 457 | 42 |
+| page load time abandonment mobile users developing countries field experiment | 5,836 | 68 |
+| zero-rated app data cost effect on usage randomized Africa | 9,310 | 314 |
+
+### Europe PMC, words in title or abstract
+
+| Topic searched, limited to African countries | Total |
+| --- | --- |
+| Digital health or records, with abandon, discontinue or stopped using (found S14 and S15) | 8 |
+| Mobile, app or SMS, with sustained use or after funding | 3 |
+| App usability with low or digital literacy | 0 |
+| SMS engagement and attrition by week, Kenya | 0 |
+| MomConnect | 24 |
+| PROMPTS, Kenya | 2 |
+| App uninstalled, stopped using or discontinued | 1 |
+| Shared phone or phone sharing | 15 |
+| Data costs and apps | 5 |
+| USSD usability, completion or dropout | 6 |
+| Trust, mobile and privacy, Kenya | 0 |
+| Chatbot and engagement | 8 |
+| Voice call (IVR) completion or dropout | 9 |
+| Online course completion | 9 |
+| Push notifications, randomised | 15 |
+| Language, Swahili and SMS | 0 |
+| Pilot, mHealth, scale and failed | 0 |
+| Habit formation, app and retention | 3 |
+| E-learning, students and internet cost in Kenya, Uganda or Tanzania | 3 |
+| Low or digital literacy, Kenya | 30 |
+| Interface, icons, audio or voice, with literacy | 7 |
+| App usability with think-aloud, errors or task completion | 4 |
+| Offline or low bandwidth, with app or website | 35 |
+
+### General web search
+
+| Words used | Outcome |
+| --- | --- |
+| M-Farm, iCow or Esoko shutdown study Kenya | 10 results, no study of a closure |
+| Kenyan repository theses on e-government or learning systems, discontinued use | 10 results, only studies of intention to continue |
+| Author copies of named papers | Some found; the rest are listed below |
+
 ## Wanted but not read
 
 | Source | Why it matters | Problem |
 | --- | --- | --- |
-| Muchiri and others, 2025. "Left Behind" in Digital Transformation: e-government non-use among senior citizens in Kenya | Direct Kenyan evidence on non-use | [Page would not open](https://www.researchgate.net/publication/393625971_Left_Behind_in_Digital_Transformation_A_Case_of_E-Government_Non-Use_Among_Senior_Citizens_in_Kenya) |
+| Muchiri and others, 2025. "Left Behind" in Digital Transformation: e-government non-use among senior citizens in Kenya | Direct Kenyan evidence on non-use | Closed access, doi 10.23919/ist-africa67297.2025.11060498 |
 | Systematic review of mobile agricultural applications in sub-Saharan Africa, 2025 | Covers many studies at once | [Not tried yet](https://www.researchgate.net/publication/398495832_A_systematic_review_of_mobile_agricultural_service_applications_for_smallholder_farmers_in_sub-Saharan_Africa_perspectives_from_the_technology_acceptance_model) |
 | Implementing a web-based routine health information system in Kenya: factors affecting acceptance and use | A Kenyan system that lasted | [Not tried yet](https://www.researchgate.net/publication/283569190_Implementing_a_web-based_Routine_Health_Information_System_in_Kenya_Factors_Affecting_Acceptance_and_Use) |
+| Wyche and Steinfield, 2016. Why don't farmers use cell phones to access market prices? (Kenya), doi 10.1080/02681102.2015.1048184 | Kenyan evidence on non-use | Paywalled; no clearly legal copy found |
+| Wyche and others, 2013. "Facebook is a luxury" (rural Kenya), doi 10.1145/2441776.2441783 | Cost and slow connections | Paywalled |
+| Habib and others, 2023. Affordability of public service websites, doi 10.1145/3543507.3583415 | Page weight and data cost | Publisher blocked access |
+| Plantwise data collection app, Kenya, 2019, doi 10.1080/10496505.2019.1609967 | App downloaded but little used | Paywalled |
+| Kizilcec and others, 2021, AERA Open, doi 10.1177/23328584211014860 | Mobile learning in Kenya | Publisher blocked access |
+| Lally and others. How are habits formed | Origin of the 66-day habit figure | Paywalled |
+| Welle and others, 2015. Testing the Waters | Water reporting systems that failed | Repository gave an empty file |

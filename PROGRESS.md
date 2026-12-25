@@ -6,13 +6,20 @@ To continue in a new session, say "Continue from PROGRESS.md".
 
 - Step 1: clean-up.
 - Step 2: plan updated to version 0.3.
+- Step 3, Q6: findings, sources S01 to S22, evidence, search log, corrections to round 1.
 
 ## Next
 
-- Step 3, starting with Q6.
+- Step 3 in this order: Q5, Q2, Q3, Q4, Q1.
+- Step 4: GUIDE.md, study/design.md, study/consent-form.md, final audit.
 
 ## Decisions
 
 | Date | Decision | Why |
 | --- | --- | --- |
 | 25 December 2026 | Findings with good African studies are held at B, not A | The plan keeps A for figures a person has checked |
+| 25 December 2026 | "Full (AI)" is used only when all of the main text was read. Otherwise the level is "Part" and names the parts | Most careful option |
+| 25 December 2026 | A finding needs at least two "Full (AI)" sources to reach B | A "Part" source may hide a limit |
+| 25 December 2026 | Page numbers in evidence.csv are the page of the PDF file, not the printed page. Web versions use the section heading | A reviewer can find them the same way |
+| 25 December 2026 | Every quote is matched by script against the paper's text before it is saved | Stops misquotes. It does not prove the claim is fair |
+| 25 December 2026 | Semantic Scholar refused our searches, and no account or key was created | OpenAlex, Europe PMC and Crossref were used instead |

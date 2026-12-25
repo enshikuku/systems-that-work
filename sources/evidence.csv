@@ -1,1 +1,34 @@
 source_id,question,claim,figure,page_or_section,short_quote,supports_or_opposes
+S01,Q6,Advice that is not good enough is a common reason farmers leave,No count given,PDF p.8,perceived inadequacy of the information provided,supports
+S01,Q6,Support ends with donor money,No count given,PDF p.10,disappear once donor funding ends,supports
+S01,Q6,Nobody was followed over time,n/a,PDF p.13,we did not track individuals,limit
+S02,Q6,Workload is the main barrier for health staff,Most mentioned barrier,Section: Workload,High workload was the most commonly mentioned barrier,supports
+S03,Q6,First contact taken for a scam,30 of 136 reached,Section: Reasons for Nonengagement,assumed the introductory message was the start of a scam,supports
+S03,Q6,Most people had not got past the language question,181 of 424 (42.6%),Section: Challenge 2: Design Flaw in Language Selection Menu,only 181 (42.6%) had successfully selected a language,supports
+S04,Q6,Human follow-up raised daily check-ins,9.5% and 38.2%,PDF p.11,Verification rates were 9.5% on average for individuals in the platform group and 38.2% in the Keheala group,supports
+S05,Q6,Students knew of e-learning but few used it,Over 90% aware; about 35% used it,PDF p.8,only about 35% of them used it,supports
+S07,Q6,The author gives an estimate of failure,"35%, 50% and 15%",PDF p.4,35% are total failures,context
+S07,Q6,The author warns about the data,n/a,PDF p.4,very little data about rates of success and failure,context
+S08,Q6,The eleven projects come from unpublished work,"2, 9 and 0 of 11",PDF p.13,two of the eleven surveyed were total failures,context
+S09,Q6,"The ""80 pilots"" figure is repeated from elsewhere",Up to 80; none scaled,PDF p.2,up to 80 different mHealth applications were being piloted in Uganda,context
+S10,Q6,The sample size is given two ways,36 and 39,Section: Conclusion,Our survey of 36 citizens,context
+S12,Q6,Uganda halted new eHealth activities,2012,Section: A mixed methods approach to prioritizing components of Uganda�s eHealt,imposed a moratorium on new eHealth activities in 2012,supports
+S13,Q6,Citizen reports did not improve the service,"23,862 reports",PDF p.5,did not experience reductions in informal dumping,supports
+S13,Q6,Reply rates were low,About 10%,PDF p.16,averaging around a 10 percent response rate,supports
+S13,Q6,A new manager ended the platform,n/a,PDF p.36,the new Supervisor decided to discontinue the citizen reporting program,supports
+S14,Q6,A working national system was closed,"2015, after 4 years",Section: Results,it was discontinued in 2015 after 4 years of a national rollout,supports
+S14,Q6,"Cost was given as a reason, but never measured","About USD 50,000 a month",Section: Results,reasons for discontinuation although no real costing was done,supports
+S14,Q6,Reports did not lead to action,n/a,Section: Operations,the information reported did often not trigger a response,supports
+S15,Q6,Heavy use did not save the service,"3,899,788 consultations",Section: Results,"a total of 3,899,788 Babyl consultations were recorded",supports
+S15,Q6,Closure blamed on donor money,September 2023,Section: Discussion,dependency on external donor funding without establishment of sustainable government financing,supports
+S16,Q6,The service itself was often down,"38% (407 of 1,070 days)",Section: Results,The chatbot was inaccessible for 38%,supports
+S16,Q6,Unpaid bills stopped a linked service,February to July 2021,Section: Results,due to unpaid bills,supports
+S17,Q6;Q3,Showing people the effect of their reports kept earlier volunteers active,53% more likely to be active,PDF p.14,53 per cent more likely to be active,supports
+S18,Q6;Q2,Sign-ups lost in unfinished menus,Number not given,Section: MomConnect's limitations and implementation challenges,significant numbers of potential registrations are lost because the USSD session is never completed,supports
+S19,Q6,Some Ugandan pilots did move on,23 of 36 did not,Section: Background,23 of 36 mHealth initiatives in 2008 and 2009 that did not move beyond the pilot phase,context
+S20,Q6;Q5,Phones are lost and numbers change within a year,"69 lost, 51 changed (428 analysed)",Section: Fidelity of intervention,A total of 69 participants lost their phones and 51 changed phone numbers,supports
+S16,Q6,Most use was reading statistics,"70.8% of 347,117",Section: Results,"347,117",context
+S21,Q6;Q5,Far more people used a phone than owned one,85% used; about 44% owned (2009),Section: Individual patterns of mobile phone ownership and sharing,85% of the individuals surveyed indicated that they used a mobile phone,supports
+S22,Q6;Q5,Some people share a phone,74 of 751 (9.9%),Section: Demographics,634 (84.4%) did not share mobile phones with anyone,supports
+S11,Q6,A system that lasted,40 countries in Africa,Section: Integrating priorities,the platform has been used in 40 countries in Africa,opposes
+S18,Q6,A free national service that lasted,Over 1.7 million registered,Section: MomConnect programme successes,1.7 million,opposes

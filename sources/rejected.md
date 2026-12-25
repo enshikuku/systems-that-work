@@ -20,7 +20,7 @@ Popular figures that turned out to be weaker than they sound. The studies are no
 
 **Comes from:** repeated in [S09](https://chwcentral.org/wp-content/uploads/2019/10/joghr-03-e2019047_0.pdf), which cites a web page, not a study.
 
-**The problem:** another paper says about [23 of 36 projects](https://www.researchsquare.com/article/rs-3107/v1) in 2008 and 2009 stayed at pilot stage, which means some did not. The original count behind either figure has not been found yet.
+**The problem:** another paper (S19) says about [23 of 36 projects](https://www.researchsquare.com/article/rs-3107/v1) in 2008 and 2009 stayed at pilot stage, which means some did not. S19 is a preprint that cites this figure from elsewhere. The original count behind either figure was not found.
 
 **What does hold up:** Uganda did halt new eHealth projects in 2012 because they were uncoordinated ([S12](https://www.panafrican-med-journal.com/content/article/22/198/full/)).
 
@@ -29,3 +29,11 @@ Popular figures that turned out to be weaker than they sound. The studies are no
 **Comes from:** a 2025 survey ([S10](https://www.researchsquare.com/article/rs-6953581/v1)).
 
 **The problem:** it reached 39 people through social media, and it mixes the website with physical Huduma Centres. In the same survey, 87% rated the service good or excellent.
+
+## "babyl cut clinic visits by a set amount, and they rebounded 15 to 22% above the old level"
+
+**Comes from:** [S15](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12879403/), a 2026 study of Rwanda's closed phone consultation service.
+
+**The problem:** the paper disagrees with itself. The drop in respiratory cases is given as 1,055 in one place and 899 in another. It says visits after closure went above the old level, and also that they stayed well below it.
+
+**What does hold up:** the service recorded about 3.9 million consultations and closed in September 2023.

@@ -1,83 +1,111 @@
 # Q6: Why have digital systems in Africa been abandoned?
 
-**Status: provisional, round 1.** Based on 12 sources found on 25 December 2026. Nothing here is graded above C until the main papers have been read in full and their figures checked by a person.
+**Status: round 2, read by AI, not yet checked by a person.** Based on 22 sources, 14 of them read in full. No finding is above B, because A needs a person's check.
 
 ## Short answer
 
-People seldom leave for one reason. In these studies they left when a system gave them too little for the effort, when it added work instead of replacing it, or when the people supporting it disappeared. Cost and poor connections made each of these worse.
+Most of the closures we could trace began with the organisation, not the users. Systems that people used were still closed when money ran out, a manager changed, or nobody acted on what the system reported.
 
-Two warnings came out of the search:
+Users do leave too. They leave when a system gives too little for the effort, adds work, or is not working when they need it.
+
+Two warnings:
 
 - **No trustworthy failure rate was found.** The famous figures are estimates. See [claims to handle with care](../sources/rejected.md).
-- **Low use does not always mean failure.** One system helped people even though most ignored its daily requests.
+- **Low use does not always mean failure, and high use does not mean safety.** Both appear below.
 
 ## Findings
 
-### 1. People leave when the value is weak, not only when their skills are
+### 1. Systems people use still close when the organisation behind them changes or stops paying
 
-**Grade C, disputed**
+**Grade B**
 
-- **For:** farmers in Ghana and Kenya mostly blamed advice that was generic, late or wrong (S01). Health workers in Tanzania liked their claims tool, but payments were small and late, so using it hardly seemed worthwhile (S02).
-- **Against:** farmers in Zimbabwe pointed to the cost of phones and data, weak networks and limited skills (S06).
-- **Possible explanation:** cost and skills may decide who starts, while value decides who stays. This is our idea, and still needs testing.
+- **For:** SMS for Life tracked malaria medicine across Tanzania and closed in 2015, after four years at national scale. Insiders blamed cost, a focus on one disease, rival systems and the loss of its supporters in government (S14).
+- **For:** a city reporting service in Kampala was ended by a new manager who had no part in building it (S13).
+- **For:** Rwanda's babyl phone service recorded 3.9 million consultations and still closed in September 2023. The authors blame reliance on donor money, though they did not study the cause (S15).
+- **For:** in Malawi, a health call centre linked to a national chatbot stopped for months because of unpaid bills (S16). In Ghana and Kenya, support for farmers faded when donor money ended (S01).
+- **Against:** some systems last. MomConnect in South Africa registered over 1.7 million women, and its team credits government ownership (S18). DHIS2 has been used in 40 African countries (S11), but health ministries require it.
+- **Limit:** S14 was paid for by a partner in the system, and S18 was written by its own team.
 
-### 2. A system that runs beside the old one adds work
+### 2. Some "low use" is really the system being broken
+
+**Grade B**
+
+- **For:** Malawi's chatbot was down on 407 of 1,070 days, 38% of the study period (S16).
+- **For:** in a Kenyan tuberculosis trial, a coding error stopped some people from checking in for more than a year. The low check-in rates are partly a fault, not only a choice (S04).
+- **For:** MomConnect lost sign-ups when phone menu sessions were never completed (S18).
+- **Against:** none found, but few studies report downtime, so we cannot say how common this is.
+
+### 3. A phone number is not a steady link to one person
+
+**Grade B**
+
+- **For:** in a year-long Kenyan trial of 428 people, 69 lost their phone and 51 changed number (S20).
+- **For:** in another Kenyan trial, 32 of the 136 silent participants reached by phone had a number that was not theirs, was shared, or a similar problem (S03).
+- **For:** in Johannesburg, 74 of 751 people shared a phone (S22). In Kenya in 2009, 85% used a phone but only about 44% owned one (S21, old).
+- **Against:** in the same Johannesburg study, 84% did not share. Sharing has probably fallen as phones got cheaper. Newer Kenyan figures are needed.
+
+### 4. People give less when nothing comes back
 
 **Grade C**
 
-Tanzanian staff kept paper forms and registers as well as the digital tool, and often entered claims after hours or not at all (S02).
+- **For:** farmers and staff in Ghana and Kenya said advice that was generic, late or wrong was a main reason for disengaging (S01). Tanzanian health workers liked a claims tool, but payments were low or late (S02).
+- **For:** in Kampala, telling volunteers how their reports were used made earlier volunteers 53% more likely to stay active (S17).
+- **Against:** the same step had no clear effect on new recruits (S17). Even where volunteers were told their reports mattered, only about 10% of prompts were answered (S13).
+- **Against:** farmers in Zimbabwe pointed to the cost of phones and data, weak networks and limited skills (S06). They had not started, so this is about joining, not leaving.
 
-### 3. The first message can lose people before they begin
-
-**Grade C**
-
-In a Kenyan text-message trial, people had to choose a language before anything else happened. Only 181 of 424 had done so when the team stepped in and made Swahili the default after a day without a reply. Of those the team could reach, some had taken the message for a scam (S03).
-
-### 4. Having a phone number does not mean having a phone
+### 5. A system that runs beside the old one adds work
 
 **Grade C**
 
-In the same trial, some numbers belonged to someone else and some phones were shared, although owning a phone was a condition for joining (S03).
+- **For:** Tanzanian staff kept paper forms as well as the digital tool. Workload was the barrier they named most (S02).
+- **For:** Tanzania also ran two text-message stock systems at once, which confused staff and set the two against each other (S14).
+- **Limit:** both studies are from Tanzania, and both are about staff, not the public.
 
-### 5. Human support raises engagement, but better engagement may not mean better results
+### 6. The first message can lose people before they begin
 
 **Grade C**
 
-- **For:** in a large Kenyan tuberculosis trial, people completed 9.5% of daily check-ins on the platform alone and 38.2% when staff followed up (S04). Fading support was a reason for leaving in Ghana and Kenya (S01), and engaged managers were linked to higher use in Tanzania (S02).
-- **Against:** in that same trial, both versions improved treatment results, and the difference between them was not statistically significant (S04).
+Three weeks into a Kenyan text-message trial, only 181 of 424 people had got past the first question, which asked for a language. Of 136 silent participants reached by phone, 30 had taken the message for a scam or spam (S03). They had already met the team and agreed to take part.
 
-### 6. If the institution doesn't use it, its users won't either
+### 7. Human support raises engagement, but not always results
+
+**Grade C**
+
+- **For:** in the tuberculosis trial, people completed 9.5% of daily check-ins on the platform alone and 38.2% when staff followed up (S04). Both figures are affected by the coding error above.
+- **Against:** treatment results improved about as much with the platform alone. Plain daily texts did about as well too, although that result just missed being statistically clear (S04).
+
+### 8. If the institution doesn't use it, its users won't either
 
 **Grade C, old data**
 
-In seven Kenyan public universities, over 90% of students knew about e-learning but about 35% used it. Only 32% of lecturers used it, and most universities had no approved e-learning policy (S05, data from 2012 to 2014).
-
-### 7. Systems tied to short projects end with them
-
-**Grade C**
-
-Support faded when donor money ended (S01), and short donor timelines and weak coordination are blamed for health projects that never grew (S09).
-
-## Evidence against the failure story
-
-DHIS2, a health records system, went online in Kenya in 2011 and has been used in 40 African countries (S11). Long life is possible. However, health ministries require it, so it shows that institutions can sustain a system, not that people choose to return.
+In seven Kenyan public universities, over 90% of students knew about e-learning but only about 35% used it. About 32% of lecturers used it, and two of the seven had an approved policy (S05, data from 2012 to 2014).
 
 ## What this suggests for builders
 
-These are early ideas (grade E), not rules.
+These are judgements drawn from the findings (grade E), not tested rules.
 
-1. Before launch, name the task the system will **remove** from someone's day.
-2. Let people begin without a setup question. Choose a sensible default and let them change it.
-3. Say who is contacting them, and why, in the first message.
-4. Design for shared phones: easy sign-out, and nothing private in a message preview.
-5. Agree who will support the system, and who will pay, for the year after launch.
-6. Measure the result people came for as well as how often they log in.
+1. Before launch, write down who pays in year two and who takes over if the main supporter leaves.
+2. Count downtime beside usage. Otherwise you may blame users for a fault.
+3. Ask for reports or data only if someone has the time and power to act on them.
+4. Let people change their number and recover an account without the old phone.
+5. Name the task the system will **remove** from someone's day.
+6. Let people begin without a setup question, and say who is contacting them and why.
+7. Measure the result people came for as well as how often they log in.
+8. Plan the ending: tell users early and give them another route.
+
+## Corrections to round 1
+
+- **"Farmers left because…" was too strong.** S01 did not follow anyone over time or count reasons. It now says what people reported.
+- **The 9.5% and 38.2% check-in rates needed a warning.** Round 1 missed the coding error reported in S04.
+- **S06 was used as evidence against people leaving over value.** It is about people who never started. This is now stated.
+- **Round 1 put most weight on users.** The new closure studies move the main cause towards organisations.
+- **Reading levels were set again.** S06 to S12 are now marked Part, with the parts named.
 
 ## What is still missing
 
-- Studies that follow the same users over time. Most compare users with non-users, which hides those who tried and left.
-- Evidence on websites and learning platforms after 2020.
-- Accounts from the people who ran systems that closed.
-- Direct searches of African Journals Online and Kenyan university repositories.
+- Studies that follow the same users over time and ask those who left.
+- Closed private apps and start-ups. All the closures above are public or donor systems, so finding 1 may not hold for businesses.
+- Any count of how many systems close. Published cases are not a fair sample.
+- Kenyan closures in particular. None with a studied cause was found.
 
-Full records for S01 to S12 are in [sources.csv](../sources/sources.csv).
+Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).
