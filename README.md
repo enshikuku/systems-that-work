@@ -21,9 +21,9 @@ The method, search terms and grading rules are in [PLAN.md](PLAN.md). They were 
 | Stage | State |
 | --- | --- |
 | 1. Plan | Version 0.3, in use |
-| 2. Find and screen sources | Q6 done; Q5 is next |
-| 3. Read and grade | 22 sources recorded, 14 read in full by AI, none checked by a person yet |
-| 4. Write findings | [Q6, round 2](findings/q6-why-systems-are-abandoned.md) |
+| 2. Find and screen sources | Q6 and Q5 done; Q2 is next |
+| 3. Read and grade | 37 sources recorded, 25 read in full by AI, none checked by a person yet |
+| 4. Write findings | [Q6](findings/q6-why-systems-are-abandoned.md), [Q5](findings/q5-cost-devices-and-slow-connections.md) |
 | 5. Study with real users | Not started |
 | 6. Final guide | Not started |
 

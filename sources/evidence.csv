@@ -32,3 +32,50 @@ S21,Q6;Q5,Far more people used a phone than owned one,85% used; about 44% owned 
 S22,Q6;Q5,Some people share a phone,74 of 751 (9.9%),Section: Demographics,634 (84.4%) did not share mobile phones with anyone,supports
 S11,Q6,A system that lasted,40 countries in Africa,Section: Integrating priorities,the platform has been used in 40 countries in Africa,opposes
 S18,Q6,A free national service that lasted,Over 1.7 million registered,Section: MomConnect programme successes,1.7 million,opposes
+S23,Q5,Menus with levels stop many low-literacy users,56 of 90,PDF p.8,56 subjects were initially unable,supports
+S23,Q5,Scroll bars are not obvious,48 of 90,PDF p.8,not initially understood by 48 out of a total of 90 subjects,supports
+S23,Q5,Picture screens still need a helper the first time,n/a,PDF p.25,not suitable for independent use,limit
+S24,Q5,Many women reach the service through another person's phone,44.9% (92 of 205),Section: Participant characteristics,92 (44·9 %) female participants who did not own a phone,supports
+S24,Q5,Most of them need permission,77.8%,Section: Challenges related to lack of phone ownership,most non-phone-owning women (77·8 %) could not use the phone without permission,supports
+S24,Q5,Some shared-phone users saw messages once or twice only,19.8%,Section: Challenges related to lack of phone ownership,only been exposed to the messages on one or two occasions,supports
+S24,Q5,Phones are charged away from home,21.2% (24 of 113),Section: Challenges related to phone charging and defective handsets,24 (21·2 %) charged their phones away from home,supports
+S24,Q5,Enrolled people may never get a message,"18.5% of women, 14.0% of men",Section: Discussion,were ineligible due to never having received an SMS,context
+S25,Q5,Few homes own a computer,8.8%,PDF p.1,around 8.8% of the 12 million Kenyan households own a computer or laptop,context
+S25,Q5,Some give up when account recovery is slow,No count given,PDF p.8,they will just leave it,supports
+S26,Q5,Loading time depends on where you are,47 vs 12 seconds,Section: Understanding Digital Inequality.,about 47 vs. 12 s,supports
+S26,Q5,Lighter pages load much faster on a cheap phone,61 to 23 seconds,Section: Quantitative Evaluation.,average time reduced from 61 to 23 s,supports
+S26,Q5,People say they avoid slow sites,70% of 200 pupils,Section: Qualitative Evaluation.,the majority (70%) agree (somewhat or strongly),supports
+S26,Q5,Half the loading time on cheap phones goes to running code,Nearly 50% vs 20%,Section: JavaScript Impact on Digital Inequality.,20% for high-end phones and nearly 50% for low-end phones,supports
+S27,Q5,Low-memory phones are common in developing regions,57% (2019),PDF p.2,57% are low-end,supports
+S27,Q5,Heavy pages crash the browser,Over 90% of memory in use,PDF p.4,consistently crash when more than 90%,supports
+S27,Q5,Removing adverts alone does not save memory,No benefit at the median,PDF p.4,eliminating ads/trackers at the median,opposes
+S28,Q5,Smartphones were rare in rural Kagera,7.1%,PDF p.5,7.1% reported having a smartphone,context
+S28,Q5,Most USSD users need help at times,53.8%,PDF p.5,remaining 53.8% reported needing help,supports
+S28,Q5,Smartphone owners did not want to download the app,n/a,PDF p.12,SPOs remained reluctant to download it,supports
+S28,Q5,Few of those given the service used it,"266 of 1,014",PDF p.9,266 unique HH users of the 1014 whitelisted households,supports
+S28,Q5,Those who had the app came back more often,2.65 vs 1.72 days,PDF p.11,2.65 different dates,opposes
+S28,Q5,More households used it with a trained agent,33% vs 12%,PDF p.11,10 unique users (33%) from the 31 pHHs,supports
+S29,Q5,Students name internet cost as a barrier,82.1%,Section: Results,cost of internet services (82.1%),supports
+S30,Q5,Many still use 3G or feature phones,60%,PDF p.8,reaching 60% in Sub-Saharan Africa,supports
+S30,Q5,An entry-level phone is out of reach for the poorest,87% of monthly income,PDF p.30,costs 87% of average monthly income,supports
+S31,Q5,Borrowers do less online than owners,No single figure used,PDF p.8,only borrow a mobile phone to use the internet,supports
+S32,Q5,Many Tanzanian government sites were slow,37.97% over 10 seconds,PDF p.6,more than 37% of the Tanzania e-government websites,supports
+S33,Q5,Phone limits made people drop out,7 people,Section: Recruitment and participation,lack of internet access (n = 7),supports
+S34,Q5,App would not install for some smartphone owners,66 of 680 (9.7%),Section: Participant Flow,66 (9.7%) did not complete app installation,supports
+S35,Q5,Most preferred the English menu,83%,PDF p.12,83% of the respondents indicated a preference for using the English M-Pesa,supports
+S35,Q5,Unfamiliar words were the reason,Majority; no figure,PDF p.12,the use of unfamiliar terms that are not easy to,supports
+S36,Q5,A free-to-use survey spread fast,"44,292 in 96 hours",Section: Results,"opened by 44,292 users within 96 hours",supports
+S36,Q5,Half finished even though it was free,50.3%,Section: Results,responded to all questions,opposes
+S36,Q5,Most chose English,83.0%,Section: Results,completed the survey in English,supports
+S37,Q5,Trust is the top reason to keep one agent,47 of 72 people,PDF p.6,The top reason for this preference was trust (n=47),supports
+S37,Q5,Using agents means sharing private details,n/a,PDF p.8,exacerbated the need to share more personal information,context
+S28,Q5,Half of smartphone owners used the USSD menu,50.0%,PDF p.12,50.0% of SPOs opted to use the USSD app,supports
+S28,Q5,The app was small,6.73 MB,PDF p.7,Our final app was 6.73 Mb,context
+S24,Q5,Poor batteries limit access,23.9%,Section: Challenges related to phone charging and defective handsets,quarter (23·9 %) mentioned low-quality batteries,supports
+S31,Q5,Many users want to use the internet more,No single figure used,PDF p.14,would like to use mobile internet more than they do,supports
+S37,Q5,Most prefer to use particular agents,58 of 72,PDF p.6,preferred to use specific agents regularly (n=58),supports
+S25,Q5,Staff use ID numbers or names as passwords,No count given,PDF p.13,ID numbers or names as passwords,context
+S26,Q5,"Blocking adverts, analytics and social code saved the most time",No figure in main text,Section: Quantitative Evaluation.,SlimWeb is the most impactful in terms of the time-based metrics,supports
+S36,Q5,One in six chose an African home language,17%,Section: Principal Findings,17% of the sample who chose to answer the survey in an African home language,opposes
+S23,Q5,Text screen: nobody who could not read finished,"0%, 72%, 100%",PDF p.3,not a single low-literacy subject could complete a transaction using the text interface,supports
+S22,Q5,A free site can still look costly,2 of 41,Section: Results,2/41 (4.9%) cited perceived data costs,opposes

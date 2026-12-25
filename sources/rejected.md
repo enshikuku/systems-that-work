@@ -37,3 +37,19 @@ Popular figures that turned out to be weaker than they sound. The studies are no
 **The problem:** the paper disagrees with itself. The drop in respiratory cases is given as 1,055 in one place and 899 in another. It says visits after closure went above the old level, and also that they stayed well below it.
 
 **What does hold up:** the service recorded about 3.9 million consultations and closed in September 2023.
+
+## "53% of mobile visits are abandoned if a page takes longer than 3 seconds"
+
+**Comes from:** a [Google blog post](https://blog.google/products/admanager/the-need-for-mobile-speed/) of September 2016. Its footnote names anonymous Google Analytics data from about 3,700 mobile sites that agreed to share it, March 2016.
+
+**The problem:** the post says visits are "likely to be abandoned", not that they were. No full method was found. It is ten years old, worldwide, and comes from a company that sells advertising and speed tools.
+
+**What does hold up:** cheap phones on slow networks do load pages far more slowly, and some people say they avoid slow sites. See [Q5](../findings/q5-cost-devices-and-slow-connections.md).
+
+## Reasons Africans stop using apps, from a survey of 1,285 people
+
+**Comes from:** a [2019 PhD thesis](https://repository.nwu.ac.za/bitstream/10394/34132/1/Okonkwo%20WC%2024908363.pdf) at North-West University, later a journal paper (doi 10.1080/20421338.2021.1911910, paywalled, not read).
+
+**The problem:** two tables about different questions show exactly the same counts. Table 5.7 (features of apps, PDF p.134) and Table 5.17 (reasons for not adopting, PDF p.147) match on all four shared rows. For example, "ease of use" and "takes up phone memory" both show 45, 95, 343, 417 and 385 answers. At least one table must be wrong, and we cannot tell which. The people were also a convenience sample from universities.
+
+**What does hold up:** nothing we can use until the author or journal clears this up. It may be a simple copying mistake.

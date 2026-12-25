@@ -85,6 +85,28 @@ Date: 25 December 2026. "Total" is the number of matches the database gave. Only
 | Kenyan repository theses on e-government or learning systems, discontinued use | 10 results, only studies of intention to continue |
 | Author copies of named papers | Some found; the rest are listed below |
 
+## Round 3: Q5, cost, devices and slow connections
+
+All on 25 December 2026.
+
+| Where | Search | Results | Used |
+| --- | --- | --- | --- |
+| OpenAlex; Europe PMC | free internet data subsidy randomized experiment students online learning developing country | 5,644; 34 | None fitted |
+| OpenAlex; Europe PMC | web page latency experiment user abandonment effect of loading delay | 2,070; 35 | None from Africa |
+| OpenAlex; Europe PMC | progressive web app offline first rural users evaluation Africa | 1,824; 99 | None with real use data |
+| OpenAlex; Europe PMC; Crossref | free mobile data randomized trial app usage low-income Africa | 6,963; 509; 511,501 | None fitted |
+| OpenAlex; Europe PMC; Crossref | local language interface versus English mobile app usability experiment Kenya Uganda | 565; 31; 234,137 | S35 |
+| Europe PMC | "offline" and "app" in the title, East African countries | 0 | Nothing found |
+| Europe PMC | data bundles, zero-rated or free data, with randomised, Kenya, Uganda or South Africa | 13 | S36 |
+| arXiv, first try | Five searches on Kenya, web speed and shared phones | None returned | The request failed |
+| arXiv, second try | "Kenya" in human-computer interaction | 21 | S37, and leads for Q1 |
+| arXiv | "Africa" and "web" in networking | 1 | None |
+| arXiv | "low-literate" in human-computer interaction | 3 | None |
+| arXiv | "mobile money" in human-computer interaction | 8 | S28, S37 |
+| Web | African Journals Online, usability, low bandwidth, Kenya | 10 | None from that site |
+| Web | page speed, low-end phones, Africa | 10 | S26, S27 |
+| Web | origin of the "53% leave after 3 seconds" claim | 16 | Listed in rejected.md |
+
 ## Wanted but not read
 
 | Source | Why it matters | Problem |
@@ -99,3 +121,5 @@ Date: 25 December 2026. "Total" is the number of matches the database gave. Only
 | Kizilcec and others, 2021, AERA Open, doi 10.1177/23328584211014860 | Mobile learning in Kenya | Publisher blocked access |
 | Lally and others. How are habits formed | Origin of the 66-day habit figure | Paywalled |
 | Welle and others, 2015. Testing the Waters | Water reporting systems that failed | Repository gave an empty file |
+| Nah, 2004. A study on tolerable waiting time | Origin of waiting-time claims | Repository gave an empty file |
+| Okonkwo, Huisman and Taylor, 2022, doi 10.1080/20421338.2021.1911910 | Why Africans stop using apps | Paywalled. The thesis behind it was read in part and set aside, see rejected.md |
