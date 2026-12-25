@@ -1,6 +1,6 @@
 # Research plan
 
-Version 0.1, 25 December 2026. Draft for review.
+Version 0.2, 25 December 2026.
 
 Changes made after the search begins will be listed at the end of this file, with the reason for each.
 
@@ -94,6 +94,7 @@ Each source gets one record: reference, link, country, people studied, sample si
 | Level | Meaning |
 | --- | --- |
 | Full | The whole paper or report |
+| Assisted | An AI tool read the text and returned a summary. Supports a provisional finding only, until a person checks the original |
 | Part | Named sections only |
 | Abstract | Summary only; cannot support a main finding alone |
 
@@ -106,6 +107,8 @@ Each source gets one record: reference, link, country, people studied, sample si
 | C | One good study, or several weaker ones that agree |
 | D | Mixed or disputed results |
 | E | The author's judgement, with no direct evidence |
+
+No finding is graded above C while its main sources are still at the Assisted or Abstract level.
 
 Findings from other settings are never presented as proven for Kenya. They are marked B until tested.
 
@@ -142,7 +145,7 @@ systems-that-work/
 ├── sources/
 │   ├── search-log.md      every search made
 │   ├── sources.csv        one row per source
-│   └── rejected.md        rejected claims and why
+│   └── rejected.md        weak or rejected claims and why
 ├── findings/              one file per sub-question
 ├── study/                 design, consent form, anonymous results
 └── GUIDE.md               the final guide for builders
@@ -169,4 +172,7 @@ systems-that-work/
 
 ## Changes to this plan
 
-None yet.
+| Date | Change | Reason |
+| --- | --- | --- |
+| 25 December 2026 | Added the reading level "Assisted", and capped findings that rest on it at grade C | In round 1, papers were read through an AI tool that returns summaries. Calling that "Full" would overstate it |
+| 25 December 2026 | Round 1 used general web search instead of the listed academic databases | Those databases still need to be searched directly before Q6 is complete |

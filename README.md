@@ -20,10 +20,10 @@ The method, search terms and grading rules are in [PLAN.md](PLAN.md). They were 
 
 | Stage | State |
 | --- | --- |
-| 1. Plan | In review |
-| 2. Find and screen sources | Not started |
-| 3. Read and grade | Not started |
-| 4. Write findings | Not started |
+| 1. Plan | Version 0.2, in use |
+| 2. Find and screen sources | Started with Q6, round 1 |
+| 3. Read and grade | 12 sources recorded, none fully checked yet |
+| 4. Write findings | [Q6 provisional](findings/q6-why-systems-are-abandoned.md) |
 | 5. Study with real users | Not started |
 | 6. Final guide | Not started |
 
