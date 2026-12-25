@@ -1,0 +1,38 @@
+# Systems that work
+
+A builder's research on why people start, return to and finish using digital systems, and why they leave.
+
+A system works when the person it was built for finishes what they came to do, on the phone and connection they really have, and would choose to use it again. This project tests that idea against evidence and turns what holds up into guidance for people who build.
+
+## Why this exists
+
+Much of the common advice on user experience comes from large companies in the United States and Europe. It often assumes fast internet, recent phones and users who already know how apps behave.
+
+Many systems in Kenya and East Africa are built for people with none of those. This research asks which advice still holds for them, which does not, and what is missing.
+
+## The question
+
+> What makes first-time users in mobile-first, low-bandwidth settings start, return to and finish using a digital system, and what makes them leave?
+
+The method, search terms and grading rules are in [PLAN.md](PLAN.md). They were written before the main search began.
+
+## Status
+
+| Stage | State |
+| --- | --- |
+| 1. Plan | Version 0.2, in use |
+| 2. Find and screen sources | Started with Q6, round 1 |
+| 3. Read and grade | 12 sources recorded, none fully checked yet |
+| 4. Write findings | [Q6 provisional](findings/q6-why-systems-are-abandoned.md) |
+| 5. Study with real users | Not started |
+| 6. Final guide | Not started |
+
+## How it is made
+
+Shikuku Emmanuel leads this project and is responsible for what it says. Claude, an AI model made by Anthropic, helps with searching, reading, comparing and drafting. Every source used is recorded, along with how much of it was read, so that anyone can check the work.
+
+This is a personal project. It does not speak for any employer or institution.
+
+## Corrections
+
+If you find an error, a missing study or a source that disagrees, please open an issue. Evidence against a finding is especially welcome.
