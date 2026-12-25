@@ -1,6 +1,6 @@
 # Research plan
 
-Version 0.2, 25 December 2026.
+Version 0.3, 25 December 2026.
 
 Changes made after the search begins will be listed at the end of this file, with the reason for each.
 
@@ -93,7 +93,8 @@ Each source gets one record: reference, link, country, people studied, sample si
 
 | Level | Meaning |
 | --- | --- |
-| Full | The whole paper or report |
+| Full | The whole paper or report, read by a person |
+| Full (AI) | The complete text was downloaded and read by an AI tool. Supports a finding up to grade B |
 | Assisted | An AI tool read the text and returned a summary. Supports a provisional finding only, until a person checks the original |
 | Part | Named sections only |
 | Abstract | Summary only; cannot support a main finding alone |
@@ -109,6 +110,8 @@ Each source gets one record: reference, link, country, people studied, sample si
 | E | The author's judgement, with no direct evidence |
 
 No finding is graded above C while its main sources are still at the Assisted or Abstract level.
+
+Findings that rest on Full (AI) sources can reach grade B. Grade A needs a person to have checked the key figures. This means a finding with several good African studies is still held at B until that check is done; the finding says so when this is the reason.
 
 Findings from other settings are never presented as proven for Kenya. They are marked B until tested.
 
@@ -145,6 +148,7 @@ systems-that-work/
 ├── sources/
 │   ├── search-log.md      every search made
 │   ├── sources.csv        one row per source
+│   ├── evidence.csv       page and short quote for every key figure
 │   └── rejected.md        weak or rejected claims and why
 ├── findings/              one file per sub-question
 ├── study/                 design, consent form, anonymous results
@@ -176,3 +180,6 @@ systems-that-work/
 | --- | --- | --- |
 | 25 December 2026 | Added the reading level "Assisted", and capped findings that rest on it at grade C | In round 1, papers were read through an AI tool that returns summaries. Calling that "Full" would overstate it |
 | 25 December 2026 | Round 1 used general web search instead of the listed academic databases | Those databases still need to be searched directly before Q6 is complete |
+| 25 December 2026 | Added the reading level "Full (AI)": the complete text was downloaded and read by an AI tool | Reading the actual paper is stronger than reading a summary of it ("Assisted"), but it is not the same as a person reading it ("Full") |
+| 25 December 2026 | Findings resting on "Full (AI)" sources can reach grade B. Grade A needs a person to have checked the key figures | AI tools can misread a source, so the top grade is kept for figures a person has confirmed |
+| 25 December 2026 | Added sources/evidence.csv, with the columns source_id, question, claim, figure, page_or_section, short_quote (under 25 words) and supports_or_opposes | A reviewer can go straight to the page behind each key figure |
