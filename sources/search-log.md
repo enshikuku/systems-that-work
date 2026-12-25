@@ -141,6 +141,23 @@ All on 25 December 2026.
 
 S45, S46, S48 and S50 were found during earlier rounds. The Lally paper on habits is paywalled, so its figures come from S51.
 
+## Round 6: Q4, finishing long tasks
+
+All on 25 December 2026.
+
+| Where | Search | Results | Used |
+| --- | --- | --- | --- |
+| Europe PMC | Completion or dropout, with form, survey, course or training, mobile or online, seven African countries | 196 | None new; most were about vaccines and antenatal visits |
+| Europe PMC | Progress bar, progress indicator or questionnaire length in the title | 3 | None fitted |
+| Europe PMC | Save and resume, or save progress, mobile app, Africa | 11 | None fitted |
+| Europe PMC | Online application, e-government or digital service, with completion or error, Africa | 3 | None fitted |
+| Web | Review of progress indicators in web surveys | 10 | S58 |
+| Web | Learning by SMS in Kenya, completion | 10 | S60 |
+| Web | Unfinished loan or government applications, Kenya, Uganda, Tanzania | 10 | Nothing found |
+| Web | African Journals Online, course completion, East Africa | 10 | None from that site or region |
+
+S53 to S57 and S59 were found during earlier rounds.
+
 ## Wanted but not read
 
 | Source | Why it matters | Problem |
@@ -156,6 +173,7 @@ S45, S46, S48 and S50 were found during earlier rounds. The Lally paper on habit
 | Lally and others. How are habits formed | Origin of the 66-day habit figure | Paywalled |
 | Habyarimana and Jack, 2018. Savings on a phone in Kenya, with reminders | Kenyan trial of reminders | Website blocked access |
 | South African trial of WhatsApp against SMS for mothers | Direct test of the channel | Report link no longer works |
+| Jordan and others, 2024. Supporting equitable access to learning via SMS in Kenya, doi 10.1111/bjet.13533 | Kenyan evidence on who keeps learning by phone | Open access, but the publisher blocked us and the repository returned an error |
 | Welle and others, 2015. Testing the Waters | Water reporting systems that failed | Repository gave an empty file |
 | Nah, 2004. A study on tolerable waiting time | Origin of waiting-time claims | Repository gave an empty file |
 | Okonkwo, Huisman and Taylor, 2022, doi 10.1080/20421338.2021.1911910 | Why Africans stop using apps | Paywalled. The thesis behind it was read in part and set aside, see rejected.md |

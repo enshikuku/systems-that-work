@@ -134,3 +134,24 @@ S34,Q3,People finished more when every part was open from the start,3.99 vs 2.91
 S22,Q3,Reminders on day 1 and day 7 did not visibly help,n/a,Section: Discussion,we did not find this in our study in which registered participants received reminder messages on day 1 and day 7,opposes
 S22,Q3;Q4,Most who stopped had done what they came for,39 of 41,Section: Ithaka user experience,39/41 (95.1%) respondents stated that they used the app to completion,supports
 S48,Q3,Mothers got many messages and the service still helped,10 to 40 a month,Section: Intervention,participants are sent roughly 10 to 40 messages per month during pregnancy,context
+S54,Q4,Around half of those who sign up never show up,Around half,PDF p.12,enrolled students will not show up,supports
+S53,Q4,The same exercise lowered completion in other courses,1.62 and 1.71 points,Section: Value-Relevance Intervention Closes the Global Achievement Gap in Cour,the intervention lowered the average completion rate among students in less-developed countries,opposes
+S53,Q4,Long-term plans did not help people finish,n/a,Section: Results,the long-term planning prompts did not improve course completion,opposes
+S53,Q4,The early lift faded,n/a,Section: Planning Supports Short-Term Persistence.,these treatment effects were short-lived,supports
+S53,Q4,Linking to values helped in some courses,2.79 and 2.74 points,Section: Value-Relevance Intervention Closes the Global Achievement Gap in Cour,2.79 pp in the first year,supports
+S54,Q4,Few finish open online courses,Middle rate 12.6%; range 0.7 to 52.1%,PDF p.1,"vary from 0.7% to 52.1%, with a median value of 12.6%",supports
+S54,Q4,Longer courses had lower rates,n/a,PDF p.1,longer courses having lower completion,supports
+S55,Q4,Most losses came at the start and the final project,"92, 62, 42, 35",Section: MOOC participation,"92 enrolled, 62 completed the first quiz",supports
+S55,Q4,Just over a third finished,35 of 92 (38%),Section: Results,"Of the 92 trainees enrolled, 35 (38%) completed",supports
+S56,Q4,"A short, simple course kept most people",220 of 372 (59%),Section: Course usage,220 (59%) completed all 10 modules and earned a certificate,supports
+S56,Q4,Most losses came early,"95% did part 1, 73% part 2, 62% to 67% later",Section: Course usage,Most attrition occurred early in the course,supports
+S56,Q4,The whole course took under two and a half hours,138.6 minutes,Section: Course usage,complete all 10 modules was 138.6 min,context
+S56,Q3;Q4,Testers asked for every part to be open from the start,n/a,Section: Training development process,removed this constraint to allow learners to access any module at any time,supports
+S57,Q4,A written plan led to more job applications,15%,PDF p.6,increases the number of job applications submitted by about 15%,supports
+S57,Q4,Job offers rose too,30%,PDF p.6,translate into an increase in job oﬀers (30%),supports
+S57,Q3;Q4,Reminders added nothing,n/a,PDF p.23,reminders do not have a signiﬁcant impact on search behavior,opposes
+S57,Q4,A named helper added nothing,n/a,PDF p.7,this sub-treatment does not increase follow-through,opposes
+S58,Q4,A steady progress bar did not help,p = .365,PDF p.2,constant progress indicator does not significantly help reduce drop-offs,opposes
+S58,Q4,A bar that starts slowly made more people leave,1.56 times the odds,PDF p.15,were 1.56 times larger than the odds for those in the control group,supports
+S59,Q4;Q5,Slow internet and lack of time were the main difficulties,"55%, 41%, 53%",Section: Motivators and barriers to access,"slow or limited Internet access (55 and 41%, respectively) and lack of time (53%)",supports
+S60,Q4,Under half of lessons opened were completed,"47% of 56,831",PDF p.2,"of the 56,831 lessons accessed on the platform, 47 per cent were completed",supports
