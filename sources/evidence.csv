@@ -79,3 +79,26 @@ S26,Q5,"Blocking adverts, analytics and social code saved the most time",No figu
 S36,Q5,One in six chose an African home language,17%,Section: Principal Findings,17% of the sample who chose to answer the survey in an African home language,opposes
 S23,Q5,Text screen: nobody who could not read finished,"0%, 72%, 100%",PDF p.3,not a single low-literacy subject could complete a transaction using the text interface,supports
 S22,Q5,A free site can still look costly,2 of 41,Section: Results,2/41 (4.9%) cited perceived data costs,opposes
+S38,Q2,Almost nobody finished a cold automated call,"436 of 23,288 (1.9%)",Section: Call outcome characteristics by mobile phone survey modality,"yielding 436 (1.9%), 1145 (11.8%) and 449 (44.9%) complete interviews",supports
+S38,Q2,A quarter of those who stopped did not understand the instructions,25.4% (196 of 773),Section: CATI method exploring reasons for IVR-RDD survey non-participation,"Did not understand the instructions | 7 (1.60%) | (0.64, 3.27) | 196 (25.4%)",supports
+S38,Q2,Being busy was the top reason,43.0% (332 of 773),Section: CATI method exploring reasons for IVR-RDD survey non-participation,332 (43.0%),supports
+S38,Q2,"Once started, people were less likely to finish after the human call",50.3% vs 65.2%,Section: Changes to survey rates by study arm,the cooperation rate significantly declined,opposes
+S39,Q3;Q2,Fewer finished the second time,40.5% then 23.3%,Section: Results,"first (40.5%, 407/1006) and second round (23.3%, 230/986)",supports
+S39,Q3,Airtime raised completion,Ratio 1.35 (1.11 to 1.63),Section: Results,"aPR 1.35, 95% CI 1.11-1.63",supports
+S39,Q3,The reward did not hold people for the second survey,n/a,Section: Principal Findings,holds only for the first round of survey invitations,opposes
+S39,Q5,Most chose English,62.4%,Section: Results,"the survey was most often requested in English (628/1006, 62.4%",supports
+S40,Q2,Help in person got everyone started,15 of 15; 10 of 16; 13 of 17,Section: Adoption: Downloads and First Engagement,All 15 participants in the assisted onboarding group downloaded and registered the application,supports
+S40,Q2,Start-up help made no clear difference later,P=.82,"Section: Engagement: Minutes, Log-Ins, and Survival",no significant difference in survival distributions between the onboarding groups,opposes
+S41,Q2,Registration was too long,44 of 49,Section: Innovation Relative Advantage,Most health workers (44/49) found that the initial registration process was lengthy,supports
+S41,Q2,Password rules and email were the obstacles,No count given,Section: Innovation Relative Advantage,it required a complex password,supports
+S41,Q5,Phone problems blocked installing,No count given,Section: Engaging Innovation Recipients,"The lack of space for more apps, low battery charge",supports
+S42,Q2,Training with help to enrol raised use,"47.5 points, from 21%",PDF p.17,the treatment group’s rate of bKash use was triple that level (47.5 percentage points higher),supports
+S42,Q2,The lesson was short and included enrolment,30 to 45 minutes,PDF p.8,30- to 45-minute training session on how to use bKash and guidance through the enrollment process,context
+S42,Q2,Women used it for sending money much less than men,11 times,PDF p.1,men increased digital remittances by 11 times as much as women,opposes
+S43,Q2,A small gift led to first use,9.3 points,PDF p.12,9.3 percentage points more likely to have made a transaction at all,supports
+S43,Q2,A reward for three uses did not,No clear effect,PDF p.12,We do not find that the conditional transfer led to higher probabilities,supports
+S43,Q2,First use did not mean more use,n/a,PDF p.12,nor do we find changes in the number or value of transactions,opposes
+S44,Q2,Use fell sharply once help ended,"97.1%, 45.8%, 7.9%",Section: Results,"596 (97.1%) completed the first module; however, engagement declined rapidly",supports
+S34,Q2,Extra smartphone lessons alone had no clear effect,n/a,Section: Factor Interaction Effects on Primary and Secondary Outcomes,the digital support factor showing no significant main effect,opposes
+S23,Q2,People feared damaging the phone,No count given,PDF p.25,"autonomous, it will be necessary to decrease their anxiety about pressing keys",supports
+S28,Q2,More menu screens put people off,46.4% of testers,PDF p.6,"deters their use, 46.4%",supports

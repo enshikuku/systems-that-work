@@ -107,6 +107,23 @@ All on 25 December 2026.
 | Web | page speed, low-end phones, Africa | 10 | S26, S27 |
 | Web | origin of the "53% leave after 3 seconds" claim | 16 | Listed in rejected.md |
 
+## Round 4: Q2, getting started
+
+All on 25 December 2026.
+
+| Where | Search | Results | Used |
+| --- | --- | --- | --- |
+| OpenAlex; Europe PMC; Crossref | onboarding tutorial randomized experiment app first use retention | 534; 19; 3,897,159 | None fitted |
+| OpenAlex; Europe PMC; Crossref | digital skills training randomized trial smartphone first-time users Africa | 10,755; 559; 482,726 | None fitted |
+| Europe PMC | IVR in the title, African countries, completion or drop-off | 17 | S38 |
+| Europe PMC | USSD, completion or dropout, East Africa | 19 | S41 |
+| Europe PMC | Onboarding in the title, engagement or retention | 33 | S40 |
+| Europe PMC | Digital literacy, randomised, African countries | 169 | None fitted |
+| Web | Randomised onboarding or training, first-time smartphone or mobile money users | 10 | S42, S43 |
+| Web | Forced registration or sign-up walls, share of people lost | 10 | Nothing with a clear method |
+
+S39 and S44 were found during earlier rounds.
+
 ## Wanted but not read
 
 | Source | Why it matters | Problem |
