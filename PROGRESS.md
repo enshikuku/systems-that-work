@@ -11,10 +11,10 @@ To continue in a new session, say "Continue from PROGRESS.md".
 - Step 3, Q2: findings, sources S38 to S44.
 - Step 3, Q3: findings, sources S45 to S52.
 - Step 3, Q4: findings, sources S53 to S60.
+- Step 3, Q1: findings, sources S61 to S68.
 
 ## Next
 
-- Step 3 in this order: Q1.
 - Step 4: GUIDE.md, study/design.md, study/consent-form.md, final audit.
 
 ## Decisions

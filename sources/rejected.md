@@ -69,3 +69,11 @@ Popular figures that turned out to be weaker than they sound. The studies are no
 **The problem:** the review rejects the figure. The middle value was 59 to 66 days, and single people ranged from 4 to 335.
 
 **Take care with "66 days" too:** it is one study's middle value for habits such as eating fruit. It says nothing about using an app.
+
+## "People decide whether to trust a website in 50 milliseconds"
+
+**Comes from:** Lindgaard and others, 2006, *Behaviour & Information Technology*, doi [10.1080/01449290500330448](https://doi.org/10.1080/01449290500330448). Paywalled. We read only the abstract.
+
+**The problem:** the abstract is about how attractive a page looks, not whether people trust it. We found no study that repeats it with first-time phone users in Africa.
+
+**What does hold up:** people can form a view of how a page looks very fast. What that does to trust or use is a separate question. See [Q1](../findings/q1-first-visit-trust.md).

@@ -155,3 +155,39 @@ S58,Q4,A steady progress bar did not help,p = .365,PDF p.2,constant progress ind
 S58,Q4,A bar that starts slowly made more people leave,1.56 times the odds,PDF p.15,were 1.56 times larger than the odds for those in the control group,supports
 S59,Q4;Q5,Slow internet and lack of time were the main difficulties,"55%, 41%, 53%",Section: Motivators and barriers to access,"slow or limited Internet access (55 and 41%, respectively) and lack of time (53%)",supports
 S60,Q4,Under half of lessons opened were completed,"47% of 56,831",PDF p.2,"of the 56,831 lessons accessed on the platform, 47 per cent were completed",supports
+S03,Q1,Not knowing or trusting the sender was the biggest reason for not using it,30 of 136 reached,Section: Digital Health Campaigns Must Establish a Credible Presence in a Compe,the single largest reason for nonengagement in this study was not recognizing or trusting the sender,supports
+S61,Q1,People misjudge about a third of real messages,"74% of scams, 66% of real messages correct",PDF p.4,individuals classified 74% of scams and 66% of non-scams correctly,supports
+S61,Q1,Almost everyone has met a scammer,96%,PDF p.4,96% report that they have been contacted by a scammer in the past,supports
+S61,Q1,Real messages that look like scams are taken for scams,n/a,PDF p.2,a scam marker in a genuine message increases the likelihood of this message being classified as a scam,supports
+S61,Q1,"Tips made people more careful, not better judges",n/a,PDF p.2,makes individuals more careful on average but does not increase their SIA,limit
+S62,Q1,People grant permissions they dislike,Half of 20,PDF p.10,"Half of the participants were uncomfortable, but would still grant the permissions",supports
+S63,Q1,"People save on their own SIM card, not a borrowed one","10 in Kenya, 6 in Tanzania",PDF p.12,preferred using their personal SIM card for savings and credit services,supports
+S63,Q1,Agents sold SIM cards registered with other people’s details,n/a,PDF p.2,"sell pre-registered SIM cards using previous clients’ ID details, without their consent",opposes
+S64,Q1,Naming the company alone raised clicks for more information,5 percentage points,PDF p.8,The Safaricom condition is much more likely (5 percentage points) to seek out more information,supports
+S64,Q1,A partnership did not raise trust in government,n/a,PDF p.1,learning about the partnership does not increase respondents' trust in government,opposes
+S64,Q1,Trust in the company was already higher,3.52 against 3.15 out of 4,PDF p.6,"MSafaricom = 3.52, Mcounty = 3.15",context
+S64,Q1,The people are not typical of Kenya,"over 90% under 35, 70% men",PDF p.5,skews young (over 90% are under 35) and male (70%),limit
+S65,Q1,The most common check is the sender number,32 of 73,PDF p.3,Checking M-PESA Number (n=32),supports
+S65,Q1,Fake M-PESA messages were the most common scam,32,PDF p.2,M-PESA Impersonation (n=32),context
+S66,Q1,People judge a message by where it came from,n/a,PDF p.6,not the official M-PESA number,supports
+S66,Q1,Almost nobody could find the terms,2 of 17,PDF p.8,Only two participants knew how to search for the terms and conditions documents,supports
+S66,Q1,Harassment made one person give up phone loans,n/a,PDF p.7,I would rather borrow from my “chama”,supports
+S67,Q1;Q2,An unexpected text brings very few people,1.3% against 3.2% of delivered messages,PDF p.1,1.3% vs 3.2% of delivered messages,supports
+S67,Q1;Q2,Few finished,3 against 7 people,PDF p.1,three users in the control group and seven users in the intervention group successfully completed,supports
+S67,Q1,Far more came through people who passed it on,"1,962 checks, 7 by invited people",PDF p.1,only 7 of these users were originally invited,supports
+S67,Q1;Q2,Half the texts never arrived,49.3% and 50.6% delivered,PDF p.3,616 (49.3%) of the 1250 control group and 633 (50.6%),context
+S67,Q1;Q2,Many who started stopped at the opening questions,46%,PDF p.6,46% of users who began a screening stopped at one of the preliminary questions,supports
+S68,Q1,"Stressing ""free"" to a contact cut enrolment","40.4% for men, 21.7% for women",PDF p.10,stronger effect on men (40.4% decrease) than on women (21.7% decrease),supports
+S68,Q1,"Some took ""free"" as a sign of fraud",n/a,PDF p.11,potential signal of low quality or even fraud,supports
+S68,Q1,Texts to the young person alone changed nothing,n/a,PDF p.9,neither SMS intervention has a statistically significant impact on enrollment,context
+S24,Q1,People who knew the sender trusted the messages,"97.6% of women, 98.9% of men",Section: Trust and comprehension of SMS,Feels as though they can trust the SMS to be accurate,opposes
+S24,Q1,An official sender number helped,n/a,Section: Trust and comprehension of SMS,"it was easy to recognise that the SMS were sent from a corporate number, not a personal one",supports
+S28,Q1,Showing owner names raised trust,n/a,PDF p.2,the inclusion of business owner names greatly increases trust in the directory,supports
+S28,Q1,Helpers were met with suspicion,n/a,PDF p.11,people think that we are thieves,supports
+S37,Q1,People prefer one agent they know,58 of 72; trust was the top reason for 47,PDF p.6,preferred to use specific agents regularly (n=58),supports
+S37,Q1,Close to half worried about data they gave to agents,29 of 72,PDF p.11,Close to half (n=29) were concerned about disclosed data,opposes
+S37,Q1,Many share data in spite of worry,45 of 72; half of them worried,PDF p.11,half of these had previously indicated being concerned about disclosed data,supports
+S25,Q1,Customers take security advice because they trust the manager,n/a,PDF p.10,they trust the cybercafe managers and view them as experts,supports
+S50,Q1,Nobody interviewed worried about the chatbot’s privacy,n/a,Section: Acceptability and perceived value of chatbot,None of the participants were concerned with the privacy or the security of the chatbot,opposes
+S38,Q1,Few blamed spam,21 of 773 (2.72%),Section: CATI method exploring reasons for IVR-RDD survey non-participation,Though it was spam,opposes
+S32,Q1,Half of the Tanzanian government sites tested had serious security holes,"40 of 79 (50.6%), tested in 2016",PDF p.1,40 out of 79 (50.6%) assessed websites have one or more high-severity vulnerability,context

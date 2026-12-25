@@ -64,7 +64,7 @@ Help from a person at the start gets more people in. That is not the same as kee
 - **For:** in the Kwale trial, 30 of the 136 non-users who were reached had taken the first message for a scam (S03).
 - **Against:** in Uganda, few people gave this reason for not finishing an automated call. Far more were busy or confused (S38).
 
-Q1 looks at trust in more depth.
+[Q1](q1-first-visit-trust.md) looks at trust in more depth. It grades a narrower claim, that real messages are often taken for scams, at B.
 
 ### 7. The moment of contact matters
 

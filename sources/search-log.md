@@ -158,6 +158,26 @@ All on 25 December 2026.
 
 S53 to S57 and S59 were found during earlier rounds.
 
+## Round 7: Q1, trust on the first visit
+
+All on 25 December 2026.
+
+| Where | Search | Results | Used |
+| --- | --- | --- | --- |
+| Web | Trust, scam and phone experiment, Kenya | 10 | S61; led to S65 |
+| arXiv | Human-computer interaction studies in Kenya | Not counted | S66. Papers on mobile money login and on pharmacies were seen but do not measure trust |
+| Europe PMC | Trust in the title, with app or digital, East Africa | 133 | None fitted |
+| Europe PMC | Privacy or data protection in the title, East Africa | 180 | None fitted |
+| Web | First impression, 50 milliseconds, trust in websites | 10 | None; see rejected.md. The often-quoted Stanford figure of 46.1% was not found at its source |
+| Web | Sender name or government endorsement, trust experiment | 10 | S64 |
+| Web | Trust in eCitizen and Huduma Namba | 10 | None. A 2025 report on Kenya and Zambia from Strathmore University asked organisations, not users |
+| OpenAlex | Trust, sender, SMS, randomised, Africa | 114 | S67 |
+| OpenAlex | Trust, app, first use, trial, Kenya, Uganda, Tanzania | 613, first 12 looked at | None fitted |
+| OpenAlex | Privacy worry and willingness to use an app, low-income country | 12,073, first 12 looked at | None fitted |
+| Web | Sender identity and first contact, randomised, Africa | 10 | S68. A trial in Mozambique (Batista and others, 2022) was opened but is about sharing vouchers with strangers |
+
+S62 and S63 were found during earlier rounds.
+
 ## Wanted but not read
 
 | Source | Why it matters | Problem |
@@ -174,6 +194,8 @@ S53 to S57 and S59 were found during earlier rounds.
 | Habyarimana and Jack, 2018. Savings on a phone in Kenya, with reminders | Kenyan trial of reminders | Website blocked access |
 | South African trial of WhatsApp against SMS for mothers | Direct test of the channel | Report link no longer works |
 | Jordan and others, 2024. Supporting equitable access to learning via SMS in Kenya, doi 10.1111/bjet.13533 | Kenyan evidence on who keeps learning by phone | Open access, but the publisher blocked us and the repository returned an error |
+| Garbe and others, 2023. Who wants to be legible? | Views on digital ID in Africa | The repository blocks automated downloads |
+| Lindgaard and others, 2006, doi 10.1080/01449290500330448 | Origin of the 50 milliseconds claim | Paywalled; abstract only |
 | Welle and others, 2015. Testing the Waters | Water reporting systems that failed | Repository gave an empty file |
 | Nah, 2004. A study on tolerable waiting time | Origin of waiting-time claims | Repository gave an empty file |
 | Okonkwo, Huisman and Taylor, 2022, doi 10.1080/20421338.2021.1911910 | Why Africans stop using apps | Paywalled. The thesis behind it was read in part and set aside, see rejected.md |
