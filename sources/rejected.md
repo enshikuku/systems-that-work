@@ -53,3 +53,19 @@ Popular figures that turned out to be weaker than they sound. The studies are no
 **The problem:** two tables about different questions show exactly the same counts. Table 5.7 (features of apps, PDF p.134) and Table 5.17 (reasons for not adopting, PDF p.147) match on all four shared rows. For example, "ease of use" and "takes up phone memory" both show 45, 95, 343, 417 and 385 answers. At least one table must be wrong, and we cannot tell which. The people were also a convenience sample from universities.
 
 **What does hold up:** nothing we can use until the author or journal clears this up. It may be a simple copying mistake.
+
+## "The average app loses 77% of its users within three days"
+
+**Comes from:** a [blog post by an investor](https://andrewchen.com/new-data-shows-why-losing-80-of-your-mobile-users-is-normal-and-that-the-best-apps-do-much-better/), written with the head of an app data company, Quettra. It uses data from more than 125 million Android phones.
+
+**The problem:** the post counts people active *on that day*, not people lost for good. It says so itself: some may simply use the app once a week. No method, date range or country is given. It is often repeated as "77% of users never come back", which the post does not say.
+
+**What does hold up:** use usually falls sharply in the first days. How far depends on what the app is for.
+
+## "It takes 21 days to form a habit"
+
+**Comes from:** a popular book by Maxwell Maltz, *Psycho-Cybernetics*, according to [a 2024 review of 20 studies](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11641623/) (S51). We did not open the book.
+
+**The problem:** the review rejects the figure. The middle value was 59 to 66 days, and single people ranged from 4 to 335.
+
+**Take care with "66 days" too:** it is one study's middle value for habits such as eating fruit. It says nothing about using an app.

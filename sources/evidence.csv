@@ -102,3 +102,35 @@ S44,Q2,Use fell sharply once help ended,"97.1%, 45.8%, 7.9%",Section: Results,"5
 S34,Q2,Extra smartphone lessons alone had no clear effect,n/a,Section: Factor Interaction Effects on Primary and Secondary Outcomes,the digital support factor showing no significant main effect,opposes
 S23,Q2,People feared damaging the phone,No count given,PDF p.25,"autonomous, it will be necessary to decrease their anxiety about pressing keys",supports
 S28,Q2,More menu screens put people off,46.4% of testers,PDF p.6,"deters their use, 46.4%",supports
+S45,Q3,A notification gives a small lift,3.9%; ratio 1.039 (1.01 to 1.08),Section: Results,3.9% more likely to engage with the app in the next 24 hours,supports
+S45,Q3,Most users had notifications off,"2,045 of 3,300 (61.96%)",Section: Participant Characteristics,61.96% (2045/3300) of the users did not have push notifications enabled,limit
+S46,Q3,Messages changed what farmers bought,Odds ratio 1.22 (1.16 to 1.29),PDF p.3,"1.22 (95% CI: 1.16, 1.29)",supports
+S46,Q3,The change is small in plain numbers,About 2 percentage points,PDF p.6,"2 percentage points (95% CI 0.01 to 0.03, N=6)",limit
+S46,Q3,Effects shrank once messages stopped,n/a,PDF p.32,suggestive evidence of effect decay after the end of these interventions,supports
+S46,Q3,A second season of messages did not wear people out,Odds ratio 1.29 (1.15 to 1.45),PDF p.32,little empirical support for the idea that re-treating farmers with text messages will lead to fatigue,opposes
+S46,Q3,More than two repeats added nothing clear,n/a,PDF p.36,driven by receiving at least two SMS messages,supports
+S46,Q3,Wording made little difference,n/a,PDF p.35,All framings appear to be equally effective,supports
+S46,Q3,Few asked for a call when offered one,15%,PDF p.36,Only 15% of farmers assigned to the SMS+Call Offer group requested a call,context
+S47,Q3,Two years of messages did not change attendance,Ratios 1.00 and 1.01,Section: Effect of Mobile WACh-X on primary outcomes.,no significant difference between arms in on-time attendance up to 24 months postpartum,opposes
+S47,Q3,People were already doing well,88.5% of visits on time,Section: Effect of Mobile WACh-X on primary outcomes.,88.5% of visits were attended within 2 weeks of scheduled dates,context
+S47,Q3,People liked it even though it changed little,91.3% and 94.2%,Section: Effect of Mobile WACh-X on secondary outcomes.,91.3% of 1-way participants and 94.2% of 2-way participants strongly agreed that they would recommend,context
+S48,Q3,More women made the advised visits after birth,7.4 points (3.5 to 11.3),Section: Intervention impact on knowledge and preparedness across the pregnancy,"7.4 ppt (95% CI [3.5, 11.3]; p < 0.001) increase",supports
+S48,Q3,About three quarters of those enrolled take an active part,3 in 4,Section: Discussion,only 3/4 of enrollees actively engage with PROMPTS,context
+S49,Q3;Q4,Reminders nearly doubled vaccination,65.4% vs 35.5%,Section: Intervention Effects,"65.4%, 51/78 vs 35.5%, 27/76",supports
+S49,Q3,Many parents did not know a dose was due,41.6% knew,Section: Characteristics of the Study Population,41.6% (64/154) knew their adolescent was due,context
+S49,Q3,"Given the choice, many chose a voice call",38% (30 of 78),Section: Results,remaining 38% (n=30) requesting automated phone reminders,supports
+S50,Q3,Few used it often,20% more than three times,Section: Acceptability and perceived value of chatbot,20% of participants reporting more than three distinct interactions,supports
+S50,Q3,People valued getting answers when they wanted them,n/a,Section: Discussion,reliable information quickly and when they wanted it,context
+S51,Q3,"Habits take about two months, with a very wide range",59 to 66 days; 4 to 335,Section: 4. Discussion,59 to 66 days (median),context
+S51,Q3,The 21-day idea is not supported,n/a,Section: 4. Discussion,clearly refute the popular notion that habits can be formed in approximately 21 days,opposes
+S52,Q3,Reminders did not raise savings,n/a,PDF p.2,the SMS treatment very clearly does not increase savings,opposes
+S20,Q3,"Weekly messages helped, compared with none",53% vs 40%,Section: Results,compared with 40% of participants in the control group (P=0.03),supports
+S17,Q3,Answering people kept earlier volunteers reporting,9.2 points on 17.5%,PDF p.14,9.2 per cent more likely in absolute terms compared to a baseline activity rate of 17.5 per cent,supports
+S17,Q3,It raised the number of reports from earlier volunteers,79%,PDF p.14,79 per cent increase in reporting,supports
+S20,Q3,Daily messages did not help,41% vs 40%,Section: Intention-to-treat analysis (daily and weekly reminders),"(41 vs. 40%, P = 0.92)",opposes
+S20,Q3,"Without messages, good habits faded over the year",60% to 46%,Section: Adherence in the control group,declined to 46% in weeks,context
+S24,Q3,Some people want fewer messages,"30.1% of men, 13.7% of women",Section: Trust and comprehension of SMS,30·1 % of men and 13·7 % of women,supports
+S34,Q3,People finished more when every part was open from the start,3.99 vs 2.91 modules (raw averages),Section: Results,unstructured design use resulted in significantly more modules completed,supports
+S22,Q3,Reminders on day 1 and day 7 did not visibly help,n/a,Section: Discussion,we did not find this in our study in which registered participants received reminder messages on day 1 and day 7,opposes
+S22,Q3;Q4,Most who stopped had done what they came for,39 of 41,Section: Ithaka user experience,39/41 (95.1%) respondents stated that they used the app to completion,supports
+S48,Q3,Mothers got many messages and the service still helped,10 to 40 a month,Section: Intervention,participants are sent roughly 10 to 40 messages per month during pregnancy,context

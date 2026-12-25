@@ -124,6 +124,23 @@ All on 25 December 2026.
 
 S39 and S44 were found during earlier rounds.
 
+## Round 5: Q3, coming back
+
+All on 25 December 2026.
+
+| Where | Search | Results | Used |
+| --- | --- | --- | --- |
+| Web | SMS reminders, randomised, Kenya, re-engagement, message fatigue, opt-out | 10 | S47 |
+| Web | Origin of "77% of users lost in three days" | 20 | Listed in rejected.md |
+| Web | Origin of the 21-day and 66-day habit figures | 10 | Listed in rejected.md |
+| Web | Randomised reminders, digital savings, mobile money or loan apps, Kenya, use months later | 10 | S52 |
+| Web | WhatsApp or SMS message frequency, opt-out rate, sub-Saharan Africa | 10 | None; no opt-out rates found |
+| Europe PMC | Habit formation time, systematic review | 4 | S51 |
+| Europe PMC | Reminders or notifications in the title, randomised, fatigue or opt-out, East Africa | 96 | S49 |
+| Europe PMC | Engagement or retention with an app or messages, African countries | 26 | None new |
+
+S45, S46, S48 and S50 were found during earlier rounds. The Lally paper on habits is paywalled, so its figures come from S51.
+
 ## Wanted but not read
 
 | Source | Why it matters | Problem |
@@ -137,6 +154,8 @@ S39 and S44 were found during earlier rounds.
 | Plantwise data collection app, Kenya, 2019, doi 10.1080/10496505.2019.1609967 | App downloaded but little used | Paywalled |
 | Kizilcec and others, 2021, AERA Open, doi 10.1177/23328584211014860 | Mobile learning in Kenya | Publisher blocked access |
 | Lally and others. How are habits formed | Origin of the 66-day habit figure | Paywalled |
+| Habyarimana and Jack, 2018. Savings on a phone in Kenya, with reminders | Kenyan trial of reminders | Website blocked access |
+| South African trial of WhatsApp against SMS for mothers | Direct test of the channel | Report link no longer works |
 | Welle and others, 2015. Testing the Waters | Water reporting systems that failed | Repository gave an empty file |
 | Nah, 2004. A study on tolerable waiting time | Origin of waiting-time claims | Repository gave an empty file |
 | Okonkwo, Huisman and Taylor, 2022, doi 10.1080/20421338.2021.1911910 | Why Africans stop using apps | Paywalled. The thesis behind it was read in part and set aside, see rejected.md |
