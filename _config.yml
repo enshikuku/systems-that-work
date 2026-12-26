@@ -15,6 +15,7 @@ exclude:
   - LICENSE
   - CITATION.cff
   - papers/
+  - assets/shikuku.JPG
   - survey/google-sheet-script.gs
 
 # Titles and descriptions shown in the browser and when a link is shared.
