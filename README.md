@@ -84,4 +84,6 @@ The first edition is finished, but the work goes on. From here, feedback from us
 
 This work is shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). You may use and change it if you give credit. Short quotes from papers belong to their authors and publishers.
 
+**The logo is not covered by CC BY 4.0.** This applies to the logo, the icons and the sharing image in [assets/](assets/). Please ask before you use them.
+
 To cite it, use [CITATION.cff](CITATION.cff).

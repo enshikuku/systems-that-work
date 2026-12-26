@@ -2,6 +2,10 @@
 
 Changes to the method and to findings are logged, with reasons, at the end of [PLAN.md](PLAN.md#changes-to-this-plan).
 
+## After 1.0.1
+
+- Gave the website and the questionnaire a logo, icons and new colours. Grades now show a word beside the letter, and warnings have their own panel. No finding, grade, figure, source or survey question changed.
+
 ## 1.0.1, 26 December 2026
 
 Made the work easier to open, read and share. No finding, grade, figure or source changed.

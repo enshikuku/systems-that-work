@@ -6,21 +6,26 @@
 {%- assign description = page.description | default: site.description %}
 <title>{{ page.title | default: site.title | escape }}{% if page.title and page.title != site.title %} | {{ site.title }}{% endif %}</title>
 <meta name="description" content="{{ description | escape }}">
+<meta name="theme-color" content="#17324d">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
 <meta property="og:description" content="{{ description | escape }}">
 <meta property="og:url" content="{{ page.url | absolute_url | remove: 'index.html' }}">
-<meta property="og:image" content="{{ '/assets/share.png' | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/share-image.png' | absolute_url }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{{ '/assets/favicon.png' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=1.0.1">
+<meta property="og:image:alt" content="The Systems that work logo and name">
+<link rel="icon" href="{{ '/assets/favicon/favicon.ico' | relative_url }}" sizes="48x48">
+<link rel="icon" href="{{ '/assets/favicon/favicon-32x32.png' | relative_url }}" sizes="32x32" type="image/png">
+<link rel="icon" href="{{ '/assets/favicon/favicon-16x16.png' | relative_url }}" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="{{ '/assets/favicon/apple-touch-icon.png' | relative_url }}" sizes="180x180">
+<link rel="manifest" href="{{ '/assets/favicon/site.webmanifest' | relative_url }}">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=2">
 </head>
 <body>
 <header class="bar"><nav aria-label="Main">
-<a href="{{ '/' | relative_url }}">Systems that work</a>
+<a class="home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo-80.png' | relative_url }}" width="40" height="40" alt="">Systems that work</a>
 <a href="{{ '/GUIDE.html' | relative_url }}">Guide</a>
 <a href="{{ '/' | relative_url }}#findings">Findings</a>
 <a href="{{ '/survey/' | relative_url }}">Questionnaire</a>
@@ -32,24 +37,54 @@
 {%- capture csv2 %}"{{ '/sources/evidence.csv' | relative_url }}"{% endcapture %}
 {%- assign quotes = '"https://github.com/enshikuku/systems-that-work/blob/main/sources/evidence.csv"' %}
 {%- assign text = content | replace: csv, list | replace: csv2, quotes | replace: '>PLAN.md</a>', '>the research plan</a>' | replace: '>REVIEW.md</a>', '>the review</a>' | replace: '>sources.csv</a>', '>the list of studies</a>' | replace: '>evidence.csv</a>', '>the table of quotes</a>' | replace: '>rejected.md</a>', '>claims to handle with care</a>' %}
+
+{%- comment %} Grade labels always show the letter and a word, never colour alone. {% endcomment %}
+{%- assign b = '<span class="grade b">B: several good studies</span>' %}
+{%- assign c = '<span class="grade c">C: one good study, or weaker ones</span>' %}
 {%- if page.path contains 'findings/' %}
 {%- for s in site.data.sources %}{% capture link %}<a href="{{ '/sources/' | relative_url }}#{{ s.id }}">{{ s.id }}</a>{% endcapture %}{% assign text = text | replace: s.id, link %}{% endfor %}
-{%- assign parts = text | split: '</h1>' %}
-{{ parts[0] }}</h1>
-{% include how-to-read.html %}
-{{ parts[1] }}
-{%- else %}
-{{ text }}
+{%- assign text = text | replace: '<strong>Grade B</strong>', '<strong class="grade b">Grade B: several good studies</strong>' | replace: '<strong>Grade C</strong>', '<strong class="grade c">Grade C: one good study, or weaker ones</strong>' | replace: '<strong>Grade B', '<strong class="grade b">Grade B' | replace: '<strong>Grade C, old', '<strong class="grade c">Grade C: one good study, or weaker ones, old' | replace: '<strong>Grade C', '<strong class="grade c">Grade C' | replace: '<strong>Grade D', '<strong class="grade">Grade D' | replace: '· <strong>Setting', '<strong class="setting">Setting' %}
+{%- capture how %}{% include how-to-read.html %}<h2 id="findings">Findings</h2>{% endcapture %}
+{%- assign text = text | replace: '<h2 id="findings">Findings</h2>', how %}
+{%- elsif page.path == 'GUIDE.md' %}
+{%- comment %} In the advice tables, the grade is the cell after the link to the finding. {% endcomment %}
+{%- capture gap %}</a></td>
+      <td>{% endcapture %}
+{%- capture end %}</td>{% endcapture %}
+{%- capture from1 %}{{ gap }}B{{ end }}{% endcapture %}{% capture to1 %}{{ gap }}{{ b }}{{ end }}{% endcapture %}
+{%- capture from2 %}{{ gap }}C{{ end }}{% endcapture %}{% capture to2 %}{{ gap }}{{ c }}{{ end }}{% endcapture %}
+{%- capture from3 %}{{ gap }}C, old{{ end }}{% endcapture %}{% capture to3 %}{{ gap }}{{ c }} old{{ end }}{% endcapture %}
+{%- capture from4 %}{{ gap }}B, C{{ end }}{% endcapture %}{% capture to4 %}{{ gap }}{{ b }} {{ c }}{{ end }}{% endcapture %}
+{%- capture from5 %}{{ gap }}C, C{{ end }}{% endcapture %}{% capture to5 %}{{ gap }}{{ c }} {{ c }}{{ end }}{% endcapture %}
+{%- capture from6 %}{{ gap }}B for loading only{{ end }}{% endcapture %}{% capture to6 %}{{ gap }}{{ b }} for loading only{{ end }}{% endcapture %}
+{%- assign text = text | replace: from1, to1 | replace: from2, to2 | replace: from3, to3 | replace: from4, to4 | replace: from5, to5 | replace: from6, to6 | replace: ', grade B,', ', <span class="grade b">grade B: several good studies</span>,' | replace: ', grade C,', ', <span class="grade c">grade C: one good study, or weaker ones</span>,' | replace: ', grade D)', ', <span class="grade">grade D: studies disagree</span>)' %}
 {%- endif %}
+
+{%- comment %} The paragraph that starts with page.warn_start is the page's main warning. It goes in a panel with a heading. {% endcomment %}
+{%- if page.warn_start and text contains page.warn_start %}
+{%- assign halves = text | split: page.warn_start %}
+{%- assign warning = halves[1] | split: '</p>' | first %}
+{%- capture whole %}{{ page.warn_start }}{{ warning }}</p>{% endcapture %}
+{%- capture panel %}<section class="warn"><h2>{{ page.warn_title }}</h2>{{ whole }}</section>{% endcapture %}
+{%- assign text = text | replace_first: whole, panel %}
+{%- endif %}
+{{ text }}
 </main>
-<footer><p>A personal project by Shikuku Emmanuel, made with help from Claude, an AI model. You may use and share it if you give credit (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://github.com/enshikuku/systems-that-work">See the files on GitHub</a></p></footer>
+<footer class="foot">
+<p>A personal project by Shikuku Emmanuel, made with help from Claude, an AI model.</p>
+<p>You may use and share the text if you give credit (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). The logo is not covered by that licence.</p>
+{%- if site.logo_credit %}
+<p>Logo credit: {{ site.logo_credit }}</p>
+{%- endif %}
+<p class="go"><a href="{{ '/survey/' | relative_url }}">Questionnaire</a><a href="https://github.com/enshikuku/systems-that-work">See the files on GitHub</a></p>
+</footer>
 <script>
-/* Labels each table cell with its column name, so wide tables can be read on a phone. */
+/* A wide table scrolls sideways. Say so, and let the keyboard reach it. */
 document.querySelectorAll("table").forEach(function(t){
- var h=[].map.call(t.querySelectorAll("thead th"),function(c){return c.textContent});
- if(h.length<3) return;
- t.classList.add("stack");
- t.querySelectorAll("tbody tr").forEach(function(r){[].forEach.call(r.cells,function(c,i){c.setAttribute("data-label",h[i])})});
+ if(t.scrollWidth<=t.clientWidth+1) return;
+ t.tabIndex=0;
+ var p=document.createElement("p");p.className="slide";p.textContent="Slide the table sideways to see all of it.";
+ t.before(p);
 });
 </script>
 </body>

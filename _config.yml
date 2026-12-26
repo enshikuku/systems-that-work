@@ -3,6 +3,9 @@ description: What helps people start, return to and finish using websites, apps 
 url: https://enshikuku.github.io
 baseurl: /systems-that-work
 
+# When the logo's credit is known, remove the # below and fill it in. The footer then shows it.
+# logo_credit: ""
+
 # The list of sources on the website is built from sources/sources.csv.
 data_dir: sources
 
@@ -50,3 +53,15 @@ defaults:
     values: {title: "How do cost, phones and slow connections affect use?", description: "Data cost, cheap phones, shared phones and hard menus act early. Many people rely on a helper."}
   - scope: {path: findings/q6-why-systems-are-abandoned.md}
     values: {title: "Why have digital systems in Africa been abandoned?", description: "Most closures we could trace began with the organisation, not the users."}
+
+  # The warning shown in a panel near the top of each page. warn_start is how its paragraph begins.
+  - scope: {path: findings}
+    values: {warn_title: "How far to trust this", warn_start: "<p><strong>Status:"}
+  - scope: {path: GUIDE.md}
+    values: {warn_title: "How far to trust this", warn_start: "<p><strong>No user has taken part"}
+  - scope: {path: REVIEW.md}
+    values: {warn_title: "Who did the review", warn_start: "<p>On this date a reviewer"}
+  - scope: {path: study/design.md}
+    values: {warn_title: "Not started", warn_start: "<p><strong>Status: left"}
+  - scope: {path: study/consent-form.md}
+    values: {warn_title: "Draft", warn_start: "<p><strong>Not ready to use"}

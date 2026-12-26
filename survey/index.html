@@ -11,46 +11,58 @@
 <meta property="og:title" content="Tell us how the system worked for you">
 <meta property="og:description" content="A short questionnaire about a website, app or phone service you have used. We do not ask for your name.">
 <meta property="og:url" content="https://enshikuku.github.io/systems-that-work/survey/">
-<meta property="og:image" content="https://enshikuku.github.io/systems-that-work/assets/share.png">
+<meta property="og:image" content="https://enshikuku.github.io/systems-that-work/assets/share-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/favicon.png">
+<meta name="theme-color" content="#17324d">
+<link rel="icon" href="../assets/favicon/favicon.ico" sizes="48x48">
+<link rel="icon" href="../assets/favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="../assets/favicon/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="apple-touch-icon" href="../assets/favicon/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="../assets/favicon/site.webmanifest">
 <style>
-:root{--ink:#20262b;--quiet:#56616a;--rule:#b9c1c7;--pen:#1f3a93;--marker:#ffe27a;--bad:#a61b1b;--paper:#fff}
+/* Same colours as assets/site.css. */
+:root{--navy:#17324d;--blue:#1b4f8a;--ink:#20262b;--quiet:#5a6570;--paper:#fff;--yellow:#ffeaa8;--blue-pale:#e6f6fc;--coral-pale:#ffe8e3;--rule:#d5dae1;--sky:#69d5f5;--coral:#ff826e;--bad:#a61b1b;--serif:Georgia,"Noto Serif",serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.55 Verdana,"DejaVu Sans",Roboto,sans-serif}
 main{max-width:40rem;margin:0 auto;padding:1.75rem 1.1rem 4rem}
-h1{font-size:1.65rem;line-height:1.25;margin:0 0 .8rem}
-h2{font-size:1.2rem;margin:2.8rem 0 0;padding-top:1.1rem;border-top:3px solid var(--ink)}
+h1,h2{font-family:var(--serif);color:var(--navy)}
+h1{font-size:1.75rem;line-height:1.25;margin:0 0 .8rem}
+h2{font-size:1.35rem;line-height:1.3;margin:2.8rem 0 0;padding-top:1.1rem;border-top:3px solid var(--navy)}
 p{margin:.6rem 0}
-a{color:var(--pen)}
+a{color:var(--blue)}
 [hidden]{display:none!important}
 .quiet{color:var(--quiet);font-size:.94rem}
 fieldset,.q{border:0;padding:0;margin:1.9rem 0 0;min-width:0}
 legend,.q>label{display:block;font-weight:700;padding:0;margin-bottom:.45rem}
 .hint{color:var(--quiet);font-size:.94rem;margin:0 0 .5rem}
 .opt{display:flex;gap:.75rem;align-items:flex-start;min-height:2.9rem;padding:.65rem .6rem;border-bottom:1px solid var(--rule);cursor:pointer}
-.opt input{flex:none;width:1.35rem;height:1.35rem;margin:.1rem 0 0;accent-color:var(--pen)}
-.opt:has(input:checked){background:var(--marker)}
+.opt input{flex:none;width:1.35rem;height:1.35rem;margin:.1rem 0 0;accent-color:var(--blue)}
+.opt:has(input:checked){background:var(--yellow)}
 input[type=text],textarea{width:100%;font:inherit;color:inherit;background:#fff;padding:.7rem;border:2px solid var(--quiet);border-radius:3px}
 textarea{min-height:6rem;resize:vertical}
-:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 .err{color:var(--bad);font-weight:700;margin:.2rem 0 .5rem}
 .wrong{border-left:5px solid var(--bad);padding-left:.8rem}
-.box{border:3px solid var(--ink);padding:1rem;margin:1.5rem 0}
-.box.bad{border-color:var(--bad)}
+.box{background:var(--blue-pale);border-left:4px solid var(--sky);padding:1rem;margin:1.5rem 0}
+.box.bad{background:var(--coral-pale);border-color:var(--coral)}
 .box h2{border:0;margin:0;padding:0}
-button{font:inherit;font-weight:700;padding:.8rem 1.2rem;border-radius:3px;border:2px solid var(--pen);cursor:pointer;min-height:3rem}
-.main{background:var(--pen);color:#fff}
-.plain{background:#fff;color:var(--pen)}
+button{font:inherit;font-weight:700;padding:.8rem 1.2rem;border-radius:3px;border:2px solid var(--blue);cursor:pointer;min-height:3rem}
+.main{background:var(--blue);color:#fff}
+.plain{background:#fff;color:var(--blue)}
 .row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
 @media(max-width:30rem){.row button{width:100%}}
+.bar{border-bottom:3px solid var(--navy)}
+.bar a{display:flex;align-items:center;gap:.7rem;max-width:40rem;min-height:3.4rem;margin:0 auto;padding:.3rem 1.1rem;font:700 1.25rem/1.2 var(--serif);color:var(--navy);text-decoration:none}
+.foot{background:var(--navy);color:#fff;font-size:.94rem;padding:1.2rem 0 1.6rem}
+.foot p{max-width:40rem;margin:0 auto;padding:.3rem 1.1rem}
+.foot a{color:#fff;display:inline-flex;align-items:center;min-height:2.75rem}
+.foot :focus-visible{outline-color:#fff}
 </style>
 </head>
 <body>
+<header class="bar"><a href="../"><img src="../assets/logo-80.png" width="40" height="40" alt="">Systems that work</a></header>
 <main>
-<p class="quiet"><a href="../">Systems that work: about this research</a></p>
 <noscript><p class="box bad">This questionnaire needs JavaScript. Please turn it on, or use another browser.</p></noscript>
 
 <section id="closed" class="box" hidden>
@@ -91,6 +103,7 @@ button{font:inherit;font-weight:700;padding:.8rem 1.2rem;border-radius:3px;borde
 <div class="row"><button type="button" class="plain" id="again">Start a new answer</button></div>
 </section>
 </main>
+<footer class="foot"><p>A personal project by Shikuku Emmanuel, made with help from Claude, an AI model. The logo is not covered by the CC BY 4.0 licence.</p><p><a href="../">About this research</a></p></footer>
 
 <script>
 "use strict";
