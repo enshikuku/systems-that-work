@@ -1,8 +1,8 @@
 # A guide for builders
 
-For people who build websites, apps and phone services used on cheap phones, slow connections, or for the first time, above all in Kenya and East Africa.
+If you build websites, apps or phone services, this is for you, above all if the people using them are in Kenya or East Africa, on cheap phones and slow internet, or doing it for the first time. I'm Emmanuel, and I build them too. I wanted to know what is true for people here, and not only in America and Europe.
 
-**No user has taken part in this work, and this guide is untested with users.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Feedback from users will be [collected over time](PLAN.md#6-feedback-from-users).
+**No user has taken part in this work, and this guide is untested with users.** Claude, an AI, did the reading and helped me write it. There are 68 studies and reports behind it, 52 read in full and the rest in part. I've checked five numbers in three of the papers myself, and nobody has checked the rest by hand. Feedback from users will be [collected over time](PLAN.md#6-feedback-from-users).
 
 ## How to read it
 
@@ -16,8 +16,6 @@ Each piece of advice links to the finding behind it and shows that finding's gra
 | D | The studies disagree |
 | E | Our own judgement |
 
-A person's check alone never raises a grade.
-
 The grade is about how strong the evidence is. A separate label says where it comes from:
 
 | Setting | Meaning |
@@ -26,39 +24,27 @@ The grade is about how strong the evidence is. A separate label says where it co
 | Mixed | They come from Africa and from elsewhere |
 | Borrowed | They were done outside Africa, or tested phones and pages in many countries |
 
-**The grade belongs to the finding, not to the advice.** The step from "this is what happened" to "so do this" is always our judgement. Few studies tested the advice itself.
+**The grade belongs to the finding, not to the advice.** Going from "this is what happened" to "so do this" is always a judgement, and few studies tested the advice itself.
 
-The advice is in two parts. Part 1 is marked Local or Mixed. Part 2 is borrowed from other places and may not hold here.
-
-**Words used here**
-
-- **USSD:** the menus you open by dialling a code such as `*123#`. They work on almost any phone, without internet.
-- **Onboarding:** the first steps that show a new user how a system works.
-- **Q2.1** and similar codes: the question and the finding. Q2.1 is finding 1 under question 2.
+Part 1 is marked Local or Mixed. Part 2 is borrowed from other places and may not hold here. You'll also see codes such as Q2.1, which means finding 1 under question 2. And two words that may be new: **USSD** is the menus you open by dialling a code such as `*123#`, which work on almost any phone, without internet. **Onboarding** is the first steps that show a new user how a system works.
 
 ## If you only do five things
 
-**The grade is for the finding, not for the advice.** None of these five has been properly tested as advice. Each one is our judgement about what to do, given the finding.
+None of these five has been properly tested as advice. Each one is a judgement about what to do, given the finding.
 
-1. **Give people something useful before you ask for an account.**
-   - Finding: steps before the first useful result lose people. ([Q2.1](findings/q2-getting-people-started.md#1-steps-before-the-first-useful-result-lose-people), grade B, Local)
-   - The advice is untested. We found no study here that removed the account and measured what happened.
-2. **Say who you are, through a channel people already know, before you message them.**
-   - Finding: real messages are often taken for scams. ([Q1.1](findings/q1-first-visit-trust.md#1-real-messages-are-often-taken-for-scams), grade C, Local)
-   - The advice is untested. We found no trial of a known sender against an unknown one that measured real use.
-3. **Do not make a download the first step.**
-   - Finding: some people resist downloading an app, even one they like once it is installed. ([Q5.1b](findings/q5-cost-devices-and-slow-connections.md#1b-some-people-resist-downloading-an-app-even-one-they-like), grade C, Local)
-   - The advice is untested. The finding rests mainly on one study, where people chose for themselves.
-4. **Design for the helper as well as the user.**
-   - Finding: many people use a system through a helper they trust. ([Q5.4](findings/q5-cost-devices-and-slow-connections.md#4-many-people-use-a-system-through-a-helper-they-trust), grade B, Local)
-   - The advice has had one small try, with 31 households and paid agents. Use was higher, but the trial was not built to prove it. A "helper mode" is untested.
-5. **Agree who pays and who is in charge in year two.**
-   - Finding: systems close when the organisation behind them changes or stops paying. ([Q6.1](findings/q6-why-systems-are-abandoned.md#1-systems-close-when-the-organisation-behind-them-changes-or-stops-paying), grade B, Local)
-   - The advice is untested. We found no study that compared systems with and without such an agreement.
+**1. Give people something useful before you ask for an account.** Steps before the first useful result lose people. ([Q2.1](findings/q2-getting-people-started.md#1-steps-before-the-first-useful-result-lose-people), grade B, Local) No study turned up here that removed the account and measured what happened.
+
+**2. Say who you are, through a channel people already know, before you message them.** Otherwise your real message may be taken for a scam, as often happens. ([Q1.1](findings/q1-first-visit-trust.md#1-real-messages-are-often-taken-for-scams), grade C, Local) There was no trial of a known sender against an unknown one that measured real use.
+
+**3. Do not make a download the first step.** Some people resist downloading an app, even one they like once it is installed. ([Q5.1b](findings/q5-cost-devices-and-slow-connections.md#1b-some-people-resist-downloading-an-app-even-one-they-like), grade C, Local) That rests mainly on one study, where people chose for themselves.
+
+**4. Design for the helper as well as the user.** Many people use a system through a helper they trust. ([Q5.4](findings/q5-cost-devices-and-slow-connections.md#4-many-people-use-a-system-through-a-helper-they-trust), grade B, Local) This one has had a small try, with 31 households and paid agents. Use was higher, but the trial was not built to prove it. A "helper mode" is untested.
+
+**5. Agree who pays and who is in charge in year two.** Systems close when the organisation behind them changes or stops paying. ([Q6.1](findings/q6-why-systems-are-abandoned.md#1-systems-close-when-the-organisation-behind-them-changes-or-stops-paying), grade B, Local) No study compared systems with and without such an agreement.
 
 ## Part 1: at least partly from settings like ours
 
-"Like ours" means Africa, and mostly Kenya, Tanzania and Uganda. It does not mean proven for every user or every system.
+"Like ours" means Africa, and mostly Kenya, Tanzania and Uganda. Your own users may still be different.
 
 ### Before you launch
 
@@ -92,7 +78,7 @@ The advice is in two parts. Part 1 is marked Local or Mixed. Part 2 is borrowed 
 | Do this | Because | Finding | Grade | Setting |
 | --- | --- | --- | --- | --- |
 | Do not make a download the first step. Offer the app once people have used the service, and help them install it | In one study, smartphone owners were reluctant to download an app, but 76.9% preferred it when it was already installed | [Q5.1b](findings/q5-cost-devices-and-slow-connections.md#1b-some-people-resist-downloading-an-app-even-one-they-like) | C | Local |
-| Build a safe way for a helper to assist without the password | Agents and cafe staff already do the work, and see private details | [Q5.4](findings/q5-cost-devices-and-slow-connections.md#4-many-people-use-a-system-through-a-helper-they-trust) | B | Local |
+| Build a safe way for a helper to assist without the password | M-Pesa agents and staff at the cyber already do the work, and see private details | [Q5.4](findings/q5-cost-devices-and-slow-connections.md#4-many-people-use-a-system-through-a-helper-they-trust) | B | Local |
 | Keep important information where people can find it again | The phone may be shared, borrowed or flat when the message comes | [Q5.3](findings/q5-cost-devices-and-slow-connections.md#3-has-a-phone-does-not-mean-can-use-it-now) | C | Local |
 | Let people change their number and get their account back | Numbers are sometimes shared, changed or wrongly recorded | [Q6.3](findings/q6-why-systems-are-abandoned.md#3-a-phone-number-is-not-a-steady-link-to-one-person) | C | Local |
 | Test the words of each language with the people who will read them | Translated menus were often passed over | [Q5.6](findings/q5-cost-devices-and-slow-connections.md#6-offering-a-local-language-is-not-enough-to-get-it-used) | C | Local |
@@ -141,13 +127,15 @@ These rest mainly on studies outside Africa, or on old ones. Test them with your
 
 ### The evidence disagrees
 
-- **"Ask people to make a plan."** It helped job seekers in South Africa, on paper and in person. It did not help people finish online courses. ([Q4.3](findings/q4-finishing-long-tasks.md#3-asking-people-to-write-a-plan-sometimes-helps), grade D)
-- **"Link the task to people's values."** It helped in some courses and did harm in others. ([Q4.6](findings/q4-finishing-long-tasks.md#6-linking-the-task-to-what-people-care-about-helps-in-some-places-and-harms-in-others), grade D)
-- **"Tell people it is free."** Data cost puts people off, so "this will not use your data" may help. But stressing "free" in one trial of a training course made family and friends suspicious. Say what is free, who pays and why. (Our judgement, grade E, from [Q1.2](findings/q1-first-visit-trust.md#2-an-unexpected-text-brings-very-few-people-but-people-pass-things-on) and [Q5.1a](findings/q5-cost-devices-and-slow-connections.md#1a-data-cost-limits-how-much-people-use-the-internet))
+**"Ask people to make a plan."** It helped job seekers in South Africa, on paper and in person. It did not help people finish online courses. ([Q4.3](findings/q4-finishing-long-tasks.md#3-asking-people-to-write-a-plan-sometimes-helps), grade D)
+
+**"Link the task to people's values."** It helped in some courses and did harm in others. ([Q4.6](findings/q4-finishing-long-tasks.md#6-linking-the-task-to-what-people-care-about-helps-in-some-places-and-harms-in-others), grade D)
+
+**"Tell people it is free."** Data cost puts people off, so "this will not use your data" may help. But stressing "free" in one trial of a training course made family and friends suspicious. Say what is free, who pays and why. (A judgement, grade E, from [Q1.2](findings/q1-first-visit-trust.md#2-an-unexpected-text-brings-very-few-people-but-people-pass-things-on) and [Q5.1a](findings/q5-cost-devices-and-slow-connections.md#1a-data-cost-limits-how-much-people-use-the-internet))
 
 ### Nobody seems to have tested it here
 
-We searched for these in East Africa and found nothing:
+These were searched for in East Africa, and nothing came up:
 
 - how the look of a first screen affects trust and use
 - the same system with and without an account
@@ -160,13 +148,12 @@ If someone tells you what works for one of these, ask for their data.
 
 ### Famous numbers to stop using
 
-Several popular figures do not say what people think they say. See [claims to handle with care](sources/rejected.md) before you quote one.
+Several popular figures do not say what people think they say. Before you quote one, look at [claims to handle with care](sources/rejected.md).
 
 ## What this guide cannot tell you
 
-- **It leans towards health, farming and money services.** Few studies were about shops, jobs or government forms.
-- **Few studies follow the same people for a year or more.** Fewer still ask those who left.
-- **Studies favour things that worked.** Failures are often never written up.
-- **Most searches were in English.** Work in Kiswahili or French may be missing.
+Most of the evidence is about health, farming and money services. If you're building a shop, a jobs site or a government form, there were few studies to go on. Few studies follow the same people for a year or more, and fewer still ask those who left.
+
+Studies also favour things that worked, because failures are often never written up. And most searches were in English, so work in Kiswahili or French may be missing.
 
 The full findings are [listed on the home page](https://enshikuku.github.io/systems-that-work/#findings), every source is in [sources.csv](sources/sources.csv), and quotes with pages are in [evidence.csv](sources/evidence.csv).
