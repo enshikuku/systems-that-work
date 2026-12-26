@@ -17,6 +17,7 @@ To continue in a new session, say "Continue from PROGRESS.md".
 
 ## Next
 
+- Merge sources/evidence-review.csv into sources/evidence.csv, make the six corrections listed in [REVIEW.md](REVIEW.md#evidence-rows), then delete evidence-review.csv.
 - Read the Kenyan health information system paper (Karuri and others, 2014) in full, and decide whether it belongs in Q6.
 - A person checks the key figures in evidence.csv against the papers. Start with the grade B findings.
 - Decide on ethics approval, a research permit and the system to test. See study/design.md.
@@ -43,6 +44,13 @@ To continue in a new session, say "Continue from PROGRESS.md".
 | 25 December 2026 | The guide gives the grade of the finding, not of the advice | Few studies tested the advice itself |
 | 25 December 2026 | "Full (AI)" counts include S04, whose appendices were not read | All of its main text was read |
 | 25 December 2026 | The search stopped at 68 sources, above the target of 40 to 60 | Q1 came last and still needed direct trials |
+
+## Audit after the review, 26 December 2026
+
+- Source IDs, grades in GUIDE.md against findings/, and links between files: all pass.
+- Every new quote was matched to its paper by script.
+- Figures in findings/ were compared with evidence.csv and evidence-review.csv together. Most of those still flagged are rounded or worked out from figures in the rows. Two have no row of their own: 20% of phones in developed regions (S27) and 28 people (S67).
+- The two new web links open. The other links were not tested again.
 
 ## Final audit, 25 December 2026
 

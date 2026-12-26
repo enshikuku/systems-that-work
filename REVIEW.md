@@ -100,6 +100,19 @@ Both can be read legally. Neither was needed for a correction, so neither was ad
 
 Details are in the [search log](sources/search-log.md#wanted-but-not-read).
 
+## Evidence rows
+
+The 46 new quotes behind these changes are in [evidence-review.csv](sources/evidence-review.csv). They belong in [evidence.csv](sources/evidence.csv), but that file was open in another program and could not be changed. Until the two are merged, read these six older rows in evidence.csv with these corrections:
+
+| Source | Row about | Correction |
+| --- | --- | --- |
+| S20 | Lost phones and changed numbers | The phones were given by the study |
+| S14 | "A working national system was closed" | Read "a national system was closed" |
+| S24 | 44.9% using another person's phone | Set by how the sample was picked |
+| S29 | 82.1% naming internet cost | 165 people, not all 240 |
+| S28 | 50.0% using USSD | Number of people not given |
+| S28 | 46.4% put off by many screens | Number answering not given |
+
 ## Where we disagreed
 
 There was no point where the paper showed the reviewer to be wrong. We kept grade B for Q6.1, for the reason given in point 3.

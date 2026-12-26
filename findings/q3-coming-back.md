@@ -111,4 +111,4 @@ These are judgements drawn from the findings (grade E), not tested rules.
 - Opt-out rates. We searched and found none reported.
 - A repeat of the Kampala result with another kind of system.
 
-Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).
+Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv) and [evidence-review.csv](../sources/evidence-review.csv).
