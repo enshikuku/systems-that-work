@@ -1,5 +1,5 @@
 title: Systems that work
-description: What helps people start, return to and finish using websites, apps and phone services, and what makes them leave.
+description: How people move through websites and apps, and how to design them so that people know what to do next. By Emmanuel Shikuku, Eldoret, Kenya.
 url: https://enshikuku.github.io
 baseurl: /systems-that-work
 
@@ -24,8 +24,14 @@ defaults:
     values: {layout: default}
   - scope: {path: GUIDE.md}
     values:
-      title: A guide for builders
+      title: "Evidence: a guide for builders"
       description: Plain advice for people who build websites, apps and phone services for cheap phones, slow connections and first-time users in Kenya and East Africa.
+  - scope: {path: UI-GUIDE.md}
+    values: {title: "Design rules", description: "101 rules for layout, forms, buttons, errors and slow internet. Each has an example, a check and a source."}
+  - scope: {path: AGENTS.md}
+    values: {title: "For AI coding tools", description: "How to give the design rules to an AI coding tool, with a short checklist."}
+  - scope: {path: paper/PLAN.md}
+    values: {title: "Plan for a first paper", description: "Three kinds of paper that could come from this work, and what each still needs."}
   - scope: {path: PLAN.md}
     values: {title: "How the research is done", description: "The question, the rules for judging evidence, and every change made to them."}
   - scope: {path: REVIEW.md}
@@ -60,6 +66,8 @@ defaults:
     values: {warn_title: "How far to trust this", warn_start: "<p><strong>Status:"}
   - scope: {path: GUIDE.md}
     values: {warn_title: "How far to trust this", warn_start: "<p><strong>No user has taken part"}
+  - scope: {path: UI-GUIDE.md}
+    values: {warn_title: "How far to trust this", warn_start: "<p><strong>These rules have not"}
   - scope: {path: REVIEW.md}
     values: {warn_title: "Who did the review", warn_start: "<p>On this date a reviewer"}
   - scope: {path: study/design.md}

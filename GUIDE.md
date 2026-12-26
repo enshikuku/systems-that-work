@@ -1,8 +1,10 @@
-# A guide for builders
+# Evidence: a guide for builders
 
-<img src="assets/emmanuel-160.jpg" width="80" height="80" align="right" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">If you build websites, apps or phone services, this is for you, above all if the people using them are in Kenya or East Africa, on cheap phones and slow internet, or doing it for the first time. I'm Emmanuel, and I build them too. I wanted to know what is true for people here, and not only in America and Europe.
+If you build websites, apps or phone services, this is for you, above all if the people using them are in Kenya or East Africa, on cheap phones and slow internet, or doing it for the first time. I'm Emmanuel, and I build them too. I wanted to know what is true for people here, and not only in America and Europe.
 
 **No user has taken part in this work, and this guide is untested with users.** Claude, an AI, did the reading and helped me write it. There are 68 studies and reports behind it, 52 read in full and the rest in part. I've checked five numbers in three of the papers myself, and nobody has checked the rest by hand. Feedback from users will be [collected over time](PLAN.md#6-feedback-from-users).
+
+Looking for rules about forms, buttons and error messages? They are in the [design rules](UI-GUIDE.md). This page holds the evidence on people and systems.
 
 ## How to read it
 

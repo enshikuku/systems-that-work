@@ -25,7 +25,7 @@
 :root{--navy:#17324d;--blue:#1b4f8a;--ink:#20262b;--quiet:#5a6570;--paper:#fff;--yellow:#ffeaa8;--blue-pale:#e6f6fc;--coral-pale:#ffe8e3;--rule:#d5dae1;--sky:#69d5f5;--coral:#ff826e;--bad:#a61b1b;--serif:Georgia,"Noto Serif",serif}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.55 Verdana,"DejaVu Sans",Roboto,sans-serif}
-main{max-width:40rem;margin:0 auto;padding:1.75rem 1.1rem 4rem}
+main{max-width:40rem;margin:0 auto;padding:0 1.1rem 4rem}
 h1,h2{font-family:var(--serif);color:var(--navy)}
 h1{font-size:1.75rem;line-height:1.25;margin:0 0 .8rem}
 h2{font-size:1.35rem;line-height:1.3;margin:2.8rem 0 0;padding-top:1.1rem;border-top:3px solid var(--navy)}
@@ -54,7 +54,10 @@ button{font:inherit;font-weight:700;padding:.8rem 1.2rem;border-radius:3px;borde
 @media(max-width:30rem){.row button{width:100%}}
 .bar{border-bottom:3px solid var(--navy)}
 .bar a{display:flex;align-items:center;gap:.7rem;max-width:40rem;min-height:3.4rem;margin:0 auto;padding:.3rem 1.1rem;font:700 1.25rem/1.2 var(--serif);color:var(--navy);text-decoration:none}
-.face{float:right;margin:.2rem 0 .5rem 1rem;border-radius:3px}
+html{overflow-x:clip}
+.title{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;background:var(--navy);margin:0 calc(50% - 50vw) 1.5rem;padding:1.6rem calc(50vw - 50%)}
+.title h1{color:#fff;margin:0}
+.title img{flex:none;border-radius:50%;border:3px solid #fcd770}
 .foot{background:var(--navy);color:#fff;font-size:.94rem;padding:1.2rem 0 1.6rem}
 .foot p{max-width:40rem;margin:0 auto;padding:.3rem 1.1rem}
 .foot a{color:#fff;display:inline-flex;align-items:center;min-height:2.75rem}
@@ -79,8 +82,7 @@ button{font:inherit;font-weight:700;padding:.8rem 1.2rem;border-radius:3px;borde
 </section>
 
 <form id="form" novalidate hidden>
-<img class="face" src="../assets/emmanuel-160.jpg" width="64" height="64" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">
-<h1>Tell me how the system worked for you</h1>
+<div class="title"><h1>Tell me how the system worked for you</h1><img src="../assets/emmanuel-160.jpg" width="64" height="64" alt="Emmanuel Shikuku, smiling in a graduation cap and gown"></div>
 <p>I’m Emmanuel, and I build websites and systems. I want to know what helped you and what got in your way. It’s the system I’m testing, not you, so say it the way it happened.</p>
 <p>Skip anything you like, except the few questions marked “needed”.</p>
 <div id="summary" class="box bad" tabindex="-1" hidden></div>

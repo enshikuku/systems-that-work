@@ -21,13 +21,14 @@
 <link rel="icon" href="{{ '/assets/favicon/favicon-16x16.png' | relative_url }}" sizes="16x16" type="image/png">
 <link rel="apple-touch-icon" href="{{ '/assets/favicon/apple-touch-icon.png' | relative_url }}" sizes="180x180">
 <link rel="manifest" href="{{ '/assets/favicon/site.webmanifest' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=5">
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v=6">
 </head>
 <body>
 <header class="bar"><nav aria-label="Main">
 <a class="home" href="{{ '/' | relative_url }}"><img src="{{ '/assets/logo-80.png' | relative_url }}" width="40" height="40" alt="">Systems that work</a>
-<a href="{{ '/GUIDE.html' | relative_url }}">Guide</a>
-<a href="{{ '/' | relative_url }}#findings">Findings</a>
+<a href="{{ '/UI-GUIDE.html' | relative_url }}"{% if page.path == 'UI-GUIDE.md' %} aria-current="page"{% endif %}>Design rules</a>
+<a href="{{ '/GUIDE.html' | relative_url }}"{% if page.path == 'GUIDE.md' %} aria-current="page"{% endif %}>Evidence</a>
+<a href="{{ '/' | relative_url }}#findings"{% if page.path contains 'findings/' %} aria-current="true"{% endif %}>Findings</a>
 <a href="{{ '/survey/' | relative_url }}">Questionnaire</a>
 </nav></header>
 <main>
@@ -68,10 +69,16 @@
 {%- capture panel %}<section class="warn"><h2>{{ page.warn_title }}</h2>{{ whole }}</section>{% endcapture %}
 {%- assign text = text | replace_first: whole, panel %}
 {%- endif %}
+{%- comment %} The evidence guide, the findings and the design rules open with a navy band. {% endcomment %}
+{%- if page.path contains 'findings/' or page.path == 'GUIDE.md' or page.path == 'UI-GUIDE.md' %}
+{%- capture top %}{{ text | split: '</h1>' | first }}</h1>{% endcapture %}
+<div class="band title"><div class="wrap">{{ top }}{% unless page.path == 'UI-GUIDE.md' %}<img class="me" src="{{ '/assets/emmanuel-160.jpg' | relative_url }}" width="80" height="80" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">{% endunless %}</div></div>
+{%- assign text = text | remove_first: top | replace: '<strong>MUST</strong> ·', '<strong class="grade must">MUST</strong> ·' | replace: '<strong>SHOULD</strong> ·', '<strong class="grade c">SHOULD</strong> ·' %}
+{%- endif %}
 {{ text }}
 </main>
 <footer class="foot">
-<p>A personal project by Emmanuel Shikuku.{% unless page.url == '/' or page.path == 'GUIDE.md' or page.path contains 'findings/' %} Claude, an AI, did the reading and helped with the writing.{% endunless %}</p>
+<p>A personal project by Emmanuel Shikuku.{% unless page.url == '/' or page.path == 'GUIDE.md' or page.path == 'UI-GUIDE.md' or page.path == 'paper/PLAN.md' or page.path contains 'findings/' %} Claude, an AI, did the reading and helped with the writing.{% endunless %}</p>
 <p>You may use and share the text if you give credit (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). My photo and the logo are not covered by CC BY 4.0.</p>
 {%- if site.logo_credit %}
 <p>Logo credit: {{ site.logo_credit }}</p>
