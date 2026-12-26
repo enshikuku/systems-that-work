@@ -17,11 +17,11 @@ To continue in a new session, say "Continue from PROGRESS.md".
 - A person's checks, 26 December 2026: A person has checked 5 figures from 3 papers. The rest have not been checked by a person. They are marked in the column checked_by_person of evidence.csv.
 - Release 0.1.0, marked as a pre-release: licence, citation file and evidence files merged.
 - Release 1.0.0, "First edition: evidence review", 26 December 2026. No user has taken part, and the guide is untested with users. The questionnaire in survey/ was added, and GitHub Pages serves it.
+- The online questionnaire was connected to the private Google Sheet on 26 December 2026. One test answer was sent, and its row has been deleted. No user has answered yet.
 
 ## Next
 
 - Before asking anyone to answer the questionnaire, finish the checklist in survey/README.md. It includes the owner's written agreement and a date for deleting raw answers, which is still blank.
-- The online questionnaire was connected to the private Google Sheet on 26 December 2026. Delete the test row, whose system is "TEST - delete this row". It is not an answer from a user.
 - After each review of the answers, write `survey/results/YYYY-MM.md` and log any change to a finding in PLAN.md.
 - Read the Kenyan health information system paper (Karuri and others, 2014) in full, and decide whether it belongs in Q6.
 - A person checks the remaining key figures in evidence.csv against the papers. Start with the grade B findings.
