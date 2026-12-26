@@ -1,6 +1,6 @@
 # Research plan
 
-Version 0.4, 26 December 2026.
+Version 0.5, 26 December 2026.
 
 Changes made after the search begins will be listed at the end of this file, with the reason for each.
 
@@ -103,11 +103,13 @@ Each source gets one record: reference, link, country, people studied, sample si
 
 | Grade | Meaning |
 | --- | --- |
-| A | Several good studies agree, and a person has checked the key figures |
-| B | Several good studies agree, but no person has checked the figures yet |
+| A | Several good studies agree, at least one tested the claim directly, and a person has checked the key figures |
+| B | Several good studies agree, but the other two conditions for A are not both met |
 | C | One good study, or several weaker ones that agree |
 | D | Mixed or disputed results |
 | E | The author's judgement, with no direct evidence |
+
+A person's check alone never raises a grade. It confirms that a figure was copied correctly. It does not make the evidence stronger.
 
 A finding that rests on one good study, with others that are small, short or not random, is graded C.
 
@@ -123,7 +125,7 @@ A finding that rests on one good study, with others that are small, short or not
 
 No finding is graded above C while its main sources are still at the Assisted or Abstract level.
 
-Findings that rest on Full (AI) sources can reach grade B. Grade A needs a person to have checked the key figures, so no finding can be above B until that is done.
+Findings that rest on Full (AI) sources can reach grade B. Grade A also needs a direct test of the claim and a person's check of the key figures. A person has checked 5 figures from 3 papers. The rest have not been checked by a person.
 
 Findings from other settings are never presented as proven for Kenya. They carry the label Borrowed or Mixed, whatever their grade.
 
@@ -160,11 +162,14 @@ systems-that-work/
 ├── sources/
 │   ├── search-log.md      every search made
 │   ├── sources.csv        one row per source
-│   ├── evidence.csv       page and short quote for every key figure
+│   ├── evidence.csv       page and short quote for every key figure, and whether a person checked it
 │   └── rejected.md        weak or rejected claims and why
 ├── findings/              one file per sub-question
 ├── study/                 design, consent form, anonymous results
-└── GUIDE.md               the final guide for builders
+├── GUIDE.md               the final guide for builders
+├── REVIEW.md              the AI review and what changed
+├── CITATION.cff           how to cite this work
+└── LICENSE                CC BY 4.0
 ```
 
 ## 8. Stages
@@ -195,5 +200,7 @@ systems-that-work/
 | 25 December 2026 | Added the reading level "Full (AI)": the complete text was downloaded and read by an AI tool | Reading the actual paper is stronger than reading a summary of it ("Assisted"), but it is not the same as a person reading it ("Full") |
 | 25 December 2026 | Findings resting on "Full (AI)" sources can reach grade B. Grade A needs a person to have checked the key figures | AI tools can misread a source, so the top grade is kept for figures a person has confirmed |
 | 25 December 2026 | Added sources/evidence.csv, with the columns source_id, question, claim, figure, page_or_section, short_quote (under 25 words) and supports_or_opposes | A reviewer can go straight to the page behind each key figure |
-| 26 December 2026 | The grade now means strength of evidence only. A new label, Local, Mixed or Borrowed, shows the setting | The plan said B meant "no study in a setting like ours", but the findings and the guide used B for African studies too. An independent reviewer pointed this out |
+| 26 December 2026 | The grade now means strength of evidence only. A new label, Local, Mixed or Borrowed, shows the setting | The plan said B meant "no study in a setting like ours", but the findings and the guide used B for African studies too. A review pointed this out. The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. The research and the review used the same family of AI model, so they may share blind spots. |
 | 26 December 2026 | Added the rule that one good study plus small, short or non-random ones is grade C | Six findings had been graded B on that kind of evidence. See [REVIEW.md](REVIEW.md) |
+| 26 December 2026 | Grade A now needs three things: several good studies agree, at least one tested the claim directly, and a person has checked the key figures. A person's check alone never raises a grade. No grades changed | Checking that a figure was copied correctly does not make the evidence stronger |
+| 26 December 2026 | Added the column checked_by_person to sources/evidence.csv. In sources.csv, "Partly" means a person has checked some figures from that paper | Readers can see exactly which figures a person has confirmed |

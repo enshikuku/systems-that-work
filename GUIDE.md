@@ -2,7 +2,7 @@
 
 For people who build websites, apps and phone services used on cheap phones, slow connections, or for the first time, above all in Kenya and East Africa.
 
-**This is a draft.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. No person has checked the figures yet. It has not been tested with users.
+**This is a draft.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. It has not been tested with users.
 
 ## How to read it
 
@@ -10,11 +10,13 @@ Each piece of advice links to the finding behind it and shows that finding's gra
 
 | Grade | Meaning |
 | --- | --- |
-| A | Several good studies agree, and a person has checked the figures. **Nothing here has reached A.** |
-| B | Several good studies agree |
+| A | Several good studies agree, at least one tested the claim directly, and a person has checked the key figures. **Nothing here has reached A.** |
+| B | Several good studies agree, but the other two conditions for A are not both met |
 | C | One good study, or several weaker ones |
 | D | The studies disagree |
 | E | Our own judgement |
+
+A person's check alone never raises a grade.
 
 The grade is about how strong the evidence is. A separate label says where it comes from:
 
@@ -161,4 +163,4 @@ Several popular figures do not say what people think they say. See [claims to ha
 - **Studies favour things that worked.** Failures are often never written up.
 - **Most searches were in English.** Work in Kiswahili or French may be missing.
 
-The full findings are in [findings/](findings/), every source is in [sources.csv](sources/sources.csv), and quotes with pages are in [evidence.csv](sources/evidence.csv) and [evidence-review.csv](sources/evidence-review.csv).
+The full findings are in [findings/](findings/), every source is in [sources.csv](sources/sources.csv), and quotes with pages are in [evidence.csv](sources/evidence.csv).
