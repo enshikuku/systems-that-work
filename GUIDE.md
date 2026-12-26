@@ -46,7 +46,7 @@ The advice is in two parts. Part 1 is marked Local or Mixed. Part 2 is borrowed 
    - The advice has had one small try, with 31 households and paid agents. Use was higher, but the trial was not built to prove it. A "helper mode" is untested.
 5. **Agree who pays and who is in charge in year two.**
    - Finding: systems close when the organisation behind them changes or stops paying. ([Q6.1](findings/q6-why-systems-are-abandoned.md#1-systems-close-when-the-organisation-behind-them-changes-or-stops-paying), grade B, Local)
-   - The advice is untested. Nobody has compared systems with and without such an agreement.
+   - The advice is untested. We found no study that compared systems with and without such an agreement.
 
 ## Part 1: at least partly from settings like ours
 

@@ -4,7 +4,7 @@
 
 ## Short answer
 
-Most of the closures we could trace began with the organisation, not the users. Systems closed when money ran out, a manager changed, or nobody acted on what the system reported. We cannot say that well-used systems close: only one of these studies reports how much the system was used.
+Most of the closures we could trace began with the organisation, not the users. Systems closed when money ran out, a manager changed, or nobody acted on what the system reported. We cannot say that well-used systems close: the one closed service with heavy recorded use, in Rwanda, was already losing users.
 
 Users do leave too. They leave when a system gives too little for the effort, adds work, or is not working when they need it.
 

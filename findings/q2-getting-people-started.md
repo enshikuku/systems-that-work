@@ -27,7 +27,7 @@ Help from a person at the start gets more people in. That is not the same as kee
 **Grade C** (lowered from B, see [REVIEW.md](../REVIEW.md)) · **Setting: Mixed**
 
 - **For:** in Bangladesh, 815 pairs of migrants and their families took part in a randomised experiment. A lesson of 30 to 45 minutes, with help to enrol, raised use of mobile money by 47.5 percentage points, from 21% (S42). People were also paid about US$3 once they had done practice transfers. The payment did not depend on using the service afterwards.
-- **For:** in rural Tanzania, 33% of 31 households with a trained helper used a phone directory, against 12% of 371 without one (S28). The groups were unequal and not random. The agents were paid about US$4 each for the month, and every household was also trained in person.
+- **For:** in rural Tanzania, 33% of 31 households with a trained helper used a phone directory, against 12% of 371 without one (S28). The groups were unequal and not random. The agents were paid about US$4 each for the month, and households in both groups had been trained in person.
 - **For:** in Switzerland, all 15 patients helped in person started using an app. By email it was 10 of 16, and with a video 13 of 17 (S40). The groups were not random.
 - **For:** in Uganda, 1.9% of cold automated calls led to a finished survey. After a call from a person, 44.9% of those who agreed to try again finished (S38). Most of that gap may come from who agreed, not from the call. Everyone called was also offered airtime worth US$1.30 to finish.
 - **Limit:** only S42 is a large random trial, and it is from Bangladesh. The lesson, the enrolment help and the payment came together, so we cannot say which one worked. S42 was read in part.

@@ -13,9 +13,11 @@ To continue in a new session, say "Continue from PROGRESS.md".
 - Step 3, Q4: findings, sources S53 to S60.
 - Step 3, Q1: findings, sources S61 to S68.
 - Step 4: draft guide, draft study design, draft consent form, final audit.
+- Independent review, 26 December 2026: all nine points worked through. See [REVIEW.md](REVIEW.md).
 
 ## Next
 
+- Read the Kenyan health information system paper (Karuri and others, 2014) in full, and decide whether it belongs in Q6.
 - A person checks the key figures in evidence.csv against the papers. Start with the grade B findings.
 - Decide on ethics approval, a research permit and the system to test. See study/design.md.
 - Have the consent form translated into Kiswahili and checked.
@@ -26,6 +28,11 @@ To continue in a new session, say "Continue from PROGRESS.md".
 | Date | Decision | Why |
 | --- | --- | --- |
 | 25 December 2026 | Findings with good African studies are held at B, not A | The plan keeps A for figures a person has checked |
+| 26 December 2026 | The grade now means strength of evidence only. Setting is a separate label | The plan and the findings used B in two different ways |
+| 26 December 2026 | One good study plus small, short or non-random ones is grade C. Q1.1, Q1.5, Q2.2, Q3.5, Q6.2 and Q6.3 went from B to C | Most careful option |
+| 26 December 2026 | Q5.1 was split into Q5.1a and Q5.1b, both grade C, and the other numbers kept | Links and notes to the other findings still make sense |
+| 26 December 2026 | Q6.1 kept at B after rewording | Two studies read in full looked at why a system closed, and both point to the organisation. No reviewer point was found to be wrong |
+| 26 December 2026 | No new sources were added | No correction needed one |
 | 25 December 2026 | "Full (AI)" is used only when all of the main text was read. Otherwise the level is "Part" and names the parts | Most careful option |
 | 25 December 2026 | A finding needs at least two "Full (AI)" sources to reach B | A "Part" source may hide a limit |
 | 25 December 2026 | Page numbers in evidence.csv are the page of the PDF file, not the printed page. Web versions use the section heading | A reviewer can find them the same way |

@@ -17,7 +17,7 @@ We found no study in a setting like ours that tested how a first screen looks an
 **Grade C** (lowered from B, see [REVIEW.md](../REVIEW.md)) · **Setting: Local**
 
 - **For:** in a text message trial in Kwale, Kenya, 30 of the 136 non-users who were reached took the first message for a scam or spam. The authors say that not knowing or trusting the sender was the largest single reason for not taking part (S03).
-- **For:** in an online experiment with 1,000 Kenyans, people judged only 66% of real messages correctly, and 74% of scams (S61). 96% said a scammer had contacted them before (S61).
+- **For:** in an online experiment with 1,000 Kenyans, people judged only 66% of real messages correctly, and 74% of scams. 96% said a scammer had contacted them before (S61).
 - **For:** in Côte d'Ivoire, some family members and friends took a real text about free training as a sign of low quality or fraud (S68).
 - **Against:** in Tanzania, 97.6% of women and 98.9% of men trusted the health texts they got. They had joined a study first, so the texts were expected (S24).
 - **Against:** in Uganda, only 21 of 773 people gave spam as their reason for not finishing an automated call (S38).

@@ -20,12 +20,14 @@ The method, search terms and grading rules are in [PLAN.md](PLAN.md). They were 
 
 | Stage | State |
 | --- | --- |
-| 1. Plan | Version 0.3, in use |
+| 1. Plan | Version 0.4, in use |
 | 2. Find and screen sources | First search done for all six questions |
 | 3. Read and grade | 68 sources recorded, 52 read in full by AI, none checked by a person yet |
 | 4. Write findings | [Q1](findings/q1-first-visit-trust.md), [Q6](findings/q6-why-systems-are-abandoned.md), [Q5](findings/q5-cost-devices-and-slow-connections.md), [Q2](findings/q2-getting-people-started.md), [Q3](findings/q3-coming-back.md), [Q4](findings/q4-finishing-long-tasks.md) |
 | 5. Study with real users | [Design](study/design.md) and [consent form](study/consent-form.md) drafted; no one has taken part |
 | 6. Final guide | [Draft](GUIDE.md), not yet checked by a person |
+
+An independent reviewer checked the work against the papers on 26 December 2026. [REVIEW.md](REVIEW.md) lists each point and what changed.
 
 ## How it is made
 
