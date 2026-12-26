@@ -21,7 +21,7 @@ To continue in a new session, say "Continue from PROGRESS.md".
 ## Next
 
 - Before asking anyone to answer the questionnaire, finish the checklist in survey/README.md. It includes the owner's written agreement and a date for deleting raw answers, which is still blank.
-- To open the online questionnaire, connect the private Google Sheet. The steps are in survey/README.md. Until then only the in-person way (`?collect=1`) works.
+- The online questionnaire was connected to the private Google Sheet on 26 December 2026. Delete the test row, whose system is "TEST - delete this row". It is not an answer from a user.
 - After each review of the answers, write `survey/results/YYYY-MM.md` and log any change to a finding in PLAN.md.
 - Read the Kenyan health information system paper (Karuri and others, 2014) in full, and decide whether it belongs in Q6.
 - A person checks the remaining key figures in evidence.csv against the papers. Start with the grade B findings.

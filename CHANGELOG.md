@@ -4,6 +4,7 @@ Changes to the method and to findings are logged, with reasons, at the end of [P
 
 ## After 1.0.0
 
+- Connected the online questionnaire to a private Google Sheet, so people can answer on their own phones. The questions did not change.
 - Fixed a wording slip near the end of the guide, and a link to the findings that did not work on the website.
 
 ## 1.0.0, 26 December 2026

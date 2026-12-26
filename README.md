@@ -43,7 +43,7 @@ The work was reviewed against the papers on 26 December 2026. The reviewer was a
 
 The first edition is finished, but the work goes on. From here, feedback from users is used to test the findings.
 
-- **How feedback is collected.** People who have used a system fill in a short [questionnaire](survey/README.md). They can do it in person, on a device handed to them. Answering online on their own phone is not open yet, because the private sheet that stores those answers is not connected. The form does not ask for names, phone numbers or email addresses.
+- **How feedback is collected.** People who have used a system fill in a short [questionnaire](survey/README.md). They can do it online on their own phone, or in person on a device handed to them. Online answers go to a private sheet. The form does not ask for names, phone numbers or email addresses.
 - **What is published.** Only summaries, in `survey/results/`. Raw answers are never put in this repository. There are no results yet.
 - **When findings change.** Only when the evidence calls for it. Each change is logged, with its reason, at the end of [PLAN.md](PLAN.md#changes-to-this-plan). Answers that go against a finding are reported too.
 - **What it cannot do.** A questionnaire records what people say, not what they did. It cannot raise a finding to grade A by itself.
