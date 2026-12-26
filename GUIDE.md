@@ -2,7 +2,7 @@
 
 For people who build websites, apps and phone services used on cheap phones, slow connections, or for the first time, above all in Kenya and East Africa.
 
-**No user has taken part in this work, and this guide is untested with users.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Feedback from users will be [collected over time](README.md#living-research).
+**No user has taken part in this work, and this guide is untested with users.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Feedback from users will be [collected over time](https://github.com/enshikuku/systems-that-work#living-research).
 
 ## How to read it
 
@@ -163,4 +163,4 @@ Several popular figures do not say what people think they say. See [claims to ha
 - **Studies favour things that worked.** Failures are often never written up.
 - **Most searches were in English.** Work in Kiswahili or French may be missing.
 
-The full findings are [listed in the README](README.md#status), every source is in [sources.csv](sources/sources.csv), and quotes with pages are in [evidence.csv](sources/evidence.csv).
+The full findings are [listed on the home page](https://enshikuku.github.io/systems-that-work/#findings), every source is in [sources.csv](sources/sources.csv), and quotes with pages are in [evidence.csv](sources/evidence.csv).

@@ -1,4 +1,6 @@
-# User questionnaire
+# How to run the questionnaire
+
+**Here to answer it?** [Open the questionnaire](https://enshikuku.github.io/systems-that-work/survey/). This page is for the person who runs it.
 
 A short questionnaire for people who have used a system. Its answers help test the findings in this repository over time.
 

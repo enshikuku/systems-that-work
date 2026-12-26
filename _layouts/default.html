@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+</head>
+<body>
+<header class="bar"><nav aria-label="Main">
+<a href="{{ '/' | relative_url }}">Systems that work</a>
+<a href="{{ '/GUIDE.html' | relative_url }}">Guide</a>
+<a href="{{ '/' | relative_url }}#findings">Findings</a>
+<a href="{{ '/survey/' | relative_url }}">Questionnaire</a>
+</nav></header>
+<main>
+{{ content }}
+</main>
+<footer><p>A personal project by Shikuku Emmanuel, made with help from Claude, an AI model. Shared under CC BY 4.0. <a href="https://github.com/enshikuku/systems-that-work">See the files on GitHub</a></p></footer>
+</body>
+</html>

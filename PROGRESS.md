@@ -21,7 +21,7 @@ To continue in a new session, say "Continue from PROGRESS.md".
 
 ## Next
 
-- Before asking anyone to answer the questionnaire, finish the checklist in survey/README.md. It includes the owner's written agreement and a date for deleting raw answers, which is still blank.
+- Before asking anyone to answer the questionnaire, finish the checklist in survey/SETUP.md. It includes the owner's written agreement and a date for deleting raw answers, which is still blank.
 - After each review of the answers, write `survey/results/YYYY-MM.md` and log any change to a finding in PLAN.md.
 - Read the Kenyan health information system paper (Karuri and others, 2014) in full, and decide whether it belongs in Q6.
 - A person checks the remaining key figures in evidence.csv against the papers. Start with the grade B findings.

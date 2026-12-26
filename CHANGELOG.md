@@ -5,15 +5,16 @@ Changes to the method and to findings are logged, with reasons, at the end of [P
 ## After 1.0.0
 
 - Connected the online questionnaire to a private Google Sheet, so people can answer on their own phones. The questions did not change.
+- Added a simple website with a home page and a clear link to the [questionnaire](https://enshikuku.github.io/systems-that-work/survey/). The link used to open the setup guide as plain text. That guide is now [survey/SETUP.md](survey/SETUP.md).
 - Fixed a wording slip near the end of the guide, and a link to the findings that did not work on the website.
 
 ## 1.0.0, 26 December 2026
 
 First edition: evidence review. No user has taken part, and the guide is untested with users.
 
-- Added a questionnaire for people who have used a system, in [survey/](survey/README.md). No one has answered it yet.
+- Added a questionnaire for people who have used a system, in [survey/](survey/SETUP.md). No one has answered it yet.
 - Stage 5 is now ongoing user feedback. The observed sessions in [study/design.md](study/design.md) are left for later, because no users are available yet.
-- Added a "Living research" section to the [README](README.md#living-research).
+- Added a "Living research" section to the [README](https://github.com/enshikuku/systems-that-work#living-research).
 - Removed "draft" from the title of the [guide](GUIDE.md). Its advice and its warnings about evidence stay.
 - Turned on GitHub Pages so that the questionnaire can be opened.
 - No finding, grade or source changed.

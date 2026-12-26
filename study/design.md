@@ -1,6 +1,6 @@
 # Observed sessions with users: design for later
 
-**Status: left for later. No one has been invited, no one has taken part and nothing has been run.** No users are available yet. Until then, feedback comes through the questionnaire in [survey/](../survey/README.md). That records what people say. These sessions would show what they do.
+**Status: left for later. No one has been invited, no one has taken part and nothing has been run.** No users are available yet. Until then, feedback comes through the questionnaire in [survey/](../survey/SETUP.md). That records what people say. These sessions would show what they do.
 
 This is still a draft design. The study starts only when every box under "Before anyone takes part" is ticked.
 

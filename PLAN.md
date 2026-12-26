@@ -133,7 +133,7 @@ Findings from other settings are never presented as proven for Kenya. They carry
 
 No user has taken part so far. This stage has two parts.
 
-**Now and ongoing: the questionnaire.** People who have used a system answer the short questionnaire in [survey/](survey/README.md). Raw answers stay out of this repository. Only summaries are published, in `survey/results/`. A finding changes only when the evidence calls for it, and each change is logged at the end of this file.
+**Now and ongoing: the questionnaire.** People who have used a system answer the short questionnaire in [survey/](survey/SETUP.md). Raw answers stay out of this repository. Only summaries are published, in `survey/results/`. A finding changes only when the evidence calls for it, and each change is logged at the end of this file.
 
 The answers show what people say, not what they did, and people who left are hard to reach. They cannot raise a finding to grade A by themselves.
 
@@ -155,7 +155,7 @@ A study this small can show what goes wrong and why. It cannot show how common a
 - [ ] Check duties under Kenya's Data Protection Act, 2019
 - [ ] Decide how notes are stored and when they are deleted
 
-The questionnaire has its own checklist in [survey/README.md](survey/README.md#before-you-share-it).
+The questionnaire has its own checklist in [survey/SETUP.md](survey/SETUP.md#before-you-share-it).
 
 No names, contacts, recordings, account screenshots, raw notes or raw answers will be placed in this repository.
 
@@ -213,4 +213,4 @@ systems-that-work/
 | 26 December 2026 | Added the rule that one good study plus small, short or non-random ones is grade C | Six findings had been graded B on that kind of evidence. See [REVIEW.md](REVIEW.md) |
 | 26 December 2026 | Grade A now needs three things: several good studies agree, at least one tested the claim directly, and a person has checked the key figures. A person's check alone never raises a grade. No grades changed | Checking that a figure was copied correctly does not make the evidence stronger |
 | 26 December 2026 | Added the column checked_by_person to sources/evidence.csv. In sources.csv, "Partly" means a person has checked some figures from that paper | Readers can see exactly which figures a person has confirmed |
-| 26 December 2026 | The first edition is an evidence review only. Stage 5 is now ongoing user feedback through [survey/](survey/README.md). The observed sessions in [study/design.md](study/design.md) are left for later | No users are available yet |
+| 26 December 2026 | The first edition is an evidence review only. Stage 5 is now ongoing user feedback through [survey/](survey/SETUP.md). The observed sessions in [study/design.md](study/design.md) are left for later | No users are available yet |

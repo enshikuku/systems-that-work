@@ -1,6 +1,6 @@
 /**
  * Receives answers from survey/index.html and adds them to a private Google Sheet.
- * Paste this into the Sheet: Extensions > Apps Script. Setup steps are in survey/README.md.
+ * Paste this into the Sheet: Extensions > Apps Script. Setup steps are in survey/SETUP.md.
  */
 const COLUMNS = ['response_id','survey_version','date','mode','system','last_use','times','came_for','finished',
   'stopped_where','stopped_why','ease','genuine','help','again','change','device','connection','experience',
