@@ -15,7 +15,7 @@ To continue in a new session, say "Continue from PROGRESS.md".
 - Step 4: draft guide, draft study design, draft consent form, final audit.
 - AI review, 26 December 2026: all nine points worked through. The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. The research and the review used the same family of AI model, so they may share blind spots. See [REVIEW.md](REVIEW.md).
 - A person's checks, 26 December 2026: A person has checked 5 figures from 3 papers. The rest have not been checked by a person. They are marked in the column checked_by_person of evidence.csv.
-- Release 0.1.0 prepared: licence, citation file and evidence files merged.
+- Release 0.1.0, marked as a pre-release: licence, citation file and evidence files merged.
 
 ## Next
 
@@ -53,7 +53,7 @@ To continue in a new session, say "Continue from PROGRESS.md".
 - Source IDs, grades in GUIDE.md against findings/, and links between files: all pass.
 - All 244 quotes in evidence.csv were matched to their papers again by script, on the page or section given.
 - Four rows are marked as checked by a person. They hold five figures.
-- 74 web links were tested by script and 67 opened. Five sites refused the script (code 403) and two did not answer it: irrodl.org and microsoft.com. A person should click these seven.
+- 74 web links were tested by script and 68 opened, one of them on a second try. Six sites refused the script (code 403). A person should click these six.
 
 ## Audit after the review, 26 December 2026
 
