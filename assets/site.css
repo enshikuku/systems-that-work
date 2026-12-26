@@ -104,6 +104,11 @@ html{overflow-x:clip}
 .net{position:absolute;inset:0;width:100%;height:100%}
 .intro{display:flex;flex-direction:row-reverse;align-items:center;justify-content:space-between;gap:3rem}
 .me{flex:none;border-radius:50%;border:6px solid var(--gold);width:260px;height:260px}
+.who{flex:none;width:260px;margin:0;text-align:center}
+.who .me{margin:0 auto}
+.who figcaption{background:var(--navy);font-size:.9rem;line-height:1.45;margin-top:.7rem}
+.who strong{display:block}
+.pause{position:absolute;right:1.1rem;bottom:.6rem;min-height:2.75rem;padding:.3rem .8rem;border:1px solid #8fa3b8;border-radius:3px;background:var(--navy);color:#fff;font:inherit;font-size:.85rem;cursor:pointer}
 .acts{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.6rem 0 0}
 .intro h1,.intro .lead{background:var(--navy);box-shadow:0 0 0 .5rem var(--navy)}
 .top .button{padding-left:1.1rem;padding-right:1.1rem}
@@ -129,10 +134,15 @@ html{overflow-x:clip}
 .journey strong{display:block;font:700 1.25rem/1.3 var(--serif);color:var(--blue);text-decoration:underline}
 .say{font:700 1.3rem/1.35 var(--serif);margin:1.8rem 0 .3rem}
 @media(max-width:47.99rem){
-.top{margin-top:-1.3rem;padding-top:1.6rem;padding-bottom:2.2rem}
-.top h1{font-size:1.9rem}
+.top{margin-top:-1.3rem;padding-top:1.1rem;padding-bottom:1.4rem}
+.top h1{font-size:1.65rem;margin-bottom:.7rem}
+.top .lead{font-size:1rem;line-height:1.5;margin:0}
+.top .acts{margin-top:1.1rem}
 .intro{display:block}
-.me{float:right;width:104px;height:104px;border-width:4px;margin:0 0 .5rem .8rem}
+.who{float:right;width:7.6rem;margin:0 0 .3rem .8rem}
+.who figcaption{font-size:.75rem;line-height:1.35;margin-top:.4rem}
+.me{width:80px;height:80px;border-width:4px}
+.pause{position:relative;right:auto;bottom:auto;margin-top:.8rem}
 .intro>div{display:contents}
 .doors a{grid-template-columns:1fr}
 .journey{grid-template-columns:1fr;margin:1.4rem 0}
@@ -150,3 +160,40 @@ html{overflow-x:clip}
 .grade.must{background:var(--navy);color:#fff}
 @media(max-width:47.99rem){.title{margin-top:-1.3rem}.title .me{width:64px;height:64px}}
 @media(max-width:30rem){.bar nav{column-gap:1rem}}
+.title{position:relative;overflow:hidden}
+.title::before{content:"";position:absolute;left:0;right:0;bottom:.7rem;height:2px;background:#3b5877}
+
+/* Hover and focus. */
+a:hover,a:focus-visible,.doors a:hover strong,.journey a:hover strong{text-decoration-thickness:3px}
+.button:hover,.button:focus-visible{background:var(--navy)}
+.gold:hover,.gold:focus-visible{background:#fff;border-color:#fff}
+.line:hover,.line:focus-visible,.pause:hover,.pause:focus-visible{background:#fff;color:var(--navy)}
+
+/* Movement. Only when the device allows it, a script has run, and nobody has paused it. */
+.run{display:none}
+@media(prefers-reduced-motion:reduce){.pause{display:none}}
+@media screen and (prefers-reduced-motion:no-preference){
+.move .run{display:inline}
+.move .run path{stroke-dasharray:5 95;animation:run 8s linear -1s infinite}
+.move .run path:nth-child(2){animation-duration:9s;animation-delay:-4s}
+.move .run path:nth-child(3){animation-duration:7s;animation-delay:-6s}
+.move .run path:nth-child(4){animation-duration:8.5s;animation-delay:-2.5s}
+.move .dots circle{transform-box:fill-box;transform-origin:center;animation:pulse 5s ease-in-out infinite alternate}
+.move .dots circle:nth-child(even){animation-delay:-2.5s}
+.move .journey.wait::before{transform:scale(0,1)}
+.move .journey.wait li{opacity:0}
+.move .journey.go::before{transform-origin:0 0;animation:draw 1.6s ease-out backwards}
+.move .journey.go li{animation:appear .5s ease-out backwards}
+.move .journey.go li:nth-child(2){animation-delay:.45s}
+.move .journey.go li:nth-child(3){animation-delay:.9s}
+.move .journey.go li:nth-child(4){animation-delay:1.35s}
+/* One pass in under five seconds, then it stops, so these pages need no pause button. */
+.move .title::after{content:"";position:absolute;left:-3rem;bottom:calc(.7rem - 1px);width:3rem;height:4px;border-radius:2px;background:var(--sky);animation:pass 4.5s linear both}
+.move .button,.move .pause,.move .doors a{transition:background-color .15s,color .15s,border-color .15s}
+}
+@keyframes run{from{stroke-dashoffset:105}to{stroke-dashoffset:5}}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.25)}}
+@keyframes draw{from{transform:scale(0,1)}}
+@keyframes appear{from{opacity:0}}
+@keyframes pass{to{transform:translateX(calc(100vw + 3rem))}}
+@media(max-width:47.99rem){@keyframes draw{from{transform:scale(1,0)}}}

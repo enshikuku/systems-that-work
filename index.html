@@ -1,18 +1,20 @@
 ---
 layout: default
 title: Systems that work
-description: How people move through websites and apps, and how to design them so that people know what to do next. By Emmanuel Shikuku, Eldoret, Kenya.
+description: How people move through websites and apps, and how to design them so that people know what to do next. By Shikuku, Eldoret, Kenya.
 ---
 <section class="band top">
-<svg class="net" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#3b5877" stroke-width="2"><path d="M-20 90H210V260H430"/><path d="M640 -20V80H900V210H1220"/><path d="M-20 440H330V350H560V540"/><path d="M1220 400H1010V480H760V540"/></g><g stroke="#17324d" stroke-width="5"><circle cx="210" cy="90" r="11" fill="#69d5f5"/><circle cx="640" cy="80" r="11" fill="#fcd770"/><circle cx="900" cy="80" r="11" fill="#ff826e"/><circle cx="330" cy="440" r="11" fill="#5cd6b3"/><circle cx="1010" cy="400" r="11" fill="#69d5f5"/><circle cx="560" cy="350" r="8" fill="#ff826e"/></g></svg>
+<svg class="net" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#3b5877" stroke-width="2"><path d="M-20 90H210V260H430"/><path d="M640 -20V80H900V210H1220"/><path d="M-20 440H330V350H560V540"/><path d="M1220 400H1010V480H760V540"/></g><g class="run" fill="none" stroke-width="3" stroke-linecap="round"><path d="M-20 90H210V260H430" pathLength="100" stroke="#69d5f5"/><path d="M640 -20V80H900V210H1220" pathLength="100" stroke="#fcd770"/><path d="M-20 440H330V350H560V540" pathLength="100" stroke="#5cd6b3"/><path d="M1220 400H1010V480H760V540" pathLength="100" stroke="#ff826e"/></g><g class="dots" stroke="#17324d" stroke-width="5"><circle cx="210" cy="90" r="11" fill="#69d5f5"/><circle cx="640" cy="80" r="11" fill="#fcd770"/><circle cx="900" cy="80" r="11" fill="#ff826e"/><circle cx="330" cy="440" r="11" fill="#5cd6b3"/><circle cx="1010" cy="400" r="11" fill="#69d5f5"/><circle cx="560" cy="350" r="8" fill="#ff826e"/></g></svg>
 <div class="wrap intro">
-<img class="me" src="assets/emmanuel-480.jpg" width="260" height="260" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">
+<figure class="who"><img class="me" src="assets/emmanuel-480.jpg" width="260" height="260" alt="Shikuku, smiling in a graduation cap and gown">
+<figcaption><strong>Shikuku Emmanuel Nabwana</strong> Software developer, BSc Computer Science</figcaption></figure>
 <div>
 <h1>What makes a system easy to finish?</h1>
-<p class="lead">I’m Emmanuel Shikuku. I build websites and systems in Eldoret, Kenya. Here I study how people move through them, and turn what I learn into practical rules for designing the next one.</p>
+<p class="lead">I’m Shikuku. I’ve built a lot of websites and systems, and one thing I noticed is that people don’t always finish what they came to do. I’m studying why, and what I learn becomes the rules for designing the next one.</p>
 <p class="acts"><a class="button gold" href="survey/">Answer the questionnaire</a><a class="button line" href="#journey">See what I found</a></p>
 </div>
 </div>
+<button type="button" class="pause" id="pause" hidden>Pause movement</button>
 </section>
 
 <h2>Where would you like to go?</h2>
@@ -36,6 +38,25 @@ description: How people move through websites and apps, and how to design them s
 </div>
 </section>
 
+<script>
+/* The page works without this. It adds the pause button, and draws the journey once when it comes into view. */
+(function(){
+ var root=document.documentElement,b=document.getElementById("pause"),j=document.querySelector(".journey");
+ function label(){b.textContent=root.classList.contains("move")?"Pause movement":"Start movement"}
+ label();b.hidden=false;
+ b.onclick=function(){
+  var on=root.classList.toggle("move");
+  j.classList.remove("wait","go");label();
+  try{localStorage.setItem("movement",on?"on":"off")}catch(e){}
+ };
+ if(!window.IntersectionObserver||!root.classList.contains("move")) return;
+ j.classList.add("wait");
+ new IntersectionObserver(function(seen,o){
+  if(seen.some(function(s){return s.isIntersecting})){j.classList.replace("wait","go");o.disconnect()}
+ },{threshold:.3}).observe(j);
+})();
+</script>
+
 <h2>Three findings to start with</h2>
 <p class="say"><a href="findings/q4-finishing-long-tasks.html#8-not-finishing-is-not-always-failure">Not finishing is not always failure.</a></p>
 <p>In one South African study, 41 people were asked why they had stopped using an app. 39 said they had already done what they came for. It is a small group, but it changes what we should measure.</p>
@@ -43,6 +64,12 @@ description: How people move through websites and apps, and how to design them s
 <p>A text message service in Kenya began by asking people to choose a language. Three weeks later, 181 of 424 had got past that question.</p>
 <p class="say"><a href="findings/q5-cost-devices-and-slow-connections.html#4-many-people-use-a-system-through-a-helper-they-trust">Many people do not use a system alone.</a></p>
 <p>An M-Pesa agent or the attendant at the cyber often helps. Few systems are designed for the two of them together.</p>
+
+<h2>Who is Shikuku?</h2>
+<p>I’m like the IT guy. I have a strong foundation in computer science, and I can fix your printer, but not because of my degree. I love finding solutions and digitizing things.</p>
+<p>I also love how the whole idea of a digital world works. How am I able to talk to someone anywhere on earth, from my phone or my laptop? And why is that impossible in some areas? I love the internet, servers and everything involved in it.</p>
+<p>I love physics too, not to the level of an engineer, just enough not to call moving rocks or electricity a miracle. And I love the idea of AI, and not just so that it spares me when it conquers the world. I just love the idea of something that knows what to do and does it.</p>
+<p>Yeah, that’s me.</p>
 
 <h2>How the research is done</h2>
 <p>This is an AI-assisted review of 68 studies and reports. I lead it. Claude, an AI, read the studies and helped with the writing, and I have checked five figures against the papers so far. The advice has not been tested with users yet, which is what the questionnaire is for.</p>
