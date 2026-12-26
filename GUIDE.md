@@ -1,8 +1,8 @@
-# A guide for builders (draft)
+# A guide for builders
 
 For people who build websites, apps and phone services used on cheap phones, slow connections, or for the first time, above all in Kenya and East Africa.
 
-**This is a draft.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. It has not been tested with users.
+**No user has taken part in this work, and this guide is untested with users.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Feedback from users will be [collected over time](README.md#living-research).
 
 ## How to read it
 

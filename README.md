@@ -6,7 +6,7 @@
 - **Want the evidence?** See the [findings](findings/), one file per question.
 - **About to quote a popular claim?** Check the [claims to avoid](sources/rejected.md) first.
 
-Version 0.1.0, an early release. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. The user study has not been done.
+Version 1.0.0, the first edition. It is an evidence review only. **No user has taken part, and the guide is untested with users.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person.
 
 ## About
 
@@ -30,14 +30,25 @@ The method, search terms and grading rules are in [PLAN.md](PLAN.md). The first 
 
 | Stage | State |
 | --- | --- |
-| 1. Plan | Version 0.5, in use |
+| 1. Plan | Version 0.6, in use |
 | 2. Find and screen sources | First search done for all six questions |
 | 3. Read and grade | 68 sources recorded, 52 read in full by AI. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. |
 | 4. Write findings | [Q1](findings/q1-first-visit-trust.md), [Q6](findings/q6-why-systems-are-abandoned.md), [Q5](findings/q5-cost-devices-and-slow-connections.md), [Q2](findings/q2-getting-people-started.md), [Q3](findings/q3-coming-back.md), [Q4](findings/q4-finishing-long-tasks.md) |
-| 5. Study with real users | [Design](study/design.md) and [consent form](study/consent-form.md) drafted; no one has taken part |
-| 6. Final guide | [Draft](GUIDE.md), not yet tested with users |
+| 5. User feedback | Ongoing, through a [questionnaire](survey/README.md). No one has answered yet. Observed sessions are [designed](study/design.md) but left for later |
+| 6. Guide | [First edition](GUIDE.md), untested with users |
 
 The work was reviewed against the papers on 26 December 2026. The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. The research and the review used the same family of AI model, so they may share blind spots. [REVIEW.md](REVIEW.md) lists each point and what changed.
+
+## Living research
+
+The first edition is finished, but the work goes on. From here, feedback from users is used to test the findings.
+
+- **How feedback is collected.** People who have used a system fill in a short [questionnaire](survey/README.md). They can do it in person, on a device handed to them. Answering online on their own phone is not open yet, because the private sheet that stores those answers is not connected. The form does not ask for names, phone numbers or email addresses.
+- **What is published.** Only summaries, in `survey/results/`. Raw answers are never put in this repository. There are no results yet.
+- **When findings change.** Only when the evidence calls for it. Each change is logged, with its reason, at the end of [PLAN.md](PLAN.md#changes-to-this-plan). Answers that go against a finding are reported too.
+- **What it cannot do.** A questionnaire records what people say, not what they did. It cannot raise a finding to grade A by itself.
+
+[CHANGELOG.md](CHANGELOG.md) lists what changed in each release.
 
 ## How it is made
 
