@@ -27,9 +27,11 @@
 </nav></header>
 <main>
 {%- comment %} The files link to spreadsheets, which phones download. On the website, point to readable pages instead. {% endcomment %}
+{%- capture csv %}"{{ '/sources/sources.csv' | relative_url }}"{% endcapture %}
 {%- capture list %}"{{ '/sources/' | relative_url }}"{% endcapture %}
+{%- capture csv2 %}"{{ '/sources/evidence.csv' | relative_url }}"{% endcapture %}
 {%- assign quotes = '"https://github.com/enshikuku/systems-that-work/blob/main/sources/evidence.csv"' %}
-{%- assign text = content | replace: '"../sources/sources.csv"', list | replace: '"sources/sources.csv"', list | replace: '"../sources/evidence.csv"', quotes | replace: '"sources/evidence.csv"', quotes | replace: '"evidence.csv"', quotes | replace: '"sources.csv"', list %}
+{%- assign text = content | replace: csv, list | replace: csv2, quotes %}
 {%- if page.path contains 'findings/' %}
 {%- for s in site.data.sources %}{% capture link %}<a href="{{ '/sources/' | relative_url }}#{{ s.id }}">{{ s.id }}</a>{% endcapture %}{% assign text = text | replace: s.id, link %}{% endfor %}
 {%- assign parts = text | split: '</h1>' %}
@@ -41,5 +43,14 @@
 {%- endif %}
 </main>
 <footer><p>A personal project by Shikuku Emmanuel, made with help from Claude, an AI model. You may use and share it if you give credit (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://github.com/enshikuku/systems-that-work">See the files on GitHub</a></p></footer>
+<script>
+/* Labels each table cell with its column name, so wide tables can be read on a phone. */
+document.querySelectorAll("table").forEach(function(t){
+ var h=[].map.call(t.querySelectorAll("thead th"),function(c){return c.textContent});
+ if(h.length<3) return;
+ t.classList.add("stack");
+ t.querySelectorAll("tbody tr").forEach(function(r){[].forEach.call(r.cells,function(c,i){c.setAttribute("data-label",h[i])})});
+});
+</script>
 </body>
 </html>
