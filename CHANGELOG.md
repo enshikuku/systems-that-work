@@ -5,6 +5,7 @@ Changes to the method and to findings are logged, with reasons, at the end of [P
 ## After 1.0.1
 
 - Gave the website and the questionnaire a logo, icons and new colours. Grades now show a word beside the letter, and warnings have their own panel. No finding, grade, figure, source or survey question changed.
+- Rewrote the home page in Emmanuel's own voice, and edited the guide, the findings and the opening of the questionnaire to match. No fact, number, grade, source or survey question changed.
 
 ## 1.0.1, 26 December 2026
 

@@ -1,9 +1,9 @@
 # Systems that work
 
-This is free research on why people start, finish or give up on websites, apps and phone services. It helps anyone who builds or runs them, above all for people in Kenya and East Africa with cheap phones, slow internet or little online experience.
+I'm Emmanuel. I build websites and systems in Eldoret, Kenya, and I've seen that people don't always finish what they started. This is where I try to find out why, and what helps. It's for you if you build or run websites, apps or phone services for people here, on cheap phones and slow internet.
 
-- **[Visit the website](https://enshikuku.github.io/systems-that-work/)** to see what we found.
-- **[Answer the questionnaire](https://enshikuku.github.io/systems-that-work/survey/)** if you have used one of our systems. We do not ask for your name.
+- **[Visit the website](https://enshikuku.github.io/systems-that-work/)** if you're new here. Start with this one.
+- **[Answer the questionnaire](https://enshikuku.github.io/systems-that-work/survey/)** if you have used something I built. I don't ask for your name.
 - **[Read the guide](https://enshikuku.github.io/systems-that-work/GUIDE.html)** if you are building something.
 
 ## A few things we found
@@ -41,7 +41,7 @@ Much of the common advice on user experience comes from large companies in the U
 
 This is a structured evidence review, not a full systematic review. The search terms, grading rules and later changes are in [PLAN.md](PLAN.md). The first version was written before the main search began.
 
-Shikuku Emmanuel leads this project and is responsible for what it says. Claude, an AI model made by Anthropic, helps with searching, reading, comparing and drafting. Every source used is recorded, along with how much of it was read, so that anyone can check the work. This is a personal project. It does not speak for any employer or institution.
+Emmanuel Shikuku leads this project and is responsible for what it says. Claude, an AI model made by Anthropic, helps with searching, reading, comparing and drafting. Every source used is recorded, along with how much of it was read, so that anyone can check the work. This is a personal project. It does not speak for any employer or institution.
 
 The work was reviewed against the papers on 26 December 2026. The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. [REVIEW.md](REVIEW.md) lists each point and what changed.
 
@@ -84,6 +84,6 @@ The first edition is finished, but the work goes on. From here, feedback from us
 
 This work is shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). You may use and change it if you give credit. Short quotes from papers belong to their authors and publishers.
 
-**The logo is not covered by CC BY 4.0.** This applies to the logo, the icons and the sharing image in [assets/](assets/). Please ask before you use them.
+**The logo is not covered by CC BY 4.0.** This applies to the logo, the icons and the sharing image in [assets/](assets/). The photo of Emmanuel is not covered either. Please ask before you use them.
 
 To cite it, use [CITATION.cff](CITATION.cff).
