@@ -163,4 +163,4 @@ Several popular figures do not say what people think they say. See [claims to ha
 - **Studies favour things that worked.** Failures are often never written up.
 - **Most searches were in English.** Work in Kiswahili or French may be missing.
 
-The full findings are in [findings/](findings/), every source is in [sources.csv](sources/sources.csv), and quotes with pages are in [evidence.csv](sources/evidence.csv).
+The full findings are in [listed in the README](README.md#status), every source is in [sources.csv](sources/sources.csv), and quotes with pages are in [evidence.csv](sources/evidence.csv).
