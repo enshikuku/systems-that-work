@@ -1,0 +1,25 @@
+# Changelog
+
+Changes to the method and to findings are logged, with reasons, at the end of [PLAN.md](PLAN.md#changes-to-this-plan).
+
+## 1.0.0, 26 December 2026
+
+First edition: evidence review. No user has taken part, and the guide is untested with users.
+
+- Added a questionnaire for people who have used a system, in [survey/](survey/README.md). No one has answered it yet.
+- Stage 5 is now ongoing user feedback. The observed sessions in [study/design.md](study/design.md) are left for later, because no users are available yet.
+- Added a "Living research" section to the [README](README.md#living-research).
+- Removed "draft" from the title of the [guide](GUIDE.md). Its advice and its warnings about evidence stay.
+- Turned on GitHub Pages so that the questionnaire can be opened.
+- No finding, grade or source changed.
+
+## 0.1.0, 26 December 2026
+
+Early release, marked as a pre-release.
+
+- Findings for six questions, from 68 sources. An AI read 52 in full and the rest in part.
+- A draft guide for builders, a list of claims to avoid, and a draft design and consent form for a user study.
+- Quotes and pages behind the key figures, in [sources/evidence.csv](sources/evidence.csv).
+- An AI review of the work, and what changed because of it, in [REVIEW.md](REVIEW.md).
+- A person checked 5 figures from 3 papers. The rest have not been checked by a person.
+- Licence (CC BY 4.0) and citation file.

@@ -5,7 +5,7 @@ title: "Systems that work: an AI-assisted evidence review and guide for builders
 authors:
   - family-names: "Shikuku"
     given-names: "Emmanuel"
-version: "0.1.0"
+version: "1.0.0"
 date-released: "2026-12-26"
 license: CC-BY-4.0
 url: "https://github.com/enshikuku/systems-that-work"

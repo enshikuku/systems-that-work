@@ -16,12 +16,16 @@ To continue in a new session, say "Continue from PROGRESS.md".
 - AI review, 26 December 2026: all nine points worked through. The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. The research and the review used the same family of AI model, so they may share blind spots. See [REVIEW.md](REVIEW.md).
 - A person's checks, 26 December 2026: A person has checked 5 figures from 3 papers. The rest have not been checked by a person. They are marked in the column checked_by_person of evidence.csv.
 - Release 0.1.0, marked as a pre-release: licence, citation file and evidence files merged.
+- Release 1.0.0, "First edition: evidence review", 26 December 2026. No user has taken part, and the guide is untested with users. The questionnaire in survey/ was added, and GitHub Pages serves it.
 
 ## Next
 
+- Before asking anyone to answer the questionnaire, finish the checklist in survey/README.md. It includes the owner's written agreement and a date for deleting raw answers, which is still blank.
+- To open the online questionnaire, connect the private Google Sheet. The steps are in survey/README.md. Until then only the in-person way (`?collect=1`) works.
+- After each review of the answers, write `survey/results/YYYY-MM.md` and log any change to a finding in PLAN.md.
 - Read the Kenyan health information system paper (Karuri and others, 2014) in full, and decide whether it belongs in Q6.
 - A person checks the remaining key figures in evidence.csv against the papers. Start with the grade B findings.
-- Decide on ethics approval, a research permit and the system to test. See study/design.md.
+- Later, for the observed sessions: decide on ethics approval, a research permit and the system to test. See study/design.md.
 - Have the consent form translated into Kiswahili and checked.
 - Try the papers under "Wanted but not read" through a library.
 
@@ -47,6 +51,14 @@ To continue in a new session, say "Continue from PROGRESS.md".
 | 25 December 2026 | The guide gives the grade of the finding, not of the advice | Few studies tested the advice itself |
 | 25 December 2026 | "Full (AI)" counts include S04, whose appendices were not read | All of its main text was read |
 | 25 December 2026 | The search stopped at 68 sources, above the target of 40 to 60 | Q1 came last and still needed direct trials |
+
+## Release audit, version 1.0.0, 26 December 2026
+
+- Source IDs, grades in GUIDE.md against findings/, and links between files (survey/ included): all pass.
+- All 244 quotes in evidence.csv were matched to their papers again by script, on the page or section given.
+- Four rows are marked as checked by a person. They hold five figures. No new checks were added.
+- 74 web links were tested by script and 68 opened, one of them on a second try. Six sites refused the script (code 403). A person should click these six.
+- The questions in survey/ were not changed. No raw answers are in the repository.
 
 ## Release audit, version 0.1.0, 26 December 2026
 
