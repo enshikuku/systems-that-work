@@ -2,6 +2,10 @@
 
 Changes to the method and to findings are logged, with reasons, at the end of [PLAN.md](PLAN.md#changes-to-this-plan).
 
+## After 1.0.0
+
+- Fixed a wording slip near the end of the guide, and a link to the findings that did not work on the website.
+
 ## 1.0.0, 26 December 2026
 
 First edition: evidence review. No user has taken part, and the guide is untested with users.

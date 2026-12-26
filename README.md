@@ -3,7 +3,7 @@
 ## Start here
 
 - **Building something?** Read the [guide](GUIDE.md).
-- **Want the evidence?** See the [findings](findings/), one file per question.
+- **Want the evidence?** See the [findings](#status), one file per question.
 - **About to quote a popular claim?** Check the [claims to avoid](sources/rejected.md) first.
 
 Version 1.0.0, the first edition. It is an evidence review only. **No user has taken part, and the guide is untested with users.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person.
