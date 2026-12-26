@@ -2,6 +2,14 @@
 
 Changes to the method and to findings are logged, with reasons, at the end of [PLAN.md](PLAN.md#changes-to-this-plan).
 
+## 1.2.0, 26 December 2026
+
+New words, some movement and a new licence. No finding, grade, figure, design rule or survey question changed.
+
+- **New licence.** From this version, the work is under its [own licence](https://enshikuku.github.io/systems-that-work/LICENSE.html): free to use, change and share, but not to sell. Versions 0.1.0 to 1.1.0 were released under CC BY 4.0, and that permission still applies to them.
+- The home page has a new opening, and a section called "Who is Shikuku?".
+- Added movement to the home page and the title bands. It can be paused, and it stays off when a device asks for reduced motion. The questionnaire has none.
+
 ## 1.1.0, 26 December 2026
 
 Adds design rules that people and AI coding tools can follow. No finding, grade, figure, study or survey question changed.
@@ -12,8 +20,8 @@ Adds design rules that people and AI coding tools can follow. No finding, grade,
 - A new home page. The menu now has "Design rules", and the guide for builders is under "Evidence".
 - Gave the evidence guide, findings, design rules and questionnaire a navy title band.
 - Gave the website and the questionnaire a logo, icons and new colours. Grades now show a word beside the letter, and warnings have their own panel. No finding, grade, figure, source or survey question changed.
-- Rewrote the home page in Emmanuel's own voice, and edited the guide, the findings and the opening of the questionnaire to match. No fact, number, grade, source or survey question changed.
-- Added Emmanuel's photo to the home page, the guide, the questionnaire and the README.
+- Rewrote the home page in Shikuku's own voice, and edited the guide, the findings and the opening of the questionnaire to match. No fact, number, grade, source or survey question changed.
+- Added Shikuku's photo to the home page, the guide, the questionnaire and the README.
 
 ## 1.0.1, 26 December 2026
 

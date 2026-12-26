@@ -1,6 +1,6 @@
 # Systems that work
 
-<img src="assets/emmanuel-160.jpg" width="100" height="100" align="right" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">I'm Emmanuel Shikuku. I build websites and systems in Eldoret, Kenya. Here I study how people move through them, and turn what I learn into practical rules for designing the next one.
+<img src="assets/emmanuel-160.jpg" width="100" height="100" align="right" alt="Shikuku, smiling in a graduation cap and gown">I'm Shikuku. I've built a lot of websites and systems, and one thing I noticed is that people don't always finish what they came to do. I'm studying why, and what I learn becomes the rules for designing the next one.
 
 - **[Answer the questionnaire](https://enshikuku.github.io/systems-that-work/survey/)** if you have used one of my systems. I don't ask for your name.
 - **[Read the design rules](https://enshikuku.github.io/systems-that-work/UI-GUIDE.html)** if you are building a page, a form or an app. They are there to help people always know what to do next.
@@ -32,7 +32,7 @@ Found a mistake, or a study that disagrees? [Tell us here](https://github.com/en
 
 # For researchers and developers
 
-Version 1.1.0. The evidence review is the first edition. The design rules are new in this version, and no person has checked them line by line yet.
+Version 1.2.0. The evidence review is the first edition. The design rules were added in 1.1.0, and no person has checked them line by line yet.
 
 ## The question
 
@@ -44,7 +44,7 @@ Much of the common advice on user experience comes from large companies in the U
 
 This is a structured evidence review, not a full systematic review. The search terms, grading rules and later changes are in [PLAN.md](PLAN.md). The first version was written before the main search began.
 
-Emmanuel Shikuku leads this project and is responsible for what it says. Claude, an AI model made by Anthropic, helps with searching, reading, comparing and drafting. Every source used is recorded, along with how much of it was read, so that anyone can check the work. This is a personal project. It does not speak for any employer or institution.
+Shikuku leads this project and is responsible for what it says. Claude, an AI model made by Anthropic, helps with searching, reading, comparing and drafting. Every source used is recorded, along with how much of it was read, so that anyone can check the work. This is a personal project. It does not speak for any employer or institution.
 
 The work was reviewed against the papers on 26 December 2026. The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. [REVIEW.md](REVIEW.md) lists each point and what changed.
 
@@ -88,8 +88,8 @@ The first edition is finished, but the work goes on. From here, feedback from us
 
 ## Licence and citation
 
-This work is shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). You may use and change it if you give credit. Short quotes from papers belong to their authors and publishers.
+You can use, change and share this work for free, and follow the design rules in paid work too. You may not sell it. The [licence](https://enshikuku.github.io/systems-that-work/LICENSE.html) says exactly what is allowed.
 
-**My photo and the logo are not covered by CC BY 4.0.** This includes the icons and the sharing image in [assets/](assets/). Please ask before you use them.
+**My photo, the logo and short quotes from studies are not included.** Quotes belong to their authors and publishers.
 
 To cite it, use [CITATION.cff](CITATION.cff).
