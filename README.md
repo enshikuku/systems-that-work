@@ -1,6 +1,6 @@
 # Systems that work
 
-I'm Emmanuel. I build websites and systems in Eldoret, Kenya, and I've seen that people don't always finish what they started. This is where I try to find out why, and what helps. It's for you if you build or run websites, apps or phone services for people here, on cheap phones and slow internet.
+<img src="assets/emmanuel-160.jpg" width="100" height="100" align="right" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">I'm Emmanuel. I build websites and systems in Eldoret, Kenya, and I've seen that people don't always finish what they started. This is where I try to find out why, and what helps. It's for you if you build or run websites, apps or phone services for people here, on cheap phones and slow internet.
 
 - **[Visit the website](https://enshikuku.github.io/systems-that-work/)** if you're new here. Start with this one.
 - **[Answer the questionnaire](https://enshikuku.github.io/systems-that-work/survey/)** if you have used something I built. I don't ask for your name.
@@ -84,6 +84,6 @@ The first edition is finished, but the work goes on. From here, feedback from us
 
 This work is shared under the [Creative Commons Attribution 4.0 International licence (CC BY 4.0)](LICENSE). You may use and change it if you give credit. Short quotes from papers belong to their authors and publishers.
 
-**The logo is not covered by CC BY 4.0.** This applies to the logo, the icons and the sharing image in [assets/](assets/). The photo of Emmanuel is not covered either. Please ask before you use them.
+**My photo and the logo are not covered by CC BY 4.0.** This includes the icons and the sharing image in [assets/](assets/). Please ask before you use them.
 
 To cite it, use [CITATION.cff](CITATION.cff).

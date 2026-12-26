@@ -54,6 +54,7 @@ td .grade{font-weight:400;margin-bottom:.2rem}
 
 .hero{display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:center;gap:2.5rem}
 .hero img{flex:none;border-radius:3px}
+main img[align=right]{margin:.3rem 0 .6rem 1rem;border-radius:3px}
 .ask{background:var(--yellow);padding:1.3rem 1.2rem 1.5rem;margin:1.6rem 0}
 .ask h2{margin:0 0 .4rem}
 .ask p{margin:.4rem 0 1.1rem}
