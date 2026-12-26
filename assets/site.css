@@ -36,6 +36,7 @@ td:nth-child(-n+2):not(:nth-last-child(-n+2)){min-width:10rem}
 .slide{margin:1rem 0 -.6rem;color:var(--quiet);font-size:.9rem}
 
 .grade{display:inline-block;padding:.1rem .5rem;border-radius:3px;background:var(--grey-pale);color:var(--navy);font-weight:700;font-size:.9rem;line-height:1.5}
+p span.grade{display:inline;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .setting{display:block;margin-top:.3rem}
 .grade.b{background:var(--green-pale)}
 .grade.c{background:var(--blue-pale)}

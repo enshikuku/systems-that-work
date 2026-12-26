@@ -113,6 +113,6 @@ For the people using it:
 
 All the closures above are public or donor systems, so finding 1 may not hold for businesses. Closed private apps and start-ups are missing. So are Kenyan closures in particular: none with a studied cause was found.
 
-There are also no studies here that follow the same users over time and ask those who left. And nobody has counted how many systems close. Published cases are not a fair sample.
+There are also no studies here that follow the same users over time and ask those who left. And no count turned up of how many systems close. Published cases are not a fair sample.
 
 Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).
