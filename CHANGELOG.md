@@ -2,8 +2,14 @@
 
 Changes to the method and to findings are logged, with reasons, at the end of [PLAN.md](PLAN.md#changes-to-this-plan).
 
-## After 1.0.0
+## 1.0.1, 26 December 2026
 
+Made the work easier to open, read and share. No finding, grade, figure or source changed.
+
+- Rewrote the README for people who have never used GitHub.
+- The website now explains grades, study codes and words such as USSD, and lists the 68 studies on [one page](sources/index.html).
+- Links now show a title, a description and a picture when shared. Added a small icon and a page for broken links.
+- Moved the decisions about judging evidence into [PLAN.md](PLAN.md#5-reading-and-grading) and removed PROGRESS.md, which held working notes.
 - Connected the online questionnaire to a private Google Sheet, so people can answer on their own phones. The questions did not change.
 - Added a simple website with a home page and a clear link to the [questionnaire](https://enshikuku.github.io/systems-that-work/survey/). The link used to open the setup guide as plain text. That guide is now [survey/SETUP.md](survey/SETUP.md).
 - Fixed a wording slip near the end of the guide, and a link to the findings that did not work on the website.
