@@ -2,7 +2,7 @@
 
 For people who build websites, apps and phone services used on cheap phones, slow connections, or for the first time, above all in Kenya and East Africa.
 
-**No user has taken part in this work, and this guide is untested with users.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Feedback from users will be [collected over time](https://github.com/enshikuku/systems-that-work#living-research).
+**No user has taken part in this work, and this guide is untested with users.** It draws on a review of 68 studies and reports. An AI read them, 52 in full and the rest in part. A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Feedback from users will be [collected over time](PLAN.md#6-feedback-from-users).
 
 ## How to read it
 
@@ -29,6 +29,12 @@ The grade is about how strong the evidence is. A separate label says where it co
 **The grade belongs to the finding, not to the advice.** The step from "this is what happened" to "so do this" is always our judgement. Few studies tested the advice itself.
 
 The advice is in two parts. Part 1 is marked Local or Mixed. Part 2 is borrowed from other places and may not hold here.
+
+**Words used here**
+
+- **USSD:** the menus you open by dialling a code such as `*123#`. They work on almost any phone, without internet.
+- **Onboarding:** the first steps that show a new user how a system works.
+- **Q2.1** and similar codes: the question and the finding. Q2.1 is finding 1 under question 2.
 
 ## If you only do five things
 

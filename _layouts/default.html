@@ -3,7 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ page.title | default: site.title }}</title>
+{%- assign description = page.description | default: site.description %}
+<title>{{ page.title | default: site.title | escape }}{% if page.title and page.title != site.title %} | {{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ description | escape }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url | remove: 'index.html' }}">
+<meta property="og:image" content="{{ '/assets/share.png' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ '/assets/favicon.png' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 </head>
 <body>
@@ -14,8 +26,20 @@
 <a href="{{ '/survey/' | relative_url }}">Questionnaire</a>
 </nav></header>
 <main>
-{{ content }}
+{%- comment %} The files link to spreadsheets, which phones download. On the website, point to readable pages instead. {% endcomment %}
+{%- capture list %}"{{ '/sources/' | relative_url }}"{% endcapture %}
+{%- assign quotes = '"https://github.com/enshikuku/systems-that-work/blob/main/sources/evidence.csv"' %}
+{%- assign text = content | replace: '"../sources/sources.csv"', list | replace: '"sources/sources.csv"', list | replace: '"../sources/evidence.csv"', quotes | replace: '"sources/evidence.csv"', quotes | replace: '"evidence.csv"', quotes | replace: '"sources.csv"', list %}
+{%- if page.path contains 'findings/' %}
+{%- for s in site.data.sources %}{% capture link %}<a href="{{ '/sources/' | relative_url }}#{{ s.id }}">{{ s.id }}</a>{% endcapture %}{% assign text = text | replace: s.id, link %}{% endfor %}
+{%- assign parts = text | split: '</h1>' %}
+{{ parts[0] }}</h1>
+{% include how-to-read.html %}
+{{ parts[1] }}
+{%- else %}
+{{ text }}
+{%- endif %}
 </main>
-<footer><p>A personal project by Shikuku Emmanuel, made with help from Claude, an AI model. Shared under CC BY 4.0. <a href="https://github.com/enshikuku/systems-that-work">See the files on GitHub</a></p></footer>
+<footer><p>A personal project by Shikuku Emmanuel, made with help from Claude, an AI model. You may use and share it if you give credit (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). <a href="https://github.com/enshikuku/systems-that-work">See the files on GitHub</a></p></footer>
 </body>
 </html>

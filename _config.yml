@@ -1,2 +1,52 @@
 title: Systems that work
-description: Why people start, return to and finish using digital systems, and why they leave.
+description: What helps people start, return to and finish using websites, apps and phone services, and what makes them leave.
+url: https://enshikuku.github.io
+baseurl: /systems-that-work
+
+# The list of sources on the website is built from sources/sources.csv.
+data_dir: sources
+
+# Files that visitors to the website do not need.
+exclude:
+  - README.md
+  - LICENSE
+  - CITATION.cff
+  - papers/
+  - survey/google-sheet-script.gs
+
+# Titles and descriptions shown in the browser and when a link is shared.
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+  - scope: {path: GUIDE.md}
+    values:
+      title: A guide for builders
+      description: Plain advice for people who build websites, apps and phone services for cheap phones, slow connections and first-time users in Kenya and East Africa.
+  - scope: {path: PLAN.md}
+    values: {title: "How the research is done", description: "The question, the rules for judging evidence, and every change made to them."}
+  - scope: {path: REVIEW.md}
+    values: {title: "How the research was reviewed", description: "What an AI review found in this work, and what was changed."}
+  - scope: {path: CHANGELOG.md}
+    values: {title: "What changed in each version", description: "What changed in each version of Systems that work."}
+  - scope: {path: sources/rejected.md}
+    values: {title: "Claims to handle with care", description: "Popular numbers about apps and websites that are weaker than they sound."}
+  - scope: {path: sources/search-log.md}
+    values: {title: "Search log", description: "Every search made for this research."}
+  - scope: {path: survey/SETUP.md}
+    values: {title: "How to run the questionnaire", description: "Setup steps for the person who runs the questionnaire."}
+  - scope: {path: study/design.md}
+    values: {title: "Observed sessions with users: design for later", description: "A plan for watching people use a system. No one has taken part yet."}
+  - scope: {path: study/consent-form.md}
+    values: {title: "Consent form (draft)", description: "A draft consent form for later sessions with users. Not ready to use."}
+  - scope: {path: findings/q1-first-visit-trust.md}
+    values: {title: "What makes people trust and try a system on their first visit?", description: "Real messages are often taken for scams, and people look for signs they already know."}
+  - scope: {path: findings/q2-getting-people-started.md}
+    values: {title: "What helps people get started, and what stops them?", description: "Every step before the first useful result loses people."}
+  - scope: {path: findings/q3-coming-back.md}
+    values: {title: "What brings people back, and what does not?", description: "Reminders often help, but only a little. More messages add little."}
+  - scope: {path: findings/q4-finishing-long-tasks.md}
+    values: {title: "What helps people finish long tasks?", description: "Most people who leave a long task leave near the start."}
+  - scope: {path: findings/q5-cost-devices-and-slow-connections.md}
+    values: {title: "How do cost, phones and slow connections affect use?", description: "Data cost, cheap phones, shared phones and hard menus act early. Many people rely on a helper."}
+  - scope: {path: findings/q6-why-systems-are-abandoned.md}
+    values: {title: "Why have digital systems in Africa been abandoned?", description: "Most closures we could trace began with the organisation, not the users."}

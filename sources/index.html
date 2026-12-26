@@ -1,0 +1,11 @@
+---
+layout: default
+title: The studies behind the findings
+description: All 68 studies and reports used in this research, with links to each one.
+---
+<h1>The studies behind the findings</h1>
+<p class="lead">These are the 68 studies and reports used in this research. Each has a code, such as S03, that the findings use.</p>
+<p>"Full (AI)" means that an AI read all of the main text. "Part" means that it read only some sections. The full table, with methods and limits, is in <a href="https://github.com/enshikuku/systems-that-work/blob/main/sources/sources.csv">the spreadsheet on GitHub</a>.</p>
+<ul class="links">
+{% for s in site.data.sources %}<li id="{{ s.id }}"><p><strong>{{ s.id }}</strong> {{ s.reference | escape }}, {{ s.year }}. {{ s.country | escape }}.<br>Read: {{ s.read_level | escape }}. <a class="inline" href="{{ s.link | escape }}">Open {{ s.id }}</a></p></li>
+{% endfor %}</ul>
