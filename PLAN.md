@@ -192,7 +192,7 @@ systems-that-work/
 ├── REVIEW.md              the AI review and what changed
 ├── CHANGELOG.md           what changed in each release
 ├── CITATION.cff           how to cite this work
-└── LICENSE                CC BY 4.0
+└── LICENSE.md             what people may and may not do with this work
 ```
 
 ## 8. Stages

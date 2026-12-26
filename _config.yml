@@ -1,5 +1,5 @@
 title: Systems that work
-description: How people move through websites and apps, and how to design them so that people know what to do next. By Emmanuel Shikuku, Eldoret, Kenya.
+description: How people move through websites and apps, and how to design them so that people know what to do next. By Shikuku, Eldoret, Kenya.
 url: https://enshikuku.github.io
 baseurl: /systems-that-work
 
@@ -12,11 +12,14 @@ data_dir: sources
 # Files that visitors to the website do not need.
 exclude:
   - README.md
-  - LICENSE
   - CITATION.cff
   - papers/
   - photo-original/
   - survey/google-sheet-script.gs
+
+# GitHub Pages leaves licence files out unless they are named here.
+include:
+  - LICENSE.md
 
 # Titles and descriptions shown in the browser and when a link is shared.
 defaults:
@@ -28,6 +31,8 @@ defaults:
       description: Plain advice for people who build websites, apps and phone services for cheap phones, slow connections and first-time users in Kenya and East Africa.
   - scope: {path: UI-GUIDE.md}
     values: {title: "Design rules", description: "101 rules for layout, forms, buttons, errors and slow internet. Each has an example, a check and a source."}
+  - scope: {path: LICENSE.md}
+    values: {title: "Licence", description: "What you may and may not do with this work. It is free to use, but not to sell."}
   - scope: {path: AGENTS.md}
     values: {title: "For AI coding tools", description: "How to give the design rules to an AI coding tool, with a short checklist."}
   - scope: {path: paper/PLAN.md}

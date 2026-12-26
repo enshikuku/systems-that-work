@@ -4,9 +4,9 @@ type: dataset
 title: "Systems that work: an AI-assisted evidence review and guide for builders"
 authors:
   - family-names: "Shikuku"
-    given-names: "Emmanuel"
-version: "1.1.0"
+    given-names: "Emmanuel Nabwana"
+version: "1.2.0"
 date-released: "2026-12-26"
-license: CC-BY-4.0
+license-url: "https://enshikuku.github.io/systems-that-work/LICENSE.html"
 url: "https://github.com/enshikuku/systems-that-work"
 repository-code: "https://github.com/enshikuku/systems-that-work"

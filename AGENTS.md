@@ -48,7 +48,7 @@ Before you build, change or review a screen, read https://raw.githubusercontent.
 MUST rules are required and SHOULD rules are defaults. Cite rule IDs such as FORM-03, and say when a rule does not fit.
 ```
 
-The address gives the newest version. To stay on one version, replace `main` with a release, such as `v1.1.0`.
+The address gives the newest version. To stay on one version, replace `main` with a release, such as `v1.2.0`.
 
 ## If you are editing this repository
 
