@@ -1,6 +1,8 @@
 # Review of 26 December 2026
 
-An independent reviewer checked this repository against the original papers. This file lists each point, what the paper says, and what was changed or kept. The checks were made by an AI tool. A person has still not confirmed the figures.
+On this date a reviewer checked this repository against the original papers. **The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. The research and the review used the same family of AI model, so they may share blind spots.**
+
+This file lists each point, what the paper says, and what was changed or kept. Claude also made the checks and changes described here. A person has checked 5 figures from 3 papers. The rest have not been checked by a person.
 
 ## 1. S28, the Tanzanian directory offered by USSD and as an app
 
@@ -40,7 +42,7 @@ The numbers of the other Q5 findings stay the same, so older links to them still
 
 **The reviewer is right.** PLAN.md defined B as "none in a setting like ours", but also held good African findings at B until a person checks them. Both could not be true.
 
-**Changed:** the grade is now only about the strength of evidence. Every finding also has a setting: Local, Mixed or Borrowed. The change is logged in [PLAN.md](PLAN.md#changes-to-this-plan).
+**Changed:** the grade is now only about the strength of evidence. Every finding also has a setting: Local, Mixed or Borrowed. The change is logged in [PLAN.md](PLAN.md#changes-to-this-plan). The rule for grade A was made stricter later the same day.
 
 | Finding | Before | Now | Why |
 | --- | --- | --- | --- |
@@ -102,16 +104,7 @@ Details are in the [search log](sources/search-log.md#wanted-but-not-read).
 
 ## Evidence rows
 
-The 46 new quotes behind these changes are in [evidence-review.csv](sources/evidence-review.csv). They belong in [evidence.csv](sources/evidence.csv), but that file was open in another program and could not be changed. Until the two are merged, read these six older rows in evidence.csv with these corrections:
-
-| Source | Row about | Correction |
-| --- | --- | --- |
-| S20 | Lost phones and changed numbers | The phones were given by the study |
-| S14 | "A working national system was closed" | Read "a national system was closed" |
-| S24 | 44.9% using another person's phone | Set by how the sample was picked |
-| S29 | 82.1% naming internet cost | 165 people, not all 240 |
-| S28 | 50.0% using USSD | Number of people not given |
-| S28 | 46.4% put off by many screens | Number answering not given |
+The 46 new quotes behind these changes are in [evidence.csv](sources/evidence.csv). Six older rows were also corrected: S14 (closure), S20 (lost phones), S24 (44.9%), S28 (50.0% and 46.4%) and S29 (82.1%).
 
 ## Where we disagreed
 

@@ -13,13 +13,14 @@ To continue in a new session, say "Continue from PROGRESS.md".
 - Step 3, Q4: findings, sources S53 to S60.
 - Step 3, Q1: findings, sources S61 to S68.
 - Step 4: draft guide, draft study design, draft consent form, final audit.
-- Independent review, 26 December 2026: all nine points worked through. See [REVIEW.md](REVIEW.md).
+- AI review, 26 December 2026: all nine points worked through. The reviewer was a separate session of Claude. It was not a person, and it was not independent in the usual sense. The research and the review used the same family of AI model, so they may share blind spots. See [REVIEW.md](REVIEW.md).
+- A person's checks, 26 December 2026: A person has checked 5 figures from 3 papers. The rest have not been checked by a person. They are marked in the column checked_by_person of evidence.csv.
+- Release 0.1.0 prepared: licence, citation file and evidence files merged.
 
 ## Next
 
-- Merge sources/evidence-review.csv into sources/evidence.csv, make the six corrections listed in [REVIEW.md](REVIEW.md#evidence-rows), then delete evidence-review.csv.
 - Read the Kenyan health information system paper (Karuri and others, 2014) in full, and decide whether it belongs in Q6.
-- A person checks the key figures in evidence.csv against the papers. Start with the grade B findings.
+- A person checks the remaining key figures in evidence.csv against the papers. Start with the grade B findings.
 - Decide on ethics approval, a research permit and the system to test. See study/design.md.
 - Have the consent form translated into Kiswahili and checked.
 - Try the papers under "Wanted but not read" through a library.
@@ -33,6 +34,8 @@ To continue in a new session, say "Continue from PROGRESS.md".
 | 26 December 2026 | One good study plus small, short or non-random ones is grade C. Q1.1, Q1.5, Q2.2, Q3.5, Q6.2 and Q6.3 went from B to C | Most careful option |
 | 26 December 2026 | Q5.1 was split into Q5.1a and Q5.1b, both grade C, and the other numbers kept | Links and notes to the other findings still make sense |
 | 26 December 2026 | Q6.1 kept at B after rewording | Two studies read in full looked at why a system closed, and both point to the organisation. No reviewer point was found to be wrong |
+| 26 December 2026 | Four rows in evidence.csv are marked as checked by a person, for five figures | One S20 row holds both 53% and 40% |
+| 26 December 2026 | Grade A also needs a direct test of the claim. All grades stay as they were | A person's check alone never raises a grade |
 | 26 December 2026 | No new sources were added | No correction needed one |
 | 25 December 2026 | "Full (AI)" is used only when all of the main text was read. Otherwise the level is "Part" and names the parts | Most careful option |
 | 25 December 2026 | A finding needs at least two "Full (AI)" sources to reach B | A "Part" source may hide a limit |
@@ -45,11 +48,18 @@ To continue in a new session, say "Continue from PROGRESS.md".
 | 25 December 2026 | "Full (AI)" counts include S04, whose appendices were not read | All of its main text was read |
 | 25 December 2026 | The search stopped at 68 sources, above the target of 40 to 60 | Q1 came last and still needed direct trials |
 
+## Release audit, version 0.1.0, 26 December 2026
+
+- Source IDs, grades in GUIDE.md against findings/, and links between files: all pass.
+- All 244 quotes in evidence.csv were matched to their papers again by script, on the page or section given.
+- Four rows are marked as checked by a person. They hold five figures.
+- 74 web links were tested by script and 67 opened. Five sites refused the script (code 403) and two did not answer it: irrodl.org and microsoft.com. A person should click these seven.
+
 ## Audit after the review, 26 December 2026
 
 - Source IDs, grades in GUIDE.md against findings/, and links between files: all pass.
 - Every new quote was matched to its paper by script.
-- Figures in findings/ were compared with evidence.csv and evidence-review.csv together. Most of those still flagged are rounded or worked out from figures in the rows. Two have no row of their own: 20% of phones in developed regions (S27) and 28 people (S67).
+- Figures in findings/ were compared with evidence.csv. Most of those still flagged are rounded or worked out from figures in the rows. Two have no row of their own: 20% of phones in developed regions (S27) and 28 people (S67).
 - The two new web links open. The other links were not tested again.
 
 ## Final audit, 25 December 2026
