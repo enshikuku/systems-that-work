@@ -1,6 +1,6 @@
 # Research plan
 
-Version 0.6, 26 December 2026.
+Version 0.7, 26 December 2026.
 
 Changes made after the search begins will be listed at the end of this file, with the reason for each.
 
@@ -129,6 +129,20 @@ Findings that rest on Full (AI) sources can reach grade B. Grade A also needs a 
 
 Findings from other settings are never presented as proven for Kenya. They carry the label Borrowed or Mixed, whatever their grade.
 
+**Decisions made while judging the evidence**
+
+- A finding needs at least two sources at Full (AI) to reach B. A source read in part may hide a limit.
+- Full (AI) is used only when all of the main text was read. Otherwise the level is Part, and names the parts. One source, S04, counts as Full (AI) although not all of its appendices were read.
+- Page numbers in evidence.csv are the page of the PDF file, not the printed page. Web versions use the section heading.
+- Every quote was matched by script against the paper's text. This stops misquotes. It does not prove that a claim is fair to its paper.
+- For S34, raw averages are quoted, not adjusted ratios. Some of its adjusted ratios are far larger than its raw averages suggest.
+- The Okonkwo thesis on why Africans stop using apps was set aside, because two of its tables show the same counts for different questions. See [claims to handle with care](sources/rejected.md).
+- Q6.1 stays at B. Two studies read in full looked at why a system closed, and both point to the organisation.
+- Q5.1 was split into Q5.1a and Q5.1b, both grade C. The other numbers stayed the same, so that older links still make sense.
+- The guide shows the grade of the finding, not of the advice, because few studies tested the advice itself.
+- Semantic Scholar refused our searches. OpenAlex, Europe PMC and Crossref were used instead.
+- The search stopped at 68 sources, above the target of 40 to 60. Q1 came last and still needed direct trials.
+
 ## 6. Feedback from users
 
 No user has taken part so far. This stage has two parts.
@@ -171,11 +185,11 @@ systems-that-work/
 │   ├── evidence.csv       page and short quote for every key figure, and whether a person checked it
 │   └── rejected.md        weak or rejected claims and why
 ├── findings/              one file per sub-question
+├── index.html             home page of the website, with its layout and style files
 ├── survey/                questionnaire, and summaries of answers in results/
 ├── study/                 design and consent form for the observed sessions, for later
 ├── GUIDE.md               the final guide for builders
 ├── REVIEW.md              the AI review and what changed
-├── PROGRESS.md            what is done, what is next and decisions made
 ├── CHANGELOG.md           what changed in each release
 ├── CITATION.cff           how to cite this work
 └── LICENSE                CC BY 4.0
@@ -214,3 +228,4 @@ systems-that-work/
 | 26 December 2026 | Grade A now needs three things: several good studies agree, at least one tested the claim directly, and a person has checked the key figures. A person's check alone never raises a grade. No grades changed | Checking that a figure was copied correctly does not make the evidence stronger |
 | 26 December 2026 | Added the column checked_by_person to sources/evidence.csv. In sources.csv, "Partly" means a person has checked some figures from that paper | Readers can see exactly which figures a person has confirmed |
 | 26 December 2026 | The first edition is an evidence review only. Stage 5 is now ongoing user feedback through [survey/](survey/SETUP.md). The observed sessions in [study/design.md](study/design.md) are left for later | No users are available yet |
+| 26 December 2026 | Moved the decisions about judging evidence from PROGRESS.md, a file of working notes, into section 5, and deleted that file. No grades changed | Readers can find every rule in one place |
