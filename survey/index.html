@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tell us how the system worked for you</title>
+<style>
+:root{--ink:#20262b;--quiet:#56616a;--rule:#b9c1c7;--pen:#1f3a93;--marker:#ffe27a;--bad:#a61b1b;--paper:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.0625rem/1.55 Verdana,"DejaVu Sans",Roboto,sans-serif}
+main{max-width:40rem;margin:0 auto;padding:1.75rem 1.1rem 4rem}
+h1{font-size:1.65rem;line-height:1.25;margin:0 0 .8rem}
+h2{font-size:1.2rem;margin:2.8rem 0 0;padding-top:1.1rem;border-top:3px solid var(--ink)}
+p{margin:.6rem 0}
+a{color:var(--pen)}
+[hidden]{display:none!important}
+.quiet{color:var(--quiet);font-size:.94rem}
+fieldset,.q{border:0;padding:0;margin:1.9rem 0 0;min-width:0}
+legend,.q>label{display:block;font-weight:700;padding:0;margin-bottom:.45rem}
+.hint{color:var(--quiet);font-size:.94rem;margin:0 0 .5rem}
+.opt{display:flex;gap:.75rem;align-items:flex-start;min-height:2.9rem;padding:.65rem .6rem;border-bottom:1px solid var(--rule);cursor:pointer}
+.opt input{flex:none;width:1.35rem;height:1.35rem;margin:.1rem 0 0;accent-color:var(--pen)}
+.opt:has(input:checked){background:var(--marker)}
+input[type=text],textarea{width:100%;font:inherit;color:inherit;background:#fff;padding:.7rem;border:2px solid var(--quiet);border-radius:3px}
+textarea{min-height:6rem;resize:vertical}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+.err{color:var(--bad);font-weight:700;margin:.2rem 0 .5rem}
+.wrong{border-left:5px solid var(--bad);padding-left:.8rem}
+.box{border:3px solid var(--ink);padding:1rem;margin:1.5rem 0}
+.box.bad{border-color:var(--bad)}
+.box h2{border:0;margin:0;padding:0}
+button{font:inherit;font-weight:700;padding:.8rem 1.2rem;border-radius:3px;border:2px solid var(--pen);cursor:pointer;min-height:3rem}
+.main{background:var(--pen);color:#fff}
+.plain{background:#fff;color:var(--pen)}
+.row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+@media(max-width:30rem){.row button{width:100%}}
+</style>
+</head>
+<body>
+<main>
+<noscript><p class="box bad">This questionnaire needs JavaScript. Please turn it on, or use another browser.</p></noscript>
+
+<section id="closed" class="box" hidden>
+<h1>This questionnaire is not open yet</h1>
+<p>Nothing can be sent from this page at the moment. Please come back later.</p>
+</section>
+
+<section id="collect" class="box" hidden>
+<h2>Collecting on this device</h2>
+<p id="count" role="status"></p>
+<p class="quiet">Answers are kept only in this browser. Download them before you clear the browser or change device.</p>
+<div class="row"><button type="button" class="plain" id="download">Download CSV</button><button type="button" class="plain" id="wipe">Delete answers from this device</button></div>
+</section>
+
+<form id="form" novalidate hidden>
+<h1>Tell us how the system worked for you</h1>
+<p>We want to know what helped you and what got in your way. We are testing the system, not you.</p>
+<p>You can skip most questions. Only the ones marked “needed” must be answered.</p>
+<div id="summary" class="box bad" tabindex="-1" hidden></div>
+
+<h2>Before you start</h2>
+<ul>
+<li>We do not ask for your name, phone number or email.</li>
+<li><strong>Please do not type names, ID numbers, PINs or passwords</strong> in any answer.</li>
+<li id="where"></li>
+<li>We use the answers to improve the system. We may publish what we learn, in a way that does not point to you.</li>
+<li>It is your choice. Saying no will not affect any service you get. You can stop at any time before you send.</li>
+<li>Because we do not know who you are, we cannot find and remove your answers after you send them.</li>
+</ul>
+<div id="questions"></div>
+<div class="row"><button class="main" id="send">Send my answers</button><button type="button" class="plain" id="clear">Clear my answers</button></div>
+<p id="status" role="status" class="quiet"></p>
+</form>
+
+<section id="done" class="box" tabindex="-1" hidden>
+<h1 id="donehead">Your answers were sent. Thank you.</h1>
+<p id="donetext">You can close this page.</p>
+<div class="row"><button type="button" class="plain" id="again">Start a new answer</button></div>
+</section>
+</main>
+
+<script>
+"use strict";
+/* SETTINGS. Paste the web app address from Google Apps Script between the quotes.
+   While this is empty the public page says "not open yet", so no answer is lost.
+   Adding ?collect=1 to the address always works, and keeps answers on that device. */
+const ENDPOINT = "";
+const VERSION = "1";
+
+const P = new URLSearchParams(location.search);
+const COLLECT = P.get("collect") === "1";
+const DRAFT = "stw-survey-draft", SAVED = "stw-survey-answers";
+const $ = id => document.getElementById(id);
+
+const Q = [
+ {part:"Your visit"},
+ {key:"system",type:"text",max:80,need:"Write the name of the system you used",label:"Which system did you use?"},
+ {key:"last_use",type:"one",label:"When did you last use it?",opts:[["today","Today"],["week","In the past week"],["month","In the past month"],["longer","Longer ago"]]},
+ {key:"times",type:"one",label:"How many times have you used it?",opts:[["1","Once"],["2-5","2 to 5 times"],["6+","More than 5 times"]]},
+ {key:"came_for",type:"long",max:400,label:"What did you go there to do?"},
+ {key:"finished",type:"one",need:"Choose whether you finished what you went there to do",label:"Did you finish it?",opts:[["yes","Yes, all of it"],["partly","Some of it"],["no","No"],["ongoing","I am still doing it"]]},
+ {key:"stopped_where",type:"one",when:["partly","no"],label:"Where did you stop?",opts:[["first_page","On the first page"],["sign_in","When signing up or signing in"],["middle","Partway through"],["near_end","Near the end"],["unsure","I don’t remember"]]},
+ {key:"stopped_why",type:"many",when:["partly","no"],label:"What made you stop?",hint:"Choose all that are true.",opts:[["unclear","I did not understand what to do"],["sign_in","I had trouble with the account, password or code"],["internet","The internet was slow or went off"],["data_cost","It used too much data, or data costs too much"],["phone","It did not work well on my phone"],["error","Something broke or showed an error"],["too_long","It took too long"],["not_useful","It did not have what I needed"],["trust","I did not trust it with my details"],["busy","I got busy with something else"],["other","Something else"]]},
+ {part:"How it felt"},
+ {key:"ease",type:"one",label:"How easy or hard was it to use?",opts:[["5","Very easy"],["4","Easy"],["3","In between"],["2","Hard"],["1","Very hard"]]},
+ {key:"genuine",type:"one",label:"When you first saw it, did you believe it was real and safe?",opts:[["yes","Yes"],["unsure","I was not sure"],["scam","I thought it might be a scam"],["forgot","I don’t remember"]]},
+ {key:"help",type:"one",label:"Did another person help you use it?",opts:[["no_need","No, I did not need help"],["yes","Yes"],["wanted","No, but I wanted help"]]},
+ {key:"again",type:"one",label:"Will you use it again?",opts:[["choice","Yes, because I want to"],["must","Only if I have to"],["done","I don’t need to. I got what I came for"],["no","No"],["unsure","I don’t know"]]},
+ {key:"change",type:"long",max:600,label:"If we could fix one thing, what should it be?"},
+ {part:"About how you use it"},
+ {key:"device",type:"one",label:"What did you use it on?",opts:[["own_phone","My own phone"],["shared_phone","A shared or borrowed phone"],["computer","A computer"],["other","Something else"]]},
+ {key:"connection",type:"one",label:"How were you connected?",opts:[["data","Mobile data"],["wifi","Wi-Fi or office internet"],["both","Both"],["unsure","I don’t know"]]},
+ {key:"experience",type:"one",label:"How used are you to doing things online?",opts:[["new","It is new to me"],["some","I do it sometimes"],["often","I do it often"]]},
+ {key:"knows_builder",type:"one",label:"Do you know the person who built the system?",hint:"This helps us read the answers fairly.",opts:[["yes","Yes"],["no","No"]]},
+ {key:"filled_by",type:"one",label:"Who is filling in this form?",opts:[["self","I am"],["helper","Someone is filling it in for me"]]},
+ {part:"Your agreement"},
+ {key:"quote_ok",type:"one",label:"May we publish your written words, without your name?",opts:[["yes","Yes"],["no","No"]]},
+ {key:"consent",type:"many",need:"Tick the box if you agree. If you do not agree, close this page",label:"Do you agree to take part?",opts:[["yes","I am 18 or older, I have read “Before you start”, and I agree to take part"]]}
+];
+const FIELDS = Q.filter(q => q.key);
+const COLUMNS = ["response_id","survey_version","date","mode",...FIELDS.map(q => q.key)];
+
+/* Browser storage can be blocked or full, so every use is guarded. */
+const store = {
+ get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},
+ set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}},
+ del(k){try{localStorage.removeItem(k)}catch(e){}}
+};
+const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(8)),b => b.toString(16).padStart(2,"0")).join("");
+let id = newId(), sending = false;
+
+function el(tag,props,...kids){const e=Object.assign(document.createElement(tag),props||{});e.append(...kids);return e}
+
+function build(){
+ for(const q of Q){
+  if(q.part){$("questions").append(el("h2",{},q.part));continue}
+  const need = q.need ? " (needed)" : "";
+  let box;
+  if(q.type==="text"||q.type==="long"){
+   const input = el(q.type==="text"?"input":"textarea",{id:"f-"+q.key,name:q.key,maxLength:q.max,autocomplete:"off"});
+   if(q.type==="text") input.type="text";
+   box = el("div",{className:"q"},el("label",{htmlFor:"f-"+q.key},q.label+need),input);
+   if(q.type==="long"){const c=el("p",{className:"hint",id:"c-"+q.key});box.append(c);input.setAttribute("aria-describedby",c.id)}
+  }else{
+   box = el("fieldset",{},el("legend",{},q.label+need));
+   if(q.hint) box.append(el("p",{className:"hint"},q.hint));
+   q.opts.forEach(([v,t],i)=>box.append(el("label",{className:"opt"},el("input",{type:q.type==="one"?"radio":"checkbox",name:q.key,value:v,id:i?"":"f-"+q.key}),el("span",{},t))));
+  }
+  box.id="q-"+q.key;
+  $("questions").append(box);
+ }
+}
+const inputs = q => [...document.getElementsByName(q.key)];
+const shown = q => !q.when || q.when.includes(value(FIELDS.find(f=>f.key==="finished")));
+function value(q){
+ if(q.type==="text"||q.type==="long") return inputs(q)[0].value.trim();
+ return inputs(q).filter(i=>i.checked).map(i=>i.value).join(";");
+}
+function refresh(){
+ for(const q of FIELDS){
+  if(q.when) $("q-"+q.key).hidden = !shown(q);
+  if(q.type==="long") $("c-"+q.key).textContent = (q.max-inputs(q)[0].value.length)+" characters left";
+ }
+}
+function saveDraft(){const v={};FIELDS.forEach(q=>v[q.key]=value(q));store.set(DRAFT,{id,at:Date.now(),v})}
+function loadDraft(){
+ const d=store.get(DRAFT);
+ if(d&&d.v&&Date.now()-d.at<7*864e5){
+  id=d.id;
+  for(const q of FIELDS){const v=d.v[q.key]||"";
+   if(q.type==="text"||q.type==="long") inputs(q)[0].value=v; else inputs(q).forEach(i=>i.checked=v.split(";").includes(i.value))}
+  if(Object.values(d.v).some(Boolean)) $("status").textContent="We kept your earlier answers on this device. You can carry on.";
+ }else store.del(DRAFT);
+}
+function fresh(){
+ $("form").reset();store.del(DRAFT);id=newId();clearErrors();
+ const s=P.get("system"); if(s) inputs(FIELDS[0])[0].value=s.slice(0,80);
+ $("status").textContent="";refresh();
+}
+function clearError(q){const b=$("q-"+q.key);b.classList.remove("wrong");b.querySelector(".err")?.remove();inputs(q).forEach(i=>i.removeAttribute("aria-invalid"))}
+function clearErrors(){FIELDS.forEach(clearError);$("summary").hidden=true}
+function check(){
+ clearErrors();
+ const bad=FIELDS.filter(q=>q.need&&!value(q));
+ if(!bad.length) return true;
+ const list=el("ul");
+ for(const q of bad){
+  const b=$("q-"+q.key);b.classList.add("wrong");
+  b.firstElementChild.after(el("p",{className:"err"},q.need+"."));
+  inputs(q).forEach(i=>i.setAttribute("aria-invalid","true"));
+  const a=el("a",{href:"#f-"+q.key},q.need);
+  a.onclick=e=>{e.preventDefault();const f=$("f-"+q.key);f.focus();b.scrollIntoView({block:"start"})};
+  list.append(el("li",{},a));
+ }
+ $("summary").replaceChildren(el("h2",{},"Some answers are missing"),list);
+ $("summary").hidden=false;$("summary").focus();$("summary").scrollIntoView({block:"start"});
+ return false;
+}
+function answers(){
+ const d=new Date(),day=[d.getFullYear(),d.getMonth()+1,d.getDate()].map(n=>String(n).padStart(2,"0")).join("-");
+ const r={response_id:id,survey_version:VERSION,date:day,mode:COLLECT?"collected":"online"};
+ FIELDS.forEach(q=>r[q.key]=shown(q)?value(q):"");
+ return r;
+}
+/* Quotes every cell, and stops text such as =1+1 from running as a formula in Excel. */
+function cell(v){v=String(v??"");if(/^\s*[=+\-@]/.test(v)) v="'"+v;return '"'+v.replace(/"/g,'""')+'"'}
+const toCsv = rows => "\ufeff"+[COLUMNS,...rows.map(r=>COLUMNS.map(c=>r[c]))].map(r=>r.map(cell).join(",")).join("\r\n")+"\r\n";
+
+async function post(row){
+ const stop=new AbortController(),t=setTimeout(()=>stop.abort(),25000);
+ try{
+  const r=await fetch(ENDPOINT,{method:"POST",body:JSON.stringify(row),signal:stop.signal});
+  const j=await r.json();
+  if(!j.ok) throw new Error("refused");
+ }finally{clearTimeout(t)}
+}
+function showCount(){const n=(store.get(SAVED)||[]).length;$("count").textContent=n===1?"1 answer is saved on this device.":n+" answers are saved on this device.";$("download").hidden=$("wipe").hidden=!n}
+function finish(){
+ fresh();$("form").hidden=true;$("done").hidden=false;
+ if(COLLECT){$("donehead").textContent="Your answers were saved. Thank you.";$("donetext").textContent="You can give the device back.";showCount()}
+ $("done").focus();$("done").scrollIntoView({block:"start"});
+}
+$("form").addEventListener("submit",async e=>{
+ e.preventDefault();
+ if(sending||!check()) return;
+ const row=answers();
+ if(COLLECT){
+  const all=(store.get(SAVED)||[]).filter(r=>r.response_id!==row.response_id);
+  if(store.set(SAVED,[...all,row])) finish();
+  else $("status").textContent="This browser could not save the answers. Leave the page open, free some space or turn off private browsing, then try again.";
+  return;
+ }
+ sending=true;$("send").textContent="Sending…";$("status").textContent="";
+ try{await post(row);finish()}
+ catch(err){$("status").textContent="Your answers were not sent. They are still here. Check your connection, then press “Send my answers” again."}
+ finally{sending=false;$("send").textContent=COLLECT?"Save my answers":"Send my answers"}
+});
+$("form").addEventListener("input",e=>{const q=FIELDS.find(f=>f.key===e.target.name);if(q&&value(q)) clearError(q);refresh();saveDraft()});
+$("clear").onclick=()=>{if(confirm("Clear all your answers on this page?")){fresh();scrollTo(0,0)}};
+$("again").onclick=()=>{$("done").hidden=true;$("form").hidden=false;scrollTo(0,0)};
+$("download").onclick=()=>{
+ const u=URL.createObjectURL(new Blob([toCsv(store.get(SAVED)||[])],{type:"text/csv;charset=utf-8"}));
+ const a=el("a",{href:u,download:"survey-answers-"+new Date().toISOString().slice(0,10)+".csv"});
+ document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);
+};
+$("wipe").onclick=()=>{if(confirm("Delete every saved answer from this device? Download the CSV first. This cannot be undone.")){store.del(SAVED);showCount()}};
+
+if(!ENDPOINT&&!COLLECT) $("closed").hidden=false;
+else{
+ build();fresh0();
+ $("form").hidden=false;
+ $("where").textContent=COLLECT?"Your answers are saved on this device. The person running the survey will collect them.":"Your answers go to a private Google Sheet that only the person running the survey can open. Until you send, they stay on this device.";
+ if(COLLECT){$("collect").hidden=false;$("send").textContent="Save my answers";showCount()}
+}
+function fresh0(){const s=P.get("system");if(s) inputs(FIELDS[0])[0].value=s.slice(0,80);const d=store.get(DRAFT);if(d) loadDraft();refresh()}
+</script>
+</body>
+</html>
