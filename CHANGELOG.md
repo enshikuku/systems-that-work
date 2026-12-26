@@ -2,8 +2,15 @@
 
 Changes to the method and to findings are logged, with reasons, at the end of [PLAN.md](PLAN.md#changes-to-this-plan).
 
-## After 1.0.1
+## 1.1.0, 26 December 2026
 
+Adds design rules that people and AI coding tools can follow. No finding, grade, figure, study or survey question changed.
+
+- Added [UI-GUIDE.md](UI-GUIDE.md): 101 design rules, each with a code, an example, a check, a source and a strength. It also says where experts disagree. An AI drafted them, and they are untested with users.
+- Added [AGENTS.md](AGENTS.md), so that AI coding tools know which rules to read.
+- Added a [plan for a first paper](paper/PLAN.md).
+- A new home page. The menu now has "Design rules", and the guide for builders is under "Evidence".
+- Gave the evidence guide, findings, design rules and questionnaire a navy title band.
 - Gave the website and the questionnaire a logo, icons and new colours. Grades now show a word beside the letter, and warnings have their own panel. No finding, grade, figure, source or survey question changed.
 - Rewrote the home page in Emmanuel's own voice, and edited the guide, the findings and the opening of the questionnaire to match. No fact, number, grade, source or survey question changed.
 - Added Emmanuel's photo to the home page, the guide, the questionnaire and the README.
@@ -17,7 +24,7 @@ Made the work easier to open, read and share. No finding, grade, figure or sourc
 - Links now show a title, a description and a picture when shared. Added a small icon and a page for broken links. Wide tables can now be read on a phone.
 - Moved the decisions about judging evidence into [PLAN.md](PLAN.md#5-reading-and-grading) and removed PROGRESS.md, which held working notes.
 - Connected the online questionnaire to a private Google Sheet, so people can answer on their own phones. The questions did not change.
-- Added a simple website with a home page and a clear link to the [questionnaire](https://enshikuku.github.io/systems-that-work/survey/). The link used to open the setup guide as plain text. That guide is now [survey/SETUP.md](survey/SETUP.md).
+- Added a simple website with a home page and a clear link to the [questionnaire](https://enshikuku.github.io/systems-that-work/survey/). The setup guide is now [survey/SETUP.md](survey/SETUP.md).
 - Fixed a wording slip near the end of the guide, and a link to the findings that did not work on the website.
 
 ## 1.0.0, 26 December 2026

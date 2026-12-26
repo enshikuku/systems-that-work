@@ -1,10 +1,13 @@
 # Systems that work
 
-<img src="assets/emmanuel-160.jpg" width="100" height="100" align="right" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">I'm Emmanuel. I build websites and systems in Eldoret, Kenya, and I've seen that people don't always finish what they started. This is where I try to find out why, and what helps. It's for you if you build or run websites, apps or phone services for people here, on cheap phones and slow internet.
+<img src="assets/emmanuel-160.jpg" width="100" height="100" align="right" alt="Emmanuel Shikuku, smiling in a graduation cap and gown">I'm Emmanuel Shikuku. I build websites and systems in Eldoret, Kenya. Here I study how people move through them, and turn what I learn into practical rules for designing the next one.
 
-- **[Visit the website](https://enshikuku.github.io/systems-that-work/)** if you're new here. Start with this one.
-- **[Answer the questionnaire](https://enshikuku.github.io/systems-that-work/survey/)** if you have used something I built. I don't ask for your name.
-- **[Read the guide](https://enshikuku.github.io/systems-that-work/GUIDE.html)** if you are building something.
+- **[Answer the questionnaire](https://enshikuku.github.io/systems-that-work/survey/)** if you have used one of my systems. I don't ask for your name.
+- **[Read the design rules](https://enshikuku.github.io/systems-that-work/UI-GUIDE.html)** if you are building a page, a form or an app. They are there to help people always know what to do next.
+- **[Give the rules to your AI coding tool](AGENTS.md).** There are two lines to paste into your project.
+- **[Read the evidence](https://enshikuku.github.io/systems-that-work/GUIDE.html)** if you want to know what the studies say, and how strong each finding is.
+
+This is also the base for a first academic paper. The [plan](paper/PLAN.md) says what it still needs.
 
 ## A few things we found
 
@@ -20,7 +23,7 @@ Each finding has a grade for how strong the evidence is. **A** is the strongest 
 
 - **It was made with AI help.** Claude, an AI model, read the 68 studies and reports: 52 in full and the rest in part.
 - **People have checked very little of it.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person.
-- **No users have taken part yet.** The guide is untested with users.
+- **No users have taken part yet.** The design rules and the evidence guide are untested with users.
 - **It was reviewed by AI, not by a person.** The research and the review used the same family of AI model, so they may share blind spots.
 
 Found a mistake, or a study that disagrees? [Tell us here](https://github.com/enshikuku/systems-that-work/issues). You need a free GitHub account to write. Evidence against a finding is especially welcome.
@@ -29,7 +32,7 @@ Found a mistake, or a study that disagrees? [Tell us here](https://github.com/en
 
 # For researchers and developers
 
-Version 1.0.1. The first edition is an evidence review only.
+Version 1.1.0. The evidence review is the first edition. The design rules are new in this version, and no person has checked them line by line yet.
 
 ## The question
 
@@ -69,7 +72,10 @@ The first edition is finished, but the work goes on. From here, feedback from us
 
 | Where | What it holds |
 | --- | --- |
-| [GUIDE.md](GUIDE.md) | The guide for builders |
+| [UI-GUIDE.md](UI-GUIDE.md) | The design rules, each with an example, a check and a source |
+| [AGENTS.md](AGENTS.md) | How AI coding tools should use the rules |
+| [GUIDE.md](GUIDE.md) | The evidence, turned into advice for builders |
+| [paper/PLAN.md](paper/PLAN.md) | The plan for a first paper |
 | [findings/](findings/) | One file per question: [Q1](findings/q1-first-visit-trust.md), [Q2](findings/q2-getting-people-started.md), [Q3](findings/q3-coming-back.md), [Q4](findings/q4-finishing-long-tasks.md), [Q5](findings/q5-cost-devices-and-slow-connections.md), [Q6](findings/q6-why-systems-are-abandoned.md) |
 | [sources/sources.csv](sources/sources.csv) | One row per source |
 | [sources/evidence.csv](sources/evidence.csv) | The page and a short quote behind each key figure |
