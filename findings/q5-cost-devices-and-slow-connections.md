@@ -1,6 +1,6 @@
 # Q5: How do data cost, slow connections, shared phones and low reading skills affect use?
 
-**Status: read by AI, not yet checked by a person.** Based on 16 sources, 14 of them read in full. No finding is above B, because A needs a person's check. "Setting" says where the main studies were done. See [PLAN.md](../PLAN.md#5-reading-and-grading).
+**Status: read by AI.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Based on 16 sources, 14 of them read in full. No finding is above B. "Setting" says where the main studies were done. The rules for grades and settings are in [PLAN.md](../PLAN.md#5-reading-and-grading).
 
 ## Short answer
 
@@ -31,7 +31,7 @@ Two things are **not** shown:
 
 - **For:** in rural Tanzania, 1,014 households were offered the same service as a USSD menu and as a 6.7 MB Android app. Smartphone owners were reluctant to download the app. They said data was harder to get, and that they were used to USSD, which they understood to be free (S28).
 - **For:** 50.0% of smartphone owners used the USSD menu, alone or beside the app (S28). The paper does not give the number of people behind this figure. It must be small: only 7.1% of the 1,014 households had a smartphone, which is about 72.
-- **Against:** when the app was already on the phone, 76.9% of smartphone owners in the user tests preferred it to USSD (S28, section 4.2.4). The paper gives no number here either. The tests had 56 people in all, with and without smartphones.
+- **Against:** when the app was already on the phone, 76.9% of smartphone owners in the user tests preferred it to USSD (S28, section 4.2.4). The paper gives no number here either. The tests had 56 people in all, with and without smartphones. The paper gives two reasons. The app works offline, which helped when network problems disrupted USSD. And moving around the app was easier than choosing "next" and "back" numbers, which confused people.
 - **Against:** people who had the app came back on more days, 2.65 against 1.72 (S28). Those 40 people chose it and were already at ease with phones.
 - **The two were not equal in price.** The USSD service was free to people in the study. The app used the person's own data to download, then worked offline. The paper puts that cost at about 2 US cents or less, so habit and worry about data may matter more than the price (S28).
 - **Limit:** people chose their own channel, so this is not a fair test of one against the other.
@@ -126,4 +126,4 @@ These are judgements drawn from the findings (grade E), not tested rules.
 - Tests of voice messages and touch screens with East African adults who do not read.
 - Anything on offline-first web apps with real users in East Africa. Our searches found none.
 
-Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv) and [evidence-review.csv](../sources/evidence-review.csv).
+Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).

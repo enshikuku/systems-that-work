@@ -1,6 +1,6 @@
 # Q2: What helps people get started, and what stops them?
 
-**Status: read by AI, not yet checked by a person.** Based on 13 sources, 10 of them read in full. No finding is above B, because A needs a person's check. "Setting" says where the main studies were done. See [PLAN.md](../PLAN.md#5-reading-and-grading).
+**Status: read by AI.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Based on 13 sources, 10 of them read in full. No finding is above B. "Setting" says where the main studies were done. The rules for grades and settings are in [PLAN.md](../PLAN.md#5-reading-and-grading).
 
 ## Short answer
 
@@ -100,4 +100,4 @@ These are judgements drawn from the findings (grade E), not tested rules.
 - Evidence on one-time codes, PINs and forgotten passwords among first-time users.
 - Studies that watch people in their first minutes instead of asking them afterwards.
 
-Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv) and [evidence-review.csv](../sources/evidence-review.csv).
+Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).

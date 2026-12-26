@@ -1,6 +1,6 @@
 # Q1: What makes people trust and try a system on their first visit?
 
-**Status: read by AI, not yet checked by a person.** Based on 16 sources, 15 of them read in full. No finding is above B, because A needs a person's check. "Setting" says where the main studies were done. See [PLAN.md](../PLAN.md#5-reading-and-grading).
+**Status: read by AI.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Based on 16 sources, 15 of them read in full. No finding is above B. "Setting" says where the main studies were done. The rules for grades and settings are in [PLAN.md](../PLAN.md#5-reading-and-grading).
 
 ## Short answer
 
@@ -107,4 +107,4 @@ These are judgements drawn from the findings (grade E), not tested rules.
 - Evidence on people over 35, and on people outside cities. Most studies here reached young, educated phone users.
 - What happens to trust after a mistake, a lost payment or a data leak.
 
-Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv) and [evidence-review.csv](../sources/evidence-review.csv).
+Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).

@@ -1,6 +1,6 @@
 # Q6: Why have digital systems in Africa been abandoned?
 
-**Status: round 2, read by AI, not yet checked by a person.** Based on 17 sources, 13 of them read in full. No finding is above B, because A needs a person's check. "Setting" says where the main studies were done. See [PLAN.md](../PLAN.md#5-reading-and-grading).
+**Status: round 2, read by AI.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Based on 17 sources, 13 of them read in full. No finding is above B. "Setting" says where the main studies were done. The rules for grades and settings are in [PLAN.md](../PLAN.md#5-reading-and-grading).
 
 ## Short answer
 
@@ -111,4 +111,4 @@ These are judgements drawn from the findings (grade E), not tested rules.
 - Any count of how many systems close. Published cases are not a fair sample.
 - Kenyan closures in particular. None with a studied cause was found.
 
-Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv) and [evidence-review.csv](../sources/evidence-review.csv).
+Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).

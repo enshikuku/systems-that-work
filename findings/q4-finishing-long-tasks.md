@@ -1,6 +1,6 @@
 # Q4: What helps people finish long tasks?
 
-**Status: read by AI, not yet checked by a person.** Based on 12 sources, 9 of them read in full. No finding is above B, because A needs a person's check. "Setting" says where the main studies were done. See [PLAN.md](../PLAN.md#5-reading-and-grading).
+**Status: read by AI.** A person has checked 5 figures from 3 papers. The rest have not been checked by a person. Based on 12 sources, 9 of them read in full. No finding is above B. "Setting" says where the main studies were done. The rules for grades and settings are in [PLAN.md](../PLAN.md#5-reading-and-grading).
 
 ## Short answer
 
@@ -105,4 +105,4 @@ These are judgements drawn from the findings (grade E), not tested rules.
 - Any test of progress bars on phones with African users.
 - Who leaves. Most studies report how many left, not who.
 
-Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv) and [evidence-review.csv](../sources/evidence-review.csv).
+Full records are in [sources.csv](../sources/sources.csv), and quotes with pages are in [evidence.csv](../sources/evidence.csv).

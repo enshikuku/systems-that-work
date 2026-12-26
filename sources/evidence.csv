@@ -1,198 +1,245 @@
-source_id,question,claim,figure,page_or_section,short_quote,supports_or_opposes
-S01,Q6,Advice that is not good enough is a common reason farmers leave,No count given,PDF p.8,perceived inadequacy of the information provided,supports
-S01,Q6,Support ends with donor money,No count given,PDF p.10,disappear once donor funding ends,supports
-S01,Q6,Nobody was followed over time,n/a,PDF p.13,we did not track individuals,limit
-S02,Q6,Workload is the main barrier for health staff,Most mentioned barrier,Section: Workload,High workload was the most commonly mentioned barrier,supports
-S03,Q6,First contact taken for a scam,30 of 136 reached,Section: Reasons for Nonengagement,assumed the introductory message was the start of a scam,supports
-S03,Q6,Most people had not got past the language question,181 of 424 (42.6%),Section: Challenge 2: Design Flaw in Language Selection Menu,only 181 (42.6%) had successfully selected a language,supports
-S04,Q6,Human follow-up raised daily check-ins,9.5% and 38.2%,PDF p.11,Verification rates were 9.5% on average for individuals in the platform group and 38.2% in the Keheala group,supports
-S05,Q6,Students knew of e-learning but few used it,Over 90% aware; about 35% used it,PDF p.8,only about 35% of them used it,supports
-S07,Q6,The author gives an estimate of failure,"35%, 50% and 15%",PDF p.4,35% are total failures,context
-S07,Q6,The author warns about the data,n/a,PDF p.4,very little data about rates of success and failure,context
-S08,Q6,The eleven projects come from unpublished work,"2, 9 and 0 of 11",PDF p.13,two of the eleven surveyed were total failures,context
-S09,Q6,"The ""80 pilots"" figure is repeated from elsewhere",Up to 80; none scaled,PDF p.2,up to 80 different mHealth applications were being piloted in Uganda,context
-S10,Q6,The sample size is given two ways,36 and 39,Section: Conclusion,Our survey of 36 citizens,context
-S12,Q6,Uganda halted new eHealth activities,2012,Section: A mixed methods approach to prioritizing components of Uganda�s eHealt,imposed a moratorium on new eHealth activities in 2012,supports
-S13,Q6,Citizen reports did not improve the service,"23,862 reports",PDF p.5,did not experience reductions in informal dumping,supports
-S13,Q6,Reply rates were low,About 10%,PDF p.16,averaging around a 10 percent response rate,supports
-S13,Q6,A new manager ended the platform,n/a,PDF p.36,the new Supervisor decided to discontinue the citizen reporting program,supports
-S14,Q6,A working national system was closed,"2015, after 4 years",Section: Results,it was discontinued in 2015 after 4 years of a national rollout,supports
-S14,Q6,"Cost was given as a reason, but never measured","About USD 50,000 a month",Section: Results,reasons for discontinuation although no real costing was done,supports
-S14,Q6,Reports did not lead to action,n/a,Section: Operations,the information reported did often not trigger a response,supports
-S15,Q6,Heavy use did not save the service,"3,899,788 consultations",Section: Results,"a total of 3,899,788 Babyl consultations were recorded",supports
-S15,Q6,Closure blamed on donor money,September 2023,Section: Discussion,dependency on external donor funding without establishment of sustainable government financing,supports
-S16,Q6,The service itself was often down,"38% (407 of 1,070 days)",Section: Results,The chatbot was inaccessible for 38%,supports
-S16,Q6,Unpaid bills stopped a linked service,February to July 2021,Section: Results,due to unpaid bills,supports
-S17,Q6;Q3,Showing people the effect of their reports kept earlier volunteers active,53% more likely to be active,PDF p.14,53 per cent more likely to be active,supports
-S18,Q6;Q2,Sign-ups lost in unfinished menus,Number not given,Section: MomConnect's limitations and implementation challenges,significant numbers of potential registrations are lost because the USSD session is never completed,supports
-S19,Q6,Some Ugandan pilots did move on,23 of 36 did not,Section: Background,23 of 36 mHealth initiatives in 2008 and 2009 that did not move beyond the pilot phase,context
-S20,Q6;Q5,Phones are lost and numbers change within a year,"69 lost, 51 changed (428 analysed)",Section: Fidelity of intervention,A total of 69 participants lost their phones and 51 changed phone numbers,supports
-S16,Q6,Most use was reading statistics,"70.8% of 347,117",Section: Results,"347,117",context
-S21,Q6;Q5,Far more people used a phone than owned one,85% used; about 44% owned (2009),Section: Individual patterns of mobile phone ownership and sharing,85% of the individuals surveyed indicated that they used a mobile phone,supports
-S22,Q6;Q5,Some people share a phone,74 of 751 (9.9%),Section: Demographics,634 (84.4%) did not share mobile phones with anyone,supports
-S11,Q6,A system that lasted,40 countries in Africa,Section: Integrating priorities,the platform has been used in 40 countries in Africa,opposes
-S18,Q6,A free national service that lasted,Over 1.7 million registered,Section: MomConnect programme successes,1.7 million,opposes
-S23,Q5,Menus with levels stop many low-literacy users,56 of 90,PDF p.8,56 subjects were initially unable,supports
-S23,Q5,Scroll bars are not obvious,48 of 90,PDF p.8,not initially understood by 48 out of a total of 90 subjects,supports
-S23,Q5,Picture screens still need a helper the first time,n/a,PDF p.25,not suitable for independent use,limit
-S24,Q5,Many women reach the service through another person's phone,44.9% (92 of 205),Section: Participant characteristics,92 (44·9 %) female participants who did not own a phone,supports
-S24,Q5,Most of them need permission,77.8%,Section: Challenges related to lack of phone ownership,most non-phone-owning women (77·8 %) could not use the phone without permission,supports
-S24,Q5,Some shared-phone users saw messages once or twice only,19.8%,Section: Challenges related to lack of phone ownership,only been exposed to the messages on one or two occasions,supports
-S24,Q5,Phones are charged away from home,21.2% (24 of 113),Section: Challenges related to phone charging and defective handsets,24 (21·2 %) charged their phones away from home,supports
-S24,Q5,Enrolled people may never get a message,"18.5% of women, 14.0% of men",Section: Discussion,were ineligible due to never having received an SMS,context
-S25,Q5,Few homes own a computer,8.8%,PDF p.1,around 8.8% of the 12 million Kenyan households own a computer or laptop,context
-S25,Q5,Some give up when account recovery is slow,No count given,PDF p.8,they will just leave it,supports
-S26,Q5,Loading time depends on where you are,47 vs 12 seconds,Section: Understanding Digital Inequality.,about 47 vs. 12 s,supports
-S26,Q5,Lighter pages load much faster on a cheap phone,61 to 23 seconds,Section: Quantitative Evaluation.,average time reduced from 61 to 23 s,supports
-S26,Q5,People say they avoid slow sites,70% of 200 pupils,Section: Qualitative Evaluation.,the majority (70%) agree (somewhat or strongly),supports
-S26,Q5,Half the loading time on cheap phones goes to running code,Nearly 50% vs 20%,Section: JavaScript Impact on Digital Inequality.,20% for high-end phones and nearly 50% for low-end phones,supports
-S27,Q5,Low-memory phones are common in developing regions,57% (2019),PDF p.2,57% are low-end,supports
-S27,Q5,Heavy pages crash the browser,Over 90% of memory in use,PDF p.4,consistently crash when more than 90%,supports
-S27,Q5,Removing adverts alone does not save memory,No benefit at the median,PDF p.4,eliminating ads/trackers at the median,opposes
-S28,Q5,Smartphones were rare in rural Kagera,7.1%,PDF p.5,7.1% reported having a smartphone,context
-S28,Q5,Most USSD users need help at times,53.8%,PDF p.5,remaining 53.8% reported needing help,supports
-S28,Q5,Smartphone owners did not want to download the app,n/a,PDF p.12,SPOs remained reluctant to download it,supports
-S28,Q5,Few of those given the service used it,"266 of 1,014",PDF p.9,266 unique HH users of the 1014 whitelisted households,supports
-S28,Q5,Those who had the app came back more often,2.65 vs 1.72 days,PDF p.11,2.65 different dates,opposes
-S28,Q5,More households used it with a trained agent,33% vs 12%,PDF p.11,10 unique users (33%) from the 31 pHHs,supports
-S29,Q5,Students name internet cost as a barrier,82.1%,Section: Results,cost of internet services (82.1%),supports
-S30,Q5,Many still use 3G or feature phones,60%,PDF p.8,reaching 60% in Sub-Saharan Africa,supports
-S30,Q5,An entry-level phone is out of reach for the poorest,87% of monthly income,PDF p.30,costs 87% of average monthly income,supports
-S31,Q5,Borrowers do less online than owners,No single figure used,PDF p.8,only borrow a mobile phone to use the internet,supports
-S32,Q5,Many Tanzanian government sites were slow,37.97% over 10 seconds,PDF p.6,more than 37% of the Tanzania e-government websites,supports
-S33,Q5,Phone limits made people drop out,7 people,Section: Recruitment and participation,lack of internet access (n = 7),supports
-S34,Q5,App would not install for some smartphone owners,66 of 680 (9.7%),Section: Participant Flow,66 (9.7%) did not complete app installation,supports
-S35,Q5,Most preferred the English menu,83%,PDF p.12,83% of the respondents indicated a preference for using the English M-Pesa,supports
-S35,Q5,Unfamiliar words were the reason,Majority; no figure,PDF p.12,the use of unfamiliar terms that are not easy to,supports
-S36,Q5,A free-to-use survey spread fast,"44,292 in 96 hours",Section: Results,"opened by 44,292 users within 96 hours",supports
-S36,Q5,Half finished even though it was free,50.3%,Section: Results,responded to all questions,opposes
-S36,Q5,Most chose English,83.0%,Section: Results,completed the survey in English,supports
-S37,Q5,Trust is the top reason to keep one agent,47 of 72 people,PDF p.6,The top reason for this preference was trust (n=47),supports
-S37,Q5,Using agents means sharing private details,n/a,PDF p.8,exacerbated the need to share more personal information,context
-S28,Q5,Half of smartphone owners used the USSD menu,50.0%,PDF p.12,50.0% of SPOs opted to use the USSD app,supports
-S28,Q5,The app was small,6.73 MB,PDF p.7,Our final app was 6.73 Mb,context
-S24,Q5,Poor batteries limit access,23.9%,Section: Challenges related to phone charging and defective handsets,quarter (23·9 %) mentioned low-quality batteries,supports
-S31,Q5,Many users want to use the internet more,No single figure used,PDF p.14,would like to use mobile internet more than they do,supports
-S37,Q5,Most prefer to use particular agents,58 of 72,PDF p.6,preferred to use specific agents regularly (n=58),supports
-S25,Q5,Staff use ID numbers or names as passwords,No count given,PDF p.13,ID numbers or names as passwords,context
-S26,Q5,"Blocking adverts, analytics and social code saved the most time",No figure in main text,Section: Quantitative Evaluation.,SlimWeb is the most impactful in terms of the time-based metrics,supports
-S36,Q5,One in six chose an African home language,17%,Section: Principal Findings,17% of the sample who chose to answer the survey in an African home language,opposes
-S23,Q5,Text screen: nobody who could not read finished,"0%, 72%, 100%",PDF p.3,not a single low-literacy subject could complete a transaction using the text interface,supports
-S22,Q5,A free site can still look costly,2 of 41,Section: Results,2/41 (4.9%) cited perceived data costs,opposes
-S38,Q2,Almost nobody finished a cold automated call,"436 of 23,288 (1.9%)",Section: Call outcome characteristics by mobile phone survey modality,"yielding 436 (1.9%), 1145 (11.8%) and 449 (44.9%) complete interviews",supports
-S38,Q2,A quarter of those who stopped did not understand the instructions,25.4% (196 of 773),Section: CATI method exploring reasons for IVR-RDD survey non-participation,"Did not understand the instructions | 7 (1.60%) | (0.64, 3.27) | 196 (25.4%)",supports
-S38,Q2,Being busy was the top reason,43.0% (332 of 773),Section: CATI method exploring reasons for IVR-RDD survey non-participation,332 (43.0%),supports
-S38,Q2,"Once started, people were less likely to finish after the human call",50.3% vs 65.2%,Section: Changes to survey rates by study arm,the cooperation rate significantly declined,opposes
-S39,Q3;Q2,Fewer finished the second time,40.5% then 23.3%,Section: Results,"first (40.5%, 407/1006) and second round (23.3%, 230/986)",supports
-S39,Q3,Airtime raised completion,Ratio 1.35 (1.11 to 1.63),Section: Results,"aPR 1.35, 95% CI 1.11-1.63",supports
-S39,Q3,The reward did not hold people for the second survey,n/a,Section: Principal Findings,holds only for the first round of survey invitations,opposes
-S39,Q5,Most chose English,62.4%,Section: Results,"the survey was most often requested in English (628/1006, 62.4%",supports
-S40,Q2,Help in person got everyone started,15 of 15; 10 of 16; 13 of 17,Section: Adoption: Downloads and First Engagement,All 15 participants in the assisted onboarding group downloaded and registered the application,supports
-S40,Q2,Start-up help made no clear difference later,P=.82,"Section: Engagement: Minutes, Log-Ins, and Survival",no significant difference in survival distributions between the onboarding groups,opposes
-S41,Q2,Registration was too long,44 of 49,Section: Innovation Relative Advantage,Most health workers (44/49) found that the initial registration process was lengthy,supports
-S41,Q2,Password rules and email were the obstacles,No count given,Section: Innovation Relative Advantage,it required a complex password,supports
-S41,Q5,Phone problems blocked installing,No count given,Section: Engaging Innovation Recipients,"The lack of space for more apps, low battery charge",supports
-S42,Q2,Training with help to enrol raised use,"47.5 points, from 21%",PDF p.17,the treatment group’s rate of bKash use was triple that level (47.5 percentage points higher),supports
-S42,Q2,The lesson was short and included enrolment,30 to 45 minutes,PDF p.8,30- to 45-minute training session on how to use bKash and guidance through the enrollment process,context
-S42,Q2,Women used it for sending money much less than men,11 times,PDF p.1,men increased digital remittances by 11 times as much as women,opposes
-S43,Q2,A small gift led to first use,9.3 points,PDF p.12,9.3 percentage points more likely to have made a transaction at all,supports
-S43,Q2,A reward for three uses did not,No clear effect,PDF p.12,We do not find that the conditional transfer led to higher probabilities,supports
-S43,Q2,First use did not mean more use,n/a,PDF p.12,nor do we find changes in the number or value of transactions,opposes
-S44,Q2,Use fell sharply once help ended,"97.1%, 45.8%, 7.9%",Section: Results,"596 (97.1%) completed the first module; however, engagement declined rapidly",supports
-S34,Q2,Extra smartphone lessons alone had no clear effect,n/a,Section: Factor Interaction Effects on Primary and Secondary Outcomes,the digital support factor showing no significant main effect,opposes
-S23,Q2,People feared damaging the phone,No count given,PDF p.25,"autonomous, it will be necessary to decrease their anxiety about pressing keys",supports
-S28,Q2,More menu screens put people off,46.4% of testers,PDF p.6,"deters their use, 46.4%",supports
-S45,Q3,A notification gives a small lift,3.9%; ratio 1.039 (1.01 to 1.08),Section: Results,3.9% more likely to engage with the app in the next 24 hours,supports
-S45,Q3,Most users had notifications off,"2,045 of 3,300 (61.96%)",Section: Participant Characteristics,61.96% (2045/3300) of the users did not have push notifications enabled,limit
-S46,Q3,Messages changed what farmers bought,Odds ratio 1.22 (1.16 to 1.29),PDF p.3,"1.22 (95% CI: 1.16, 1.29)",supports
-S46,Q3,The change is small in plain numbers,About 2 percentage points,PDF p.6,"2 percentage points (95% CI 0.01 to 0.03, N=6)",limit
-S46,Q3,Effects shrank once messages stopped,n/a,PDF p.32,suggestive evidence of effect decay after the end of these interventions,supports
-S46,Q3,A second season of messages did not wear people out,Odds ratio 1.29 (1.15 to 1.45),PDF p.32,little empirical support for the idea that re-treating farmers with text messages will lead to fatigue,opposes
-S46,Q3,More than two repeats added nothing clear,n/a,PDF p.36,driven by receiving at least two SMS messages,supports
-S46,Q3,Wording made little difference,n/a,PDF p.35,All framings appear to be equally effective,supports
-S46,Q3,Few asked for a call when offered one,15%,PDF p.36,Only 15% of farmers assigned to the SMS+Call Offer group requested a call,context
-S47,Q3,Two years of messages did not change attendance,Ratios 1.00 and 1.01,Section: Effect of Mobile WACh-X on primary outcomes.,no significant difference between arms in on-time attendance up to 24 months postpartum,opposes
-S47,Q3,People were already doing well,88.5% of visits on time,Section: Effect of Mobile WACh-X on primary outcomes.,88.5% of visits were attended within 2 weeks of scheduled dates,context
-S47,Q3,People liked it even though it changed little,91.3% and 94.2%,Section: Effect of Mobile WACh-X on secondary outcomes.,91.3% of 1-way participants and 94.2% of 2-way participants strongly agreed that they would recommend,context
-S48,Q3,More women made the advised visits after birth,7.4 points (3.5 to 11.3),Section: Intervention impact on knowledge and preparedness across the pregnancy,"7.4 ppt (95% CI [3.5, 11.3]; p < 0.001) increase",supports
-S48,Q3,About three quarters of those enrolled take an active part,3 in 4,Section: Discussion,only 3/4 of enrollees actively engage with PROMPTS,context
-S49,Q3;Q4,Reminders nearly doubled vaccination,65.4% vs 35.5%,Section: Intervention Effects,"65.4%, 51/78 vs 35.5%, 27/76",supports
-S49,Q3,Many parents did not know a dose was due,41.6% knew,Section: Characteristics of the Study Population,41.6% (64/154) knew their adolescent was due,context
-S49,Q3,"Given the choice, many chose a voice call",38% (30 of 78),Section: Results,remaining 38% (n=30) requesting automated phone reminders,supports
-S50,Q3,Few used it often,20% more than three times,Section: Acceptability and perceived value of chatbot,20% of participants reporting more than three distinct interactions,supports
-S50,Q3,People valued getting answers when they wanted them,n/a,Section: Discussion,reliable information quickly and when they wanted it,context
-S51,Q3,"Habits take about two months, with a very wide range",59 to 66 days; 4 to 335,Section: 4. Discussion,59 to 66 days (median),context
-S51,Q3,The 21-day idea is not supported,n/a,Section: 4. Discussion,clearly refute the popular notion that habits can be formed in approximately 21 days,opposes
-S52,Q3,Reminders did not raise savings,n/a,PDF p.2,the SMS treatment very clearly does not increase savings,opposes
-S20,Q3,"Weekly messages helped, compared with none",53% vs 40%,Section: Results,compared with 40% of participants in the control group (P=0.03),supports
-S17,Q3,Answering people kept earlier volunteers reporting,9.2 points on 17.5%,PDF p.14,9.2 per cent more likely in absolute terms compared to a baseline activity rate of 17.5 per cent,supports
-S17,Q3,It raised the number of reports from earlier volunteers,79%,PDF p.14,79 per cent increase in reporting,supports
-S20,Q3,Daily messages did not help,41% vs 40%,Section: Intention-to-treat analysis (daily and weekly reminders),"(41 vs. 40%, P = 0.92)",opposes
-S20,Q3,"Without messages, good habits faded over the year",60% to 46%,Section: Adherence in the control group,declined to 46% in weeks,context
-S24,Q3,Some people want fewer messages,"30.1% of men, 13.7% of women",Section: Trust and comprehension of SMS,30·1 % of men and 13·7 % of women,supports
-S34,Q3,People finished more when every part was open from the start,3.99 vs 2.91 modules (raw averages),Section: Results,unstructured design use resulted in significantly more modules completed,supports
-S22,Q3,Reminders on day 1 and day 7 did not visibly help,n/a,Section: Discussion,we did not find this in our study in which registered participants received reminder messages on day 1 and day 7,opposes
-S22,Q3;Q4,Most who stopped had done what they came for,39 of 41,Section: Ithaka user experience,39/41 (95.1%) respondents stated that they used the app to completion,supports
-S48,Q3,Mothers got many messages and the service still helped,10 to 40 a month,Section: Intervention,participants are sent roughly 10 to 40 messages per month during pregnancy,context
-S54,Q4,Around half of those who sign up never show up,Around half,PDF p.12,enrolled students will not show up,supports
-S53,Q4,The same exercise lowered completion in other courses,1.62 and 1.71 points,Section: Value-Relevance Intervention Closes the Global Achievement Gap in Cour,the intervention lowered the average completion rate among students in less-developed countries,opposes
-S53,Q4,Long-term plans did not help people finish,n/a,Section: Results,the long-term planning prompts did not improve course completion,opposes
-S53,Q4,The early lift faded,n/a,Section: Planning Supports Short-Term Persistence.,these treatment effects were short-lived,supports
-S53,Q4,Linking to values helped in some courses,2.79 and 2.74 points,Section: Value-Relevance Intervention Closes the Global Achievement Gap in Cour,2.79 pp in the first year,supports
-S54,Q4,Few finish open online courses,Middle rate 12.6%; range 0.7 to 52.1%,PDF p.1,"vary from 0.7% to 52.1%, with a median value of 12.6%",supports
-S54,Q4,Longer courses had lower rates,n/a,PDF p.1,longer courses having lower completion,supports
-S55,Q4,Most losses came at the start and the final project,"92, 62, 42, 35",Section: MOOC participation,"92 enrolled, 62 completed the first quiz",supports
-S55,Q4,Just over a third finished,35 of 92 (38%),Section: Results,"Of the 92 trainees enrolled, 35 (38%) completed",supports
-S56,Q4,"A short, simple course kept most people",220 of 372 (59%),Section: Course usage,220 (59%) completed all 10 modules and earned a certificate,supports
-S56,Q4,Most losses came early,"95% did part 1, 73% part 2, 62% to 67% later",Section: Course usage,Most attrition occurred early in the course,supports
-S56,Q4,The whole course took under two and a half hours,138.6 minutes,Section: Course usage,complete all 10 modules was 138.6 min,context
-S56,Q3;Q4,Testers asked for every part to be open from the start,n/a,Section: Training development process,removed this constraint to allow learners to access any module at any time,supports
-S57,Q4,A written plan led to more job applications,15%,PDF p.6,increases the number of job applications submitted by about 15%,supports
-S57,Q4,Job offers rose too,30%,PDF p.6,translate into an increase in job oﬀers (30%),supports
-S57,Q3;Q4,Reminders added nothing,n/a,PDF p.23,reminders do not have a signiﬁcant impact on search behavior,opposes
-S57,Q4,A named helper added nothing,n/a,PDF p.7,this sub-treatment does not increase follow-through,opposes
-S58,Q4,A steady progress bar did not help,p = .365,PDF p.2,constant progress indicator does not significantly help reduce drop-offs,opposes
-S58,Q4,A bar that starts slowly made more people leave,1.56 times the odds,PDF p.15,were 1.56 times larger than the odds for those in the control group,supports
-S59,Q4;Q5,Slow internet and lack of time were the main difficulties,"55%, 41%, 53%",Section: Motivators and barriers to access,"slow or limited Internet access (55 and 41%, respectively) and lack of time (53%)",supports
-S60,Q4,Under half of lessons opened were completed,"47% of 56,831",PDF p.2,"of the 56,831 lessons accessed on the platform, 47 per cent were completed",supports
-S03,Q1,Not knowing or trusting the sender was the biggest reason for not using it,30 of 136 reached,Section: Digital Health Campaigns Must Establish a Credible Presence in a Compe,the single largest reason for nonengagement in this study was not recognizing or trusting the sender,supports
-S61,Q1,People misjudge about a third of real messages,"74% of scams, 66% of real messages correct",PDF p.4,individuals classified 74% of scams and 66% of non-scams correctly,supports
-S61,Q1,Almost everyone has met a scammer,96%,PDF p.4,96% report that they have been contacted by a scammer in the past,supports
-S61,Q1,Real messages that look like scams are taken for scams,n/a,PDF p.2,a scam marker in a genuine message increases the likelihood of this message being classified as a scam,supports
-S61,Q1,"Tips made people more careful, not better judges",n/a,PDF p.2,makes individuals more careful on average but does not increase their SIA,limit
-S62,Q1,People grant permissions they dislike,Half of 20,PDF p.10,"Half of the participants were uncomfortable, but would still grant the permissions",supports
-S63,Q1,"People save on their own SIM card, not a borrowed one","10 in Kenya, 6 in Tanzania",PDF p.12,preferred using their personal SIM card for savings and credit services,supports
-S63,Q1,Agents sold SIM cards registered with other people’s details,n/a,PDF p.2,"sell pre-registered SIM cards using previous clients’ ID details, without their consent",opposes
-S64,Q1,Naming the company alone raised clicks for more information,5 percentage points,PDF p.8,The Safaricom condition is much more likely (5 percentage points) to seek out more information,supports
-S64,Q1,A partnership did not raise trust in government,n/a,PDF p.1,learning about the partnership does not increase respondents' trust in government,opposes
-S64,Q1,Trust in the company was already higher,3.52 against 3.15 out of 4,PDF p.6,"MSafaricom = 3.52, Mcounty = 3.15",context
-S64,Q1,The people are not typical of Kenya,"over 90% under 35, 70% men",PDF p.5,skews young (over 90% are under 35) and male (70%),limit
-S65,Q1,The most common check is the sender number,32 of 73,PDF p.3,Checking M-PESA Number (n=32),supports
-S65,Q1,Fake M-PESA messages were the most common scam,32,PDF p.2,M-PESA Impersonation (n=32),context
-S66,Q1,People judge a message by where it came from,n/a,PDF p.6,not the official M-PESA number,supports
-S66,Q1,Almost nobody could find the terms,2 of 17,PDF p.8,Only two participants knew how to search for the terms and conditions documents,supports
-S66,Q1,Harassment made one person give up phone loans,n/a,PDF p.7,I would rather borrow from my “chama”,supports
-S67,Q1;Q2,An unexpected text brings very few people,1.3% against 3.2% of delivered messages,PDF p.1,1.3% vs 3.2% of delivered messages,supports
-S67,Q1;Q2,Few finished,3 against 7 people,PDF p.1,three users in the control group and seven users in the intervention group successfully completed,supports
-S67,Q1,Far more came through people who passed it on,"1,962 checks, 7 by invited people",PDF p.1,only 7 of these users were originally invited,supports
-S67,Q1;Q2,Half the texts never arrived,49.3% and 50.6% delivered,PDF p.3,616 (49.3%) of the 1250 control group and 633 (50.6%),context
-S67,Q1;Q2,Many who started stopped at the opening questions,46%,PDF p.6,46% of users who began a screening stopped at one of the preliminary questions,supports
-S68,Q1,"Stressing ""free"" to a contact cut enrolment","40.4% for men, 21.7% for women",PDF p.10,stronger effect on men (40.4% decrease) than on women (21.7% decrease),supports
-S68,Q1,"Some took ""free"" as a sign of fraud",n/a,PDF p.11,potential signal of low quality or even fraud,supports
-S68,Q1,Texts to the young person alone changed nothing,n/a,PDF p.9,neither SMS intervention has a statistically significant impact on enrollment,context
-S24,Q1,People who knew the sender trusted the messages,"97.6% of women, 98.9% of men",Section: Trust and comprehension of SMS,Feels as though they can trust the SMS to be accurate,opposes
-S24,Q1,An official sender number helped,n/a,Section: Trust and comprehension of SMS,"it was easy to recognise that the SMS were sent from a corporate number, not a personal one",supports
-S28,Q1,Showing owner names raised trust,n/a,PDF p.2,the inclusion of business owner names greatly increases trust in the directory,supports
-S28,Q1,Helpers were met with suspicion,n/a,PDF p.11,people think that we are thieves,supports
-S37,Q1,People prefer one agent they know,58 of 72; trust was the top reason for 47,PDF p.6,preferred to use specific agents regularly (n=58),supports
-S37,Q1,Close to half worried about data they gave to agents,29 of 72,PDF p.11,Close to half (n=29) were concerned about disclosed data,opposes
-S37,Q1,Many share data in spite of worry,45 of 72; half of them worried,PDF p.11,half of these had previously indicated being concerned about disclosed data,supports
-S25,Q1,Customers take security advice because they trust the manager,n/a,PDF p.10,they trust the cybercafe managers and view them as experts,supports
-S50,Q1,Nobody interviewed worried about the chatbot’s privacy,n/a,Section: Acceptability and perceived value of chatbot,None of the participants were concerned with the privacy or the security of the chatbot,opposes
-S38,Q1,Few blamed spam,21 of 773 (2.72%),Section: CATI method exploring reasons for IVR-RDD survey non-participation,Though it was spam,opposes
-S32,Q1,Half of the Tanzanian government sites tested had serious security holes,"40 of 79 (50.6%), tested in 2016",PDF p.1,40 out of 79 (50.6%) assessed websites have one or more high-severity vulnerability,context
-S59,Q4,People in 13 countries answered,"464 people, 20% of those asked",Section: Results,464 (20%) HCWs completed surveys from 13 countries,context
-S55,Q4,More people did the fourth quiz than finished,57 against 35,Section: MOOC participation,"57 completed the fourth, 42 took the final exam",supports
-S28,Q2;Q5,The two groups were unequal in size,371 and 31 households,PDF p.11,44 unique users (12%) from the 371 bHHs,context
-S31,Q5,The survey covered 15 countries,15 countries,PDF p.11,the 15 countries surveyed in 2024,context
-S06,Q6,Farmers named the cost of data,n/a,Section: SACJ vol.36 n.2 Grahamstown Dec. 2024,the cost of data is very high for a farmer,supports
+source_id,question,claim,figure,page_or_section,short_quote,supports_or_opposes,checked_by_person
+S01,Q6,Advice that is not good enough is a common reason farmers leave,No count given,PDF p.8,perceived inadequacy of the information provided,supports,No
+S01,Q6,Support ends with donor money,No count given,PDF p.10,disappear once donor funding ends,supports,No
+S01,Q6,Nobody was followed over time,n/a,PDF p.13,we did not track individuals,limit,No
+S02,Q6,Workload is the main barrier for health staff,Most mentioned barrier,Section: Workload,High workload was the most commonly mentioned barrier,supports,No
+S03,Q6,First contact taken for a scam,30 of 136 reached,Section: Reasons for Nonengagement,assumed the introductory message was the start of a scam,supports,No
+S03,Q6,Most people had not got past the language question,181 of 424 (42.6%),Section: Challenge 2: Design Flaw in Language Selection Menu,only 181 (42.6%) had successfully selected a language,supports,No
+S04,Q6,Human follow-up raised daily check-ins,9.5% and 38.2%,PDF p.11,Verification rates were 9.5% on average for individuals in the platform group and 38.2% in the Keheala group,supports,No
+S05,Q6,Students knew of e-learning but few used it,Over 90% aware; about 35% used it,PDF p.8,only about 35% of them used it,supports,No
+S07,Q6,The author gives an estimate of failure,"35%, 50% and 15%",PDF p.4,35% are total failures,context,No
+S07,Q6,The author warns about the data,n/a,PDF p.4,very little data about rates of success and failure,context,No
+S08,Q6,The eleven projects come from unpublished work,"2, 9 and 0 of 11",PDF p.13,two of the eleven surveyed were total failures,context,No
+S09,Q6,"The ""80 pilots"" figure is repeated from elsewhere",Up to 80; none scaled,PDF p.2,up to 80 different mHealth applications were being piloted in Uganda,context,No
+S10,Q6,The sample size is given two ways,36 and 39,Section: Conclusion,Our survey of 36 citizens,context,No
+S12,Q6,Uganda halted new eHealth activities,2012,Section: A mixed methods approach to prioritizing components of Uganda�s eHealt,imposed a moratorium on new eHealth activities in 2012,supports,No
+S13,Q6,Citizen reports did not improve the service,"23,862 reports",PDF p.5,did not experience reductions in informal dumping,supports,No
+S13,Q6,Reply rates were low,About 10%,PDF p.16,averaging around a 10 percent response rate,supports,No
+S13,Q6,A new manager ended the platform,n/a,PDF p.36,the new Supervisor decided to discontinue the citizen reporting program,supports,No
+S14,Q6,A national system was closed,"2015, after 4 years",Section: Results,it was discontinued in 2015 after 4 years of a national rollout,supports,No
+S14,Q6,"Cost was given as a reason, but never measured","About USD 50,000 a month",Section: Results,reasons for discontinuation although no real costing was done,supports,No
+S14,Q6,Reports did not lead to action,n/a,Section: Operations,the information reported did often not trigger a response,supports,No
+S15,Q6,Heavy use did not save the service,"3,899,788 consultations",Section: Results,"a total of 3,899,788 Babyl consultations were recorded",supports,No
+S15,Q6,Closure blamed on donor money,September 2023,Section: Discussion,dependency on external donor funding without establishment of sustainable government financing,supports,No
+S16,Q6,The service itself was often down,"38% (407 of 1,070 days)",Section: Results,The chatbot was inaccessible for 38%,supports,No
+S16,Q6,Unpaid bills stopped a linked service,February to July 2021,Section: Results,due to unpaid bills,supports,No
+S17,Q6;Q3,Showing people the effect of their reports kept earlier volunteers active,53% more likely to be active,PDF p.14,53 per cent more likely to be active,supports,No
+S18,Q6;Q2,Sign-ups lost in unfinished menus,Number not given,Section: MomConnect's limitations and implementation challenges,significant numbers of potential registrations are lost because the USSD session is never completed,supports,No
+S19,Q6,Some Ugandan pilots did move on,23 of 36 did not,Section: Background,23 of 36 mHealth initiatives in 2008 and 2009 that did not move beyond the pilot phase,context,No
+S20,Q6;Q5,"Phones given by the study were lost, and numbers changed, within a year","69 lost, 51 changed (428 analysed)",Section: Fidelity of intervention,A total of 69 participants lost their phones and 51 changed phone numbers,supports,No
+S16,Q6,Most use was reading statistics,"70.8% of 347,117",Section: Results,"347,117",context,No
+S21,Q6;Q5,Far more people used a phone than owned one,85% used; about 44% owned (2009),Section: Individual patterns of mobile phone ownership and sharing,85% of the individuals surveyed indicated that they used a mobile phone,supports,No
+S22,Q6;Q5,Some people share a phone,74 of 751 (9.9%),Section: Demographics,634 (84.4%) did not share mobile phones with anyone,supports,No
+S11,Q6,A system that lasted,40 countries in Africa,Section: Integrating priorities,the platform has been used in 40 countries in Africa,opposes,No
+S18,Q6,A free national service that lasted,Over 1.7 million registered,Section: MomConnect programme successes,1.7 million,opposes,No
+S23,Q5,Menus with levels stop many low-literacy users,56 of 90,PDF p.8,56 subjects were initially unable,supports,No
+S23,Q5,Scroll bars are not obvious,48 of 90,PDF p.8,not initially understood by 48 out of a total of 90 subjects,supports,No
+S23,Q5,Picture screens still need a helper the first time,n/a,PDF p.25,not suitable for independent use,limit,No
+S24,Q5,Women in the sample who relied on another person's phone,44.9% (92 of 205); set by how the sample was picked,Section: Participant characteristics,92 (44·9 %) female participants who did not own a phone,supports,No
+S24,Q5,Most of them need permission,77.8%,Section: Challenges related to lack of phone ownership,most non-phone-owning women (77·8 %) could not use the phone without permission,supports,No
+S24,Q5,Some shared-phone users saw messages once or twice only,19.8%,Section: Challenges related to lack of phone ownership,only been exposed to the messages on one or two occasions,supports,No
+S24,Q5,Phones are charged away from home,21.2% (24 of 113),Section: Challenges related to phone charging and defective handsets,24 (21·2 %) charged their phones away from home,supports,No
+S24,Q5,Enrolled people may never get a message,"18.5% of women, 14.0% of men",Section: Discussion,were ineligible due to never having received an SMS,context,No
+S25,Q5,Few homes own a computer,8.8%,PDF p.1,around 8.8% of the 12 million Kenyan households own a computer or laptop,context,No
+S25,Q5,Some give up when account recovery is slow,No count given,PDF p.8,they will just leave it,supports,No
+S26,Q5,Loading time depends on where you are,47 vs 12 seconds,Section: Understanding Digital Inequality.,about 47 vs. 12 s,supports,No
+S26,Q5,Lighter pages load much faster on a cheap phone,61 to 23 seconds,Section: Quantitative Evaluation.,average time reduced from 61 to 23 s,supports,No
+S26,Q5,People say they avoid slow sites,70% of 200 pupils,Section: Qualitative Evaluation.,the majority (70%) agree (somewhat or strongly),supports,No
+S26,Q5,Half the loading time on cheap phones goes to running code,Nearly 50% vs 20%,Section: JavaScript Impact on Digital Inequality.,20% for high-end phones and nearly 50% for low-end phones,supports,No
+S27,Q5,Low-memory phones are common in developing regions,57% (2019),PDF p.2,57% are low-end,supports,No
+S27,Q5,Heavy pages crash the browser,Over 90% of memory in use,PDF p.4,consistently crash when more than 90%,supports,No
+S27,Q5,Removing adverts alone does not save memory,No benefit at the median,PDF p.4,eliminating ads/trackers at the median,opposes,No
+S28,Q5,Smartphones were rare in rural Kagera,7.1%,PDF p.5,7.1% reported having a smartphone,context,No
+S28,Q5,Most USSD users need help at times,53.8%,PDF p.5,remaining 53.8% reported needing help,supports,No
+S28,Q5,Smartphone owners did not want to download the app,n/a,PDF p.12,SPOs remained reluctant to download it,supports,No
+S28,Q5,Few of those given the service used it,"266 of 1,014",PDF p.9,266 unique HH users of the 1014 whitelisted households,supports,No
+S28,Q5,Those who had the app came back more often,2.65 vs 1.72 days,PDF p.11,2.65 different dates,opposes,No
+S28,Q5,More households used it with a trained agent,33% vs 12%,PDF p.11,10 unique users (33%) from the 31 pHHs,supports,No
+S29,Q5,Students name internet cost as a barrier,"82.1% (165 people, not all 240)",Section: Results,cost of internet services (82.1%),supports,No
+S30,Q5,Many still use 3G or feature phones,60%,PDF p.8,reaching 60% in Sub-Saharan Africa,supports,No
+S30,Q5,An entry-level phone is out of reach for the poorest,87% of monthly income,PDF p.30,costs 87% of average monthly income,supports,No
+S31,Q5,Borrowers do less online than owners,No single figure used,PDF p.8,only borrow a mobile phone to use the internet,supports,No
+S32,Q5,Many Tanzanian government sites were slow,37.97% over 10 seconds,PDF p.6,more than 37% of the Tanzania e-government websites,supports,No
+S33,Q5,Phone limits made people drop out,7 people,Section: Recruitment and participation,lack of internet access (n = 7),supports,No
+S34,Q5,App would not install for some smartphone owners,66 of 680 (9.7%),Section: Participant Flow,66 (9.7%) did not complete app installation,supports,No
+S35,Q5,Most preferred the English menu,83%,PDF p.12,83% of the respondents indicated a preference for using the English M-Pesa,supports,No
+S35,Q5,Unfamiliar words were the reason,Majority; no figure,PDF p.12,the use of unfamiliar terms that are not easy to,supports,No
+S36,Q5,A free-to-use survey spread fast,"44,292 in 96 hours",Section: Results,"opened by 44,292 users within 96 hours",supports,No
+S36,Q5,Half finished even though it was free,50.3%,Section: Results,responded to all questions,opposes,No
+S36,Q5,Most chose English,83.0%,Section: Results,completed the survey in English,supports,No
+S37,Q5,Trust is the top reason to keep one agent,47 of 72 people,PDF p.6,The top reason for this preference was trust (n=47),supports,No
+S37,Q5,Using agents means sharing private details,n/a,PDF p.8,exacerbated the need to share more personal information,context,No
+S28,Q5,Half of smartphone owners used the USSD menu,50.0%; number of people not given,PDF p.12,50.0% of SPOs opted to use the USSD app,supports,"Yes, 26 December 2026"
+S28,Q5,The app was small,6.73 MB,PDF p.7,Our final app was 6.73 Mb,context,No
+S24,Q5,Poor batteries limit access,23.9%,Section: Challenges related to phone charging and defective handsets,quarter (23·9 %) mentioned low-quality batteries,supports,No
+S31,Q5,Many users want to use the internet more,No single figure used,PDF p.14,would like to use mobile internet more than they do,supports,No
+S37,Q5,Most prefer to use particular agents,58 of 72,PDF p.6,preferred to use specific agents regularly (n=58),supports,No
+S25,Q5,Staff use ID numbers or names as passwords,No count given,PDF p.13,ID numbers or names as passwords,context,No
+S26,Q5,"Blocking adverts, analytics and social code saved the most time",No figure in main text,Section: Quantitative Evaluation.,SlimWeb is the most impactful in terms of the time-based metrics,supports,No
+S36,Q5,One in six chose an African home language,17%,Section: Principal Findings,17% of the sample who chose to answer the survey in an African home language,opposes,No
+S23,Q5,Text screen: nobody who could not read finished,"0%, 72%, 100%",PDF p.3,not a single low-literacy subject could complete a transaction using the text interface,supports,No
+S22,Q5,A free site can still look costly,2 of 41,Section: Results,2/41 (4.9%) cited perceived data costs,opposes,No
+S38,Q2,Almost nobody finished a cold automated call,"436 of 23,288 (1.9%)",Section: Call outcome characteristics by mobile phone survey modality,"yielding 436 (1.9%), 1145 (11.8%) and 449 (44.9%) complete interviews",supports,No
+S38,Q2,A quarter of those who stopped did not understand the instructions,25.4% (196 of 773),Section: CATI method exploring reasons for IVR-RDD survey non-participation,"Did not understand the instructions | 7 (1.60%) | (0.64, 3.27) | 196 (25.4%)",supports,No
+S38,Q2,Being busy was the top reason,43.0% (332 of 773),Section: CATI method exploring reasons for IVR-RDD survey non-participation,332 (43.0%),supports,No
+S38,Q2,"Once started, people were less likely to finish after the human call",50.3% vs 65.2%,Section: Changes to survey rates by study arm,the cooperation rate significantly declined,opposes,No
+S39,Q3;Q2,Fewer finished the second time,40.5% then 23.3%,Section: Results,"first (40.5%, 407/1006) and second round (23.3%, 230/986)",supports,No
+S39,Q3,Airtime raised completion,Ratio 1.35 (1.11 to 1.63),Section: Results,"aPR 1.35, 95% CI 1.11-1.63",supports,No
+S39,Q3,The reward did not hold people for the second survey,n/a,Section: Principal Findings,holds only for the first round of survey invitations,opposes,No
+S39,Q5,Most chose English,62.4%,Section: Results,"the survey was most often requested in English (628/1006, 62.4%",supports,No
+S40,Q2,Help in person got everyone started,15 of 15; 10 of 16; 13 of 17,Section: Adoption: Downloads and First Engagement,All 15 participants in the assisted onboarding group downloaded and registered the application,supports,No
+S40,Q2,Start-up help made no clear difference later,P=.82,"Section: Engagement: Minutes, Log-Ins, and Survival",no significant difference in survival distributions between the onboarding groups,opposes,No
+S41,Q2,Registration was too long,44 of 49,Section: Innovation Relative Advantage,Most health workers (44/49) found that the initial registration process was lengthy,supports,No
+S41,Q2,Password rules and email were the obstacles,No count given,Section: Innovation Relative Advantage,it required a complex password,supports,No
+S41,Q5,Phone problems blocked installing,No count given,Section: Engaging Innovation Recipients,"The lack of space for more apps, low battery charge",supports,No
+S42,Q2,Training with help to enrol raised use,"47.5 points, from 21%",PDF p.17,the treatment group’s rate of bKash use was triple that level (47.5 percentage points higher),supports,No
+S42,Q2,The lesson was short and included enrolment,30 to 45 minutes,PDF p.8,30- to 45-minute training session on how to use bKash and guidance through the enrollment process,context,No
+S42,Q2,Women used it for sending money much less than men,11 times,PDF p.1,men increased digital remittances by 11 times as much as women,opposes,No
+S43,Q2,A small gift led to first use,9.3 points,PDF p.12,9.3 percentage points more likely to have made a transaction at all,supports,No
+S43,Q2,A reward for three uses did not,No clear effect,PDF p.12,We do not find that the conditional transfer led to higher probabilities,supports,No
+S43,Q2,First use did not mean more use,n/a,PDF p.12,nor do we find changes in the number or value of transactions,opposes,No
+S44,Q2,Use fell sharply once help ended,"97.1%, 45.8%, 7.9%",Section: Results,"596 (97.1%) completed the first module; however, engagement declined rapidly",supports,No
+S34,Q2,Extra smartphone lessons alone had no clear effect,n/a,Section: Factor Interaction Effects on Primary and Secondary Outcomes,the digital support factor showing no significant main effect,opposes,No
+S23,Q2,People feared damaging the phone,No count given,PDF p.25,"autonomous, it will be necessary to decrease their anxiety about pressing keys",supports,No
+S28,Q2,More menu screens put people off,46.4% of testers; number answering not given,PDF p.6,"deters their use, 46.4%",supports,No
+S45,Q3,A notification gives a small lift,3.9%; ratio 1.039 (1.01 to 1.08),Section: Results,3.9% more likely to engage with the app in the next 24 hours,supports,No
+S45,Q3,Most users had notifications off,"2,045 of 3,300 (61.96%)",Section: Participant Characteristics,61.96% (2045/3300) of the users did not have push notifications enabled,limit,No
+S46,Q3,Messages changed what farmers bought,Odds ratio 1.22 (1.16 to 1.29),PDF p.3,"1.22 (95% CI: 1.16, 1.29)",supports,"Yes, 26 December 2026"
+S46,Q3,The change is small in plain numbers,About 2 percentage points,PDF p.6,"2 percentage points (95% CI 0.01 to 0.03, N=6)",limit,No
+S46,Q3,Effects shrank once messages stopped,n/a,PDF p.32,suggestive evidence of effect decay after the end of these interventions,supports,No
+S46,Q3,A second season of messages did not wear people out,Odds ratio 1.29 (1.15 to 1.45),PDF p.32,little empirical support for the idea that re-treating farmers with text messages will lead to fatigue,opposes,No
+S46,Q3,More than two repeats added nothing clear,n/a,PDF p.36,driven by receiving at least two SMS messages,supports,No
+S46,Q3,Wording made little difference,n/a,PDF p.35,All framings appear to be equally effective,supports,No
+S46,Q3,Few asked for a call when offered one,15%,PDF p.36,Only 15% of farmers assigned to the SMS+Call Offer group requested a call,context,No
+S47,Q3,Two years of messages did not change attendance,Ratios 1.00 and 1.01,Section: Effect of Mobile WACh-X on primary outcomes.,no significant difference between arms in on-time attendance up to 24 months postpartum,opposes,No
+S47,Q3,People were already doing well,88.5% of visits on time,Section: Effect of Mobile WACh-X on primary outcomes.,88.5% of visits were attended within 2 weeks of scheduled dates,context,No
+S47,Q3,People liked it even though it changed little,91.3% and 94.2%,Section: Effect of Mobile WACh-X on secondary outcomes.,91.3% of 1-way participants and 94.2% of 2-way participants strongly agreed that they would recommend,context,No
+S48,Q3,More women made the advised visits after birth,7.4 points (3.5 to 11.3),Section: Intervention impact on knowledge and preparedness across the pregnancy,"7.4 ppt (95% CI [3.5, 11.3]; p < 0.001) increase",supports,No
+S48,Q3,About three quarters of those enrolled take an active part,3 in 4,Section: Discussion,only 3/4 of enrollees actively engage with PROMPTS,context,No
+S49,Q3;Q4,Reminders nearly doubled vaccination,65.4% vs 35.5%,Section: Intervention Effects,"65.4%, 51/78 vs 35.5%, 27/76",supports,No
+S49,Q3,Many parents did not know a dose was due,41.6% knew,Section: Characteristics of the Study Population,41.6% (64/154) knew their adolescent was due,context,No
+S49,Q3,"Given the choice, many chose a voice call",38% (30 of 78),Section: Results,remaining 38% (n=30) requesting automated phone reminders,supports,No
+S50,Q3,Few used it often,20% more than three times,Section: Acceptability and perceived value of chatbot,20% of participants reporting more than three distinct interactions,supports,No
+S50,Q3,People valued getting answers when they wanted them,n/a,Section: Discussion,reliable information quickly and when they wanted it,context,No
+S51,Q3,"Habits take about two months, with a very wide range",59 to 66 days; 4 to 335,Section: 4. Discussion,59 to 66 days (median),context,No
+S51,Q3,The 21-day idea is not supported,n/a,Section: 4. Discussion,clearly refute the popular notion that habits can be formed in approximately 21 days,opposes,No
+S52,Q3,Reminders did not raise savings,n/a,PDF p.2,the SMS treatment very clearly does not increase savings,opposes,No
+S20,Q3,"Weekly messages helped, compared with none",53% vs 40%,Section: Results,compared with 40% of participants in the control group (P=0.03),supports,"Yes, 26 December 2026"
+S17,Q3,Answering people kept earlier volunteers reporting,9.2 points on 17.5%,PDF p.14,9.2 per cent more likely in absolute terms compared to a baseline activity rate of 17.5 per cent,supports,No
+S17,Q3,It raised the number of reports from earlier volunteers,79%,PDF p.14,79 per cent increase in reporting,supports,No
+S20,Q3,Daily messages did not help,41% vs 40%,Section: Intention-to-treat analysis (daily and weekly reminders),"(41 vs. 40%, P = 0.92)",opposes,No
+S20,Q3,"Without messages, good habits faded over the year",60% to 46%,Section: Adherence in the control group,declined to 46% in weeks,context,No
+S24,Q3,Some people want fewer messages,"30.1% of men, 13.7% of women",Section: Trust and comprehension of SMS,30·1 % of men and 13·7 % of women,supports,No
+S34,Q3,People finished more when every part was open from the start,3.99 vs 2.91 modules (raw averages),Section: Results,unstructured design use resulted in significantly more modules completed,supports,No
+S22,Q3,Reminders on day 1 and day 7 did not visibly help,n/a,Section: Discussion,we did not find this in our study in which registered participants received reminder messages on day 1 and day 7,opposes,No
+S22,Q3;Q4,Most who stopped had done what they came for,39 of 41,Section: Ithaka user experience,39/41 (95.1%) respondents stated that they used the app to completion,supports,No
+S48,Q3,Mothers got many messages and the service still helped,10 to 40 a month,Section: Intervention,participants are sent roughly 10 to 40 messages per month during pregnancy,context,No
+S54,Q4,Around half of those who sign up never show up,Around half,PDF p.12,enrolled students will not show up,supports,No
+S53,Q4,The same exercise lowered completion in other courses,1.62 and 1.71 points,Section: Value-Relevance Intervention Closes the Global Achievement Gap in Cour,the intervention lowered the average completion rate among students in less-developed countries,opposes,No
+S53,Q4,Long-term plans did not help people finish,n/a,Section: Results,the long-term planning prompts did not improve course completion,opposes,No
+S53,Q4,The early lift faded,n/a,Section: Planning Supports Short-Term Persistence.,these treatment effects were short-lived,supports,No
+S53,Q4,Linking to values helped in some courses,2.79 and 2.74 points,Section: Value-Relevance Intervention Closes the Global Achievement Gap in Cour,2.79 pp in the first year,supports,No
+S54,Q4,Few finish open online courses,Middle rate 12.6%; range 0.7 to 52.1%,PDF p.1,"vary from 0.7% to 52.1%, with a median value of 12.6%",supports,No
+S54,Q4,Longer courses had lower rates,n/a,PDF p.1,longer courses having lower completion,supports,No
+S55,Q4,Most losses came at the start and the final project,"92, 62, 42, 35",Section: MOOC participation,"92 enrolled, 62 completed the first quiz",supports,No
+S55,Q4,Just over a third finished,35 of 92 (38%),Section: Results,"Of the 92 trainees enrolled, 35 (38%) completed",supports,No
+S56,Q4,"A short, simple course kept most people",220 of 372 (59%),Section: Course usage,220 (59%) completed all 10 modules and earned a certificate,supports,No
+S56,Q4,Most losses came early,"95% did part 1, 73% part 2, 62% to 67% later",Section: Course usage,Most attrition occurred early in the course,supports,No
+S56,Q4,The whole course took under two and a half hours,138.6 minutes,Section: Course usage,complete all 10 modules was 138.6 min,context,No
+S56,Q3;Q4,Testers asked for every part to be open from the start,n/a,Section: Training development process,removed this constraint to allow learners to access any module at any time,supports,No
+S57,Q4,A written plan led to more job applications,15%,PDF p.6,increases the number of job applications submitted by about 15%,supports,No
+S57,Q4,Job offers rose too,30%,PDF p.6,translate into an increase in job oﬀers (30%),supports,No
+S57,Q3;Q4,Reminders added nothing,n/a,PDF p.23,reminders do not have a signiﬁcant impact on search behavior,opposes,No
+S57,Q4,A named helper added nothing,n/a,PDF p.7,this sub-treatment does not increase follow-through,opposes,No
+S58,Q4,A steady progress bar did not help,p = .365,PDF p.2,constant progress indicator does not significantly help reduce drop-offs,opposes,No
+S58,Q4,A bar that starts slowly made more people leave,1.56 times the odds,PDF p.15,were 1.56 times larger than the odds for those in the control group,supports,No
+S59,Q4;Q5,Slow internet and lack of time were the main difficulties,"55%, 41%, 53%",Section: Motivators and barriers to access,"slow or limited Internet access (55 and 41%, respectively) and lack of time (53%)",supports,No
+S60,Q4,Under half of lessons opened were completed,"47% of 56,831",PDF p.2,"of the 56,831 lessons accessed on the platform, 47 per cent were completed",supports,No
+S03,Q1,Not knowing or trusting the sender was the biggest reason for not using it,30 of 136 reached,Section: Digital Health Campaigns Must Establish a Credible Presence in a Compe,the single largest reason for nonengagement in this study was not recognizing or trusting the sender,supports,No
+S61,Q1,People misjudge about a third of real messages,"74% of scams, 66% of real messages correct",PDF p.4,individuals classified 74% of scams and 66% of non-scams correctly,supports,No
+S61,Q1,Almost everyone has met a scammer,96%,PDF p.4,96% report that they have been contacted by a scammer in the past,supports,No
+S61,Q1,Real messages that look like scams are taken for scams,n/a,PDF p.2,a scam marker in a genuine message increases the likelihood of this message being classified as a scam,supports,No
+S61,Q1,"Tips made people more careful, not better judges",n/a,PDF p.2,makes individuals more careful on average but does not increase their SIA,limit,No
+S62,Q1,People grant permissions they dislike,Half of 20,PDF p.10,"Half of the participants were uncomfortable, but would still grant the permissions",supports,No
+S63,Q1,"People save on their own SIM card, not a borrowed one","10 in Kenya, 6 in Tanzania",PDF p.12,preferred using their personal SIM card for savings and credit services,supports,No
+S63,Q1,Agents sold SIM cards registered with other people’s details,n/a,PDF p.2,"sell pre-registered SIM cards using previous clients’ ID details, without their consent",opposes,No
+S64,Q1,Naming the company alone raised clicks for more information,5 percentage points,PDF p.8,The Safaricom condition is much more likely (5 percentage points) to seek out more information,supports,No
+S64,Q1,A partnership did not raise trust in government,n/a,PDF p.1,learning about the partnership does not increase respondents' trust in government,opposes,No
+S64,Q1,Trust in the company was already higher,3.52 against 3.15 out of 4,PDF p.6,"MSafaricom = 3.52, Mcounty = 3.15",context,No
+S64,Q1,The people are not typical of Kenya,"over 90% under 35, 70% men",PDF p.5,skews young (over 90% are under 35) and male (70%),limit,No
+S65,Q1,The most common check is the sender number,32 of 73,PDF p.3,Checking M-PESA Number (n=32),supports,No
+S65,Q1,Fake M-PESA messages were the most common scam,32,PDF p.2,M-PESA Impersonation (n=32),context,No
+S66,Q1,People judge a message by where it came from,n/a,PDF p.6,not the official M-PESA number,supports,No
+S66,Q1,Almost nobody could find the terms,2 of 17,PDF p.8,Only two participants knew how to search for the terms and conditions documents,supports,No
+S66,Q1,Harassment made one person give up phone loans,n/a,PDF p.7,I would rather borrow from my “chama”,supports,No
+S67,Q1;Q2,An unexpected text brings very few people,1.3% against 3.2% of delivered messages,PDF p.1,1.3% vs 3.2% of delivered messages,supports,No
+S67,Q1;Q2,Few finished,3 against 7 people,PDF p.1,three users in the control group and seven users in the intervention group successfully completed,supports,No
+S67,Q1,Far more came through people who passed it on,"1,962 checks, 7 by invited people",PDF p.1,only 7 of these users were originally invited,supports,No
+S67,Q1;Q2,Half the texts never arrived,49.3% and 50.6% delivered,PDF p.3,616 (49.3%) of the 1250 control group and 633 (50.6%),context,No
+S67,Q1;Q2,Many who started stopped at the opening questions,46%,PDF p.6,46% of users who began a screening stopped at one of the preliminary questions,supports,No
+S68,Q1,"Stressing ""free"" to a contact cut enrolment","40.4% for men, 21.7% for women",PDF p.10,stronger effect on men (40.4% decrease) than on women (21.7% decrease),supports,No
+S68,Q1,"Some took ""free"" as a sign of fraud",n/a,PDF p.11,potential signal of low quality or even fraud,supports,No
+S68,Q1,Texts to the young person alone changed nothing,n/a,PDF p.9,neither SMS intervention has a statistically significant impact on enrollment,context,No
+S24,Q1,People who knew the sender trusted the messages,"97.6% of women, 98.9% of men",Section: Trust and comprehension of SMS,Feels as though they can trust the SMS to be accurate,opposes,No
+S24,Q1,An official sender number helped,n/a,Section: Trust and comprehension of SMS,"it was easy to recognise that the SMS were sent from a corporate number, not a personal one",supports,No
+S28,Q1,Showing owner names raised trust,n/a,PDF p.2,the inclusion of business owner names greatly increases trust in the directory,supports,No
+S28,Q1,Helpers were met with suspicion,n/a,PDF p.11,people think that we are thieves,supports,No
+S37,Q1,People prefer one agent they know,58 of 72; trust was the top reason for 47,PDF p.6,preferred to use specific agents regularly (n=58),supports,No
+S37,Q1,Close to half worried about data they gave to agents,29 of 72,PDF p.11,Close to half (n=29) were concerned about disclosed data,opposes,No
+S37,Q1,Many share data in spite of worry,45 of 72; half of them worried,PDF p.11,half of these had previously indicated being concerned about disclosed data,supports,No
+S25,Q1,Customers take security advice because they trust the manager,n/a,PDF p.10,they trust the cybercafe managers and view them as experts,supports,No
+S50,Q1,Nobody interviewed worried about the chatbot’s privacy,n/a,Section: Acceptability and perceived value of chatbot,None of the participants were concerned with the privacy or the security of the chatbot,opposes,No
+S38,Q1,Few blamed spam,21 of 773 (2.72%),Section: CATI method exploring reasons for IVR-RDD survey non-participation,Though it was spam,opposes,No
+S32,Q1,Half of the Tanzanian government sites tested had serious security holes,"40 of 79 (50.6%), tested in 2016",PDF p.1,40 out of 79 (50.6%) assessed websites have one or more high-severity vulnerability,context,No
+S59,Q4,People in 13 countries answered,"464 people, 20% of those asked",Section: Results,464 (20%) HCWs completed surveys from 13 countries,context,No
+S55,Q4,More people did the fourth quiz than finished,57 against 35,Section: MOOC participation,"57 completed the fourth, 42 took the final exam",supports,No
+S28,Q2;Q5,The two groups were unequal in size,371 and 31 households,PDF p.11,44 unique users (12%) from the 371 bHHs,context,No
+S31,Q5,The survey covered 15 countries,15 countries,PDF p.11,the 15 countries surveyed in 2024,context,No
+S06,Q6,Farmers named the cost of data,n/a,Section: SACJ vol.36 n.2 Grahamstown Dec. 2024,the cost of data is very high for a farmer,supports,No
+S28,Q5,"With the app already installed, most smartphone owners in user tests preferred it",76.9%; number of people not given,PDF p.9,76.9% of SPOs in these groups preferred Android over the USSD app,opposes,"Yes, 26 December 2026"
+S28,Q5,The USSD service was free to people in the study,No cost,PDF p.10,No costs are incurred when users dial the USSD app,context,No
+S28,Q5,Smartphone owners gave data as the reason and thought USSD was free,n/a,PDF p.9,"they were accustomed to using USSD, which they understood to be free",supports,No
+S28,Q5,The download itself cost very little,Given as 6-7 shillings or 2 US cents; the two do not match,PDF p.7,6.73Mb of data cost,context,No
+S28,Q5;Q2,User tests were small and people were picked for convenience,56 people in 4 villages,PDF p.4,This yielded 56 participants across 4 villages,limit,No
+S28,Q5,Few people used the app,"42 downloads, 40 users",PDF p.10,"Of the 42 downloads, 40 unique users accessed the application",context,No
+S28,Q5,Those who used the app were already at ease with USSD,All,PDF p.10,all Android application users came from Comfort Group A,limit,No
+S28,Q2;Q5,The help figures cover only households that used USSD,"68% of 1,014",PDF p.5,"68% reported use of USSD, and 32% reported non-use",limit,No
+S28,Q1;Q2;Q5,"Agents in the small trial were paid, for one month",About US$4 each,PDF p.11,They were compensated for an estimated 2 hours of work per week across 4 weeks,limit,No
+S18,Q5,USSD was free only because the programme paid for it,n/a,Section: Registration and linkages to the health system,The costs of USSD were reverse-billed,context,No
+S20,Q6;Q3,The study gave people the phones,All participants,Section: Interventions and study design,Participants were provided with a Nokia mobile phone,limit,No
+S20,Q6,Most number changes were people going back to their own SIM card,No count given,Section: Fidelity of intervention,this was usually due to patients' opting to use their original SIM card and phone number,opposes,No
+S20,Q3,People in every group got money to charge the phone,80 shillings a visit,Section: Follow-up,the study provided 80 Kenya Shillings (approximately 1 US$) at every monthly visit,limit,No
+S14,Q6,The study is interviews and documents; it gives no usage figures,n/a,Section: Methods,A qualitative case-study approach was used,limit,No
+S14,Q6,Health workers were rewarded with phone credit for replying,"1,000 shillings, about US$0.70",Section: Background,they received credit on their phone,limit,No
+S14,Q6,Leaders who backed the system moved on,n/a,Section: Discussion,champions of SMS for Life transitioned to other government positions,supports,No
+S13,Q6,Staff also thought the platform cost too much for the few replies it got,At most about 12% replied,PDF p.34,unjustifiably high operating costs,opposes,No
+S15,Q6,Use had been falling for two years before the service closed,"1,392,937 in 2021; 809,936 in 2022",Section: Results,"consultations declined to 809,936 in 2022",opposes,No
+S42,Q2,People were paid once they had done practice transfers,"200 taka, about US$3",PDF p.9,conditional on the successful completion of mock transfers to and from the field agent,limit,No
+S04,Q6,Fixing the fault raised daily check-ins only a little,9.79% to 10.58% on the platform alone,PDF p.28,mean verification rates jumped from 9.79 to 10.58%,opposes,No
+S22,Q2,People were lost at logging on and at registering,"751, 531, 412, 295, 168",Section: Results,"531 (70.7%) logged onto the app, 412 (54.9%) registered",supports,No
+S22,Q2,"The app cost no data, so data cost does not explain the losses",n/a,Section: Ethical consideration and approval,The app was made available as a reverse-billed site,context,No
+S03,Q2,"Later, people who did not choose a language were moved on after a day",n/a,Section: Challenge 2: Design Flaw in Language Selection Menu,automatically flowed to a Swahili-language domain message,context,No
+S41,Q2,"Apart from registration, staff found the app easy after training",n/a,Section: Innovation Relative Advantage,"After introductory training, the health workers reported that Med Safety was easy to use",opposes,No
+S38,Q2,People were offered airtime to finish the survey,"5000 shillings, US$1.3",Section: Procedures,participants were told that they would receive an airtime incentive,limit,No
+S23,Q2;Q5,People were paid for their time,About half a day of wages,PDF p.7,roughly equivalent to half a daily wage,limit,No
+S46,Q3,In several experiments both groups got discount coupons for the goods,15% to 50% off,PDF p.20,demand at prices that would not have existed in the absence of these programs,limit,No
+S48,Q3,Clinics with the messages also got training for nurses,n/a,"Section: Study design, intervention, and participants",Treatment facilities received 2 different interventions,limit,No
+S49,Q3,"People volunteered, lived in the city and could mostly read",n/a,Section: Discussion,from an urban and primarily literate population,limit,No
+S49,Q3,The messages were free to receive and answer,n/a,Section: Discussion,"In this study, we set up reverse billing",limit,No
+S39,Q3,People were picked for convenience at two clinics,n/a,Section: Limitations,recruitment was based on convenience sampling,limit,No
+S17,Q3;Q6,All volunteers could win airtime for reporting,"About US$10 a week, one winner",PDF p.10,lottery each week,limit,No
+S24,Q5,Half the women were picked because they had no phone of their own,About 100 and 100,Section: Participants and sample selection,100 women who did not own a phone,limit,No
+S29,Q5,Not all 240 students answered the question on barriers,165 people are 82.1%,Section: Results,(165; 82.1%) saw the cost of the internet as a barrier,limit,No
+S32,Q5,"Loading was tested for computers and laptops, not phones",n/a,PDF p.2,websites in computers and laptops,limit,No
+S54,Q4,Week-by-week figures existed for only some courses,59 of 221,PDF p.3,available for 59 courses,limit,No
+S54,Q4,Completion figures existed for only some courses,129 of 221,PDF p.3,completion figures were available for 129 courses,limit,No
+S34,Q4;Q3;Q5,People got a small payment and data,US$2 and 1 GB a month for 4 months,Section: Ethical Considerations,participants received a US $2 honorarium and monthly 1 GB internet bundles for 4 months,limit,No
+S37,Q5;Q1,People were paid for the interview,US$3.40 in Kenya,PDF p.5,US $3.40 in Kenya,limit,No
+S25,Q5;Q1,People were paid in data or call time,2 GB or 125 minutes,PDF p.5,compensated with 2 gigabytes of internet data or 125 minutes of call time,limit,No
+S61,Q1,People were told to look for scams,n/a,PDF p.4,told that their task is to identify scam messages,limit,No
+S61,Q1,People were paid to take part,"250 shillings, US$2.20",PDF p.4,each participant received a completion payment of 250 KES,limit,No
+S68,Q1,The reasons come from few interviews,"12 interviews and 4 groups, in 2023",PDF p.8,12 individual interviews and 4 focus group discussions,limit,No
+S28,Q5,Close to half of USSD users said they need no help,46.2%,PDF p.5,46.2% of HHs reported being very comfortable with USSD,opposes,No
+S28,Q5,Few of the households in the trial met an agent for help,27%,PDF p.11,27% of the pHHs met wakalas in person for assistance,limit,No
+S55,Q4,Some people were lost before enrolling,"132 invited, 92 enrolled",Section: MOOC participation,"Of the 132 potential trainees invited to participate in the MOOC program, 92 enrolled",supports,No
+S28,Q5,"Reasons people preferred the installed app: it works offline when the network disrupts USSD, and moving around it was easier",n/a,PDF p.9,"network connectivity issues impacting USSD since the app works completely offline. Confusion with USSD concepts, such as selecting",opposes,No
