@@ -31,7 +31,7 @@
 {%- capture list %}"{{ '/sources/' | relative_url }}"{% endcapture %}
 {%- capture csv2 %}"{{ '/sources/evidence.csv' | relative_url }}"{% endcapture %}
 {%- assign quotes = '"https://github.com/enshikuku/systems-that-work/blob/main/sources/evidence.csv"' %}
-{%- assign text = content | replace: csv, list | replace: csv2, quotes %}
+{%- assign text = content | replace: csv, list | replace: csv2, quotes | replace: '>PLAN.md</a>', '>the research plan</a>' | replace: '>REVIEW.md</a>', '>the review</a>' | replace: '>sources.csv</a>', '>the list of studies</a>' | replace: '>evidence.csv</a>', '>the table of quotes</a>' | replace: '>rejected.md</a>', '>claims to handle with care</a>' %}
 {%- if page.path contains 'findings/' %}
 {%- for s in site.data.sources %}{% capture link %}<a href="{{ '/sources/' | relative_url }}#{{ s.id }}">{{ s.id }}</a>{% endcapture %}{% assign text = text | replace: s.id, link %}{% endfor %}
 {%- assign parts = text | split: '</h1>' %}

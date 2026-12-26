@@ -8,7 +8,7 @@ Made the work easier to open, read and share. No finding, grade, figure or sourc
 
 - Rewrote the README for people who have never used GitHub.
 - The website now explains grades, study codes and words such as USSD, and lists the 68 studies on [one page](sources/index.html).
-- Links now show a title, a description and a picture when shared. Added a small icon and a page for broken links.
+- Links now show a title, a description and a picture when shared. Added a small icon and a page for broken links. Wide tables can now be read on a phone.
 - Moved the decisions about judging evidence into [PLAN.md](PLAN.md#5-reading-and-grading) and removed PROGRESS.md, which held working notes.
 - Connected the online questionnaire to a private Google Sheet, so people can answer on their own phones. The questions did not change.
 - Added a simple website with a home page and a clear link to the [questionnaire](https://enshikuku.github.io/systems-that-work/survey/). The link used to open the setup guide as plain text. That guide is now [survey/SETUP.md](survey/SETUP.md).
