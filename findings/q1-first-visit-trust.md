@@ -1,6 +1,6 @@
 # Q1: What makes people trust and try a system on their first visit?
 
-**Status: read by AI, not yet checked by a person.** Based on 16 sources, 15 of them read in full. No finding is above B, because A needs a person's check.
+**Status: read by AI, not yet checked by a person.** Based on 16 sources, 15 of them read in full. No finding is above B, because A needs a person's check. "Setting" says where the main studies were done. See [PLAN.md](../PLAN.md#5-reading-and-grading).
 
 ## Short answer
 
@@ -14,18 +14,18 @@ We found no study in a setting like ours that tested how a first screen looks an
 
 ### 1. Real messages are often taken for scams
 
-**Grade B**
+**Grade C** (lowered from B, see [REVIEW.md](../REVIEW.md)) · **Setting: Local**
 
 - **For:** in a text message trial in Kwale, Kenya, 30 of the 136 non-users who were reached took the first message for a scam or spam. The authors say that not knowing or trusting the sender was the largest single reason for not taking part (S03).
-- **For:** in an online experiment with 1,000 Kenyans, people judged only 66% of real messages correctly, and 74% of scams. 96% said a scammer had contacted them before (S61).
+- **For:** in an online experiment with 1,000 Kenyans, people judged only 66% of real messages correctly, and 74% of scams (S61). 96% said a scammer had contacted them before (S61).
 - **For:** in Côte d'Ivoire, some family members and friends took a real text about free training as a sign of low quality or fraud (S68).
 - **Against:** in Tanzania, 97.6% of women and 98.9% of men trusted the health texts they got. They had joined a study first, so the texts were expected (S24).
 - **Against:** in Uganda, only 21 of 773 people gave spam as their reason for not finishing an automated call (S38).
-- **Limit:** S61 used only four real messages, and people judged pictures of them.
+- **Limit:** S61 used only four real messages, and people judged pictures of them. They were paid to take part and told to look for scams, which may have made them more suspicious than usual. In S68 the reason comes from 12 interviews and 4 group talks held years later.
 
 ### 2. An unexpected text brings very few people, but people pass things on
 
-**Grade C**
+**Grade C** · **Setting: Local**
 
 - **For:** in Cape Town, the health department texted 2,500 of its own patients about a tuberculosis check. Of the texts that arrived, 1.3% led someone to start. With a small airtime reward it was 3.2% (S67).
 - **For:** in five days, 1,962 people used the reward code. Only 7 of them had been invited. The rest probably heard from someone they knew (S67).
@@ -34,7 +34,7 @@ We found no study in a setting like ours that tested how a first screen looks an
 
 ### 3. A trusted name helps a little, and it does not rub off
 
-**Grade C**
+**Grade C** · **Setting: Local**
 
 - **For:** 11,290 people around Nairobi were told that a new county service came from Safaricom, from the county, or from both. Naming Safaricom alone made 5 percentage points more people ask for more information than naming the county (S64).
 - **Against:** naming both did no better than naming the county alone. It did not raise trust in the county either (S64).
@@ -42,7 +42,7 @@ We found no study in a setting like ours that tested how a first screen looks an
 
 ### 4. People check small signs before they act
 
-**Grade C**
+**Grade C** · **Setting: Local**
 
 - **For:** among 73 Kenyans who reported scams, the most common check was the sender's number, used by 32 (S65). Interviews with 17 people found the same habit, along with checking the balance and asking someone they trust (S66).
 - **For:** in Tanzania, people found it easy to see that health texts came from an official number (S24).
@@ -52,17 +52,18 @@ We found no study in a setting like ours that tested how a first screen looks an
 
 ### 5. Trust often belongs to a person, not to the system
 
-**Grade B**
+**Grade C** (lowered from B, see [REVIEW.md](../REVIEW.md)) · **Setting: Local**
 
 - **For:** in Kenya and Tanzania, 58 of 72 mobile money users preferred certain agents. Trust was the top reason, named by 47 (S37).
 - **For:** in Nairobi, some cybercafe customers follow security advice because they trust the manager (S25).
-- **For:** in rural Tanzania, people trusted and used a phone directory more when a local agent helped (S28).
+- **For:** in rural Tanzania, some people carried their trust in a local agent over to a phone directory (S28). The trial had 31 households, and the agents were paid.
 - **Against:** a helper does not always convert doubt. One said: "people think that we are thieves" (S28).
+- **Limit:** S37 and S25 are interviews with people who were paid to take part. S25 gives no counts.
 - **Against:** trust in a person can be misplaced. Some agents sold SIM cards registered with other customers' details, without asking them (S63).
 
 ### 6. Using a system does not mean trusting it
 
-**Grade C**
+**Grade C** · **Setting: Local**
 
 - **For:** of 20 loan app users in Kenya, half were uncomfortable with what the app asked to see, but would still agree in order to get the loan (S62).
 - **For:** 45 of 72 mobile money users were willing to share their details with agents. Half of those 45 had said they were worried about it (S37).
@@ -72,7 +73,7 @@ We found no study in a setting like ours that tested how a first screen looks an
 
 ### 7. Asking for agreement and personal details first may lose people
 
-**Grade C**
+**Grade C** · **Setting: Local**
 
 - **For:** in Cape Town, 46% of the 28 people who started the check stopped at the opening questions: terms, privacy, consent and gender (S67).
 - **For:** only 2 of 17 Kenyan users knew how to find a service's terms at all (S66).
