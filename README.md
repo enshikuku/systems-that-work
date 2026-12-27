@@ -32,7 +32,7 @@ Found a mistake, or a study that disagrees? [Tell us here](https://github.com/en
 
 # For researchers and developers
 
-Version 1.2.0. The evidence review is the first edition. The design rules were added in 1.1.0, and no person has checked them line by line yet.
+Version 1.2.1. The evidence review is the first edition. The design rules were added in 1.1.0, and no person has checked them line by line yet.
 
 ## The question
 

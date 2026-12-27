@@ -2,6 +2,13 @@
 
 Changes to the method and to findings are logged, with reasons, at the end of [PLAN.md](PLAN.md#changes-to-this-plan).
 
+## 1.2.1, 27 December 2026
+
+Changes how the website looks. No finding, grade, figure, design rule or survey question changed.
+
+- Smaller text, buttons and spacing on every page. The website now uses the device's own font for normal text.
+- Removed the pause button. The movement on the home page now plays once and stops within five seconds.
+
 ## 1.2.0, 26 December 2026
 
 New words, some movement and a new licence. No finding, grade, figure, design rule or survey question changed.

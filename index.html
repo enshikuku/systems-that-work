@@ -14,7 +14,6 @@ description: How people move through websites and apps, and how to design them s
 <p class="acts"><a class="button gold" href="survey/">Answer the questionnaire</a><a class="button line" href="#journey">See what I found</a></p>
 </div>
 </div>
-<button type="button" class="pause" id="pause" hidden>Pause movement</button>
 </section>
 
 <h2>Where would you like to go?</h2>
@@ -39,17 +38,10 @@ description: How people move through websites and apps, and how to design them s
 </section>
 
 <script>
-/* The page works without this. It adds the pause button, and draws the journey once when it comes into view. */
+/* The page works without this. It draws the journey once when it comes into view. */
 (function(){
- var root=document.documentElement,b=document.getElementById("pause"),j=document.querySelector(".journey");
- function label(){b.textContent=root.classList.contains("move")?"Pause movement":"Start movement"}
- label();b.hidden=false;
- b.onclick=function(){
-  var on=root.classList.toggle("move");
-  j.classList.remove("wait","go");label();
-  try{localStorage.setItem("movement",on?"on":"off")}catch(e){}
- };
- if(!window.IntersectionObserver||!root.classList.contains("move")) return;
+ var j=document.querySelector(".journey");
+ if(!window.IntersectionObserver) return;
  j.classList.add("wait");
  new IntersectionObserver(function(seen,o){
   if(seen.some(function(s){return s.isIntersecting})){j.classList.replace("wait","go");o.disconnect()}

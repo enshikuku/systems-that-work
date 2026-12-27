@@ -5,8 +5,8 @@ title: "Systems that work: an AI-assisted evidence review and guide for builders
 authors:
   - family-names: "Shikuku"
     given-names: "Emmanuel Nabwana"
-version: "1.2.0"
-date-released: "2026-12-26"
+version: "1.2.1"
+date-released: "2026-12-27"
 license-url: "https://enshikuku.github.io/systems-that-work/LICENSE.html"
 url: "https://github.com/enshikuku/systems-that-work"
 repository-code: "https://github.com/enshikuku/systems-that-work"
